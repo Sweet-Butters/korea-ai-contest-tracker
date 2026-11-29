@@ -1,12 +1,12 @@
 {
- "runDate": "2026-11-29",
+ "runDate": "2026-11-30",
  "llm": true,
  "jev": true,
  "sources": {
-  "씽굿": {
-   "fetched": 254,
-   "kept": 52,
-   "seconds": 314,
+  "위비티": {
+   "fetched": 308,
+   "kept": 54,
+   "seconds": 23,
    "error": null,
    "skipped": null
   },
@@ -102,6 +102,6 @@
    "skipped": "NAVER_CLIENT_ID/NAVER_CLIENT_SECRET not set; skipped"
   }
  },
- "total": 527,
- "others": 1056
+ "total": 485,
+ "others": 998
 }
