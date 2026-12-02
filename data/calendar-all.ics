@@ -7,162 +7,22 @@ X-WR-CALNAME:AI 공모전 (전체)
 X-WR-TIMEZONE:Asia/Seoul
 X-WR-CALDESC:매일 자동 수집됩니다 — https://sweet-butters.github.io/korea-ai-contest-tracker/
 BEGIN:VEVENT
-UID:b20a6498ba-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:[마감] [10/20 개강] AI와 7주에 책 쓰고 출판하여 네이버 작가 되기 챌린지 워크숍
-DESCRIPTION:zenoschool\n※ 마감일 확인 필요 — 원문 확인\nhttps://event-us.kr/zenoschool/event/136648
-URL:https://event-us.kr/zenoschool/event/136648
+UID:5b93932ca5-end@korea-ai-contest-tracker
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:[마감] 2026 포항 MICE 창업 해커톤
+DESCRIPTION:포항시\nhttps://linkareer.com/activity/365981
+URL:https://linkareer.com/activity/365981
 BEGIN:VALARM
 TRIGGER:-P2D
 ACTION:DISPLAY
-DESCRIPTION:[마감] [10/20 개강] AI와 7주에 책 쓰고 출판하여 네이버 작가 되기 챌린지 워크숍
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:df8d9aaf29-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:[마감] [ART-AI ACADEMY] AI 숏폼 워크숍
-DESCRIPTION:※ 마감일 확인 필요 — 원문 확인\nhttps://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179849
-URL:https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179849
-BEGIN:VALARM
-TRIGGER:-P2D
-ACTION:DISPLAY
-DESCRIPTION:[마감] [ART-AI ACADEMY] AI 숏폼 워크숍
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:f89c63928a-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:[마감] [한국체육산업개발(주)] 공공데이터 활용 경진대회
-DESCRIPTION:한국체육산업개발(주)\n상금 300만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\, 기타\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112631
-URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112631
-BEGIN:VALARM
-TRIGGER:-P2D
-ACTION:DISPLAY
-DESCRIPTION:[마감] [한국체육산업개발(주)] 공공데이터 활용 경진대회
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:f89c63928a-ev0@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:[일정] [한국체육산업개발(주)] 공공데이터 활용 경진대회
-DESCRIPTION:한국체육산업개발(주)\n상금 300만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\, 기타\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112631
-URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112631
-BEGIN:VALARM
-TRIGGER:-P2D
-ACTION:DISPLAY
-DESCRIPTION:[일정] [한국체육산업개발(주)] 공공데이터 활용 경진대회
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:f89c63928a-ev1@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:[일정] [한국체육산업개발(주)] 공공데이터 활용 경진대회
-DESCRIPTION:한국체육산업개발(주)\n상금 300만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\, 기타\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112631
-URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112631
-BEGIN:VALARM
-TRIGGER:-P2D
-ACTION:DISPLAY
-DESCRIPTION:[일정] [한국체육산업개발(주)] 공공데이터 활용 경진대회
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:f89c63928a-ev2@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:[일정] [한국체육산업개발(주)] 공공데이터 활용 경진대회
-DESCRIPTION:한국체육산업개발(주)\n상금 300만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\, 기타\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112631
-URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112631
-BEGIN:VALARM
-TRIGGER:-P2D
-ACTION:DISPLAY
-DESCRIPTION:[일정] [한국체육산업개발(주)] 공공데이터 활용 경진대회
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:fee390842e-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:[마감] 2026 ACDC(AI Cyber Defense Contest)
-DESCRIPTION:2026acdc\nhttps://event-us.kr/2026acdc/event/140349
-URL:https://event-us.kr/2026acdc/event/140349
-BEGIN:VALARM
-TRIGGER:-P2D
-ACTION:DISPLAY
-DESCRIPTION:[마감] 2026 ACDC(AI Cyber Defense Contest)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:86338c46d4-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:[마감] 2026 AI해킹방어대회(ACDC) 참가자 모집(~10/26(월) 14:00)
-DESCRIPTION:2026acd\n※ 마감일 확인 필요 — 원문 확인\nhttps://event-us.kr/2026acd/event/137541
-URL:https://event-us.kr/2026acd/event/137541
-BEGIN:VALARM
-TRIGGER:-P2D
-ACTION:DISPLAY
-DESCRIPTION:[마감] 2026 AI해킹방어대회(ACDC) 참가자 모집(~10/26(월) 14:00)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:c7b4af4846-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:[마감] 2026 오픈소스 페스티벌 (AI 커리어 부트캠프 / 취업 실전 워크샵)
-DESCRIPTION:SWTECH\n※ 마감일 확인 필요 — 원문 확인\nhttps://event-us.kr/SWTECH/event/140617
-URL:https://event-us.kr/SWTECH/event/140617
-BEGIN:VALARM
-TRIGGER:-P2D
-ACTION:DISPLAY
-DESCRIPTION:[마감] 2026 오픈소스 페스티벌 (AI 커리어 부트캠프 / 취업 실전 워크샵)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:da2f05bd31-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:[마감] 2026년 시흥 R-AI-S-E 워케이션 참가자 모집
-DESCRIPTION:※ 마감일 확인 필요 — 원문 확인\nhttps://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179904
-URL:https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179904
-BEGIN:VALARM
-TRIGGER:-P2D
-ACTION:DISPLAY
-DESCRIPTION:[마감] 2026년 시흥 R-AI-S-E 워케이션 참가자 모집
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:323c2c48d1-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:[마감] Google Gemini Tasks 우수 활용사례 공모전
-DESCRIPTION:#TeamGemini\n대상 대상 제한 없음\nhttps://linkareer.com/activity/367535
-URL:https://linkareer.com/activity/367535
-BEGIN:VALARM
-TRIGGER:-P2D
-ACTION:DISPLAY
-DESCRIPTION:[마감] Google Gemini Tasks 우수 활용사례 공모전
+DESCRIPTION:[마감] 2026 포항 MICE 창업 해커톤
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:70396bc582-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:[마감] [경남] 의령군 2026년 7차 소상공인 디지털 인프라 지원 사업 공고
@@ -175,8 +35,22 @@ DESCRIPTION:[마감] [경남] 의령군 2026년 7차 소상공인 디지털 인�
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:cad6d069b2-end@korea-ai-contest-tracker
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:[마감] 다나와 AI다나와 에디터 모집
+DESCRIPTION:다나와\nhttps://www.wevity.com/?c=find&s=1&gbn=view&ix=112471
+URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=112471
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:[마감] 다나와 AI다나와 에디터 모집
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:dcb6563958-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:[마감] 2026년 2차 전남광주 AI 유망기업 맞춤형 사업화 지원사업 모집 공고
@@ -190,7 +64,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:70940dc79e-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:[마감] 2026년 대구 지역거점 AX 혁신 기술개발 사업 신규지원 대상과제 재공고(표준모델 AX R&D)
@@ -204,7 +78,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c2b32d54d0-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:[마감] 2027년 AI데이터센터 서비스 이용자 정기모집(1트랙) 공고
@@ -218,7 +92,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:04f505a965-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:[마감] 사운드 오브 어스 - 2026 장애인식개선 AI 음원 공모전
@@ -232,7 +106,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aa55bff2cb-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:[마감] 서울 로컬브랜드 AI 숏폼 공모전
@@ -246,7 +120,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aa55bff2cb-ev0@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:[일정] 서울 로컬브랜드 AI 숏폼 공모전
@@ -260,7 +134,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aa55bff2cb-ev1@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:[일정] 서울 로컬브랜드 AI 숏폼 공모전
@@ -274,7 +148,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aa55bff2cb-ev2@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:[일정] 서울 로컬브랜드 AI 숏폼 공모전
@@ -288,11 +162,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:de4d21ebba-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:[마감] 제2회 저상버스 인식개선 사진·AI 이미지 공모전
-DESCRIPTION:부산뇌병변복지관\n상금 30만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 지역 제한\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112801
+DESCRIPTION:부산뇌병변복지관\n상금 30만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 지역 제한\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112801
 URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112801
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -301,8 +175,22 @@ DESCRIPTION:[마감] 제2회 저상버스 인식개선 사진·AI 이미지 공�
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:51ba72685e-end@korea-ai-contest-tracker
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:[마감] YAPP × goorm 해커톤 2026 (얍커톤)
+DESCRIPTION:YAPP · goorm\nhttps://www.yapp.co.kr/hackathon
+URL:https://www.yapp.co.kr/hackathon
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:[마감] YAPP × goorm 해커톤 2026 (얍커톤)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:d45e38314d-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:[마감] [무료/창업] 아이디어를 MVP로\, MVP가 첫 고객을 만나기까지! 오렌지파크 해커톤🍊
@@ -316,7 +204,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:181fabb911-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:[마감] 제1회 CLIIP AI 웹툰 영상화 공모전
@@ -329,26 +217,12 @@ DESCRIPTION:[마감] 제1회 CLIIP AI 웹툰 영상화 공모전
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:0a0d1cbef4-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:[마감] 한전KPS AI 활용 전력설비 정비 및 안전지원 서비스 아이디어 공모전
-DESCRIPTION:한전KPS\nhttps://www.wevity.com/?c=find&s=1&gbn=view&ix=112519
-URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=112519
-BEGIN:VALARM
-TRIGGER:-P2D
-ACTION:DISPLAY
-DESCRIPTION:[마감] 한전KPS AI 활용 전력설비 정비 및 안전지원 서비스 아이디어 공모전
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:7820b14c32-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:[마감] 2026 제5회 대국민 K-water AI 경진대회
-DESCRIPTION:한국수자원공사\n상금 300만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 기업\, 제한 없음\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113226
+DESCRIPTION:한국수자원공사\n상금 300만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 기업\, 제한 없음\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113226
 URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113226
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -358,7 +232,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e8bc40fcb3-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:[마감] 2026년 제2회 충청권 SW중심대학 인공지능 활용 아이디어 공모전
@@ -372,7 +246,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:082e467c92-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:[마감] [한전KPS] AI 활용 전력설비 정비 및 안전지원 서비스 아이디어 공모전
@@ -386,7 +260,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6024381bbc-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:[마감] ﻿﻿2026 AI 크리에이티브 챌린지 (AI CREATOR CHALLENGE)
@@ -400,7 +274,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1a618c9f5c-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:[마감] (AI | AX) 강원 AI 활용 창업 아이디어 경진대회
@@ -414,7 +288,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1a618c9f5c-ev0@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:[일정] (AI | AX) 강원 AI 활용 창업 아이디어 경진대회
@@ -428,7 +302,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:97b2957008-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:[마감] 서울경제진흥원 (SBA) - 2026 서울 야간경제 활성화 해커톤 (Dopamine Seoul 24)
@@ -442,7 +316,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:97b2957008-ev0@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:[일정] 서울경제진흥원 (SBA) - 2026 서울 야간경제 활성화 해커톤 (Dopamine Seoul 24)
@@ -456,7 +330,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:97b2957008-ev1@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:[일정] 서울경제진흥원 (SBA) - 2026 서울 야간경제 활성화 해커톤 (Dopamine Seoul 24)
@@ -470,11 +344,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:56e4b4799a-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:[마감] 2026 삼색이수 브랜드 홍보 AI 숏폼 영상 공모전
-DESCRIPTION:삼색이수상권상인 협동조합\n상금 50만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113268
+DESCRIPTION:삼색이수상권상인 협동조합\n상금 50만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113268
 URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113268
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -483,10 +357,24 @@ DESCRIPTION:[마감] 2026 삼색이수 브랜드 홍보 AI 숏폼 영상 공모�
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:0073166521-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+UID:7463aa699a-end@korea-ai-contest-tracker
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
+SUMMARY:[마감] AI 헬스케어 미니 데이터 챌린지
+DESCRIPTION:ozcoding\nhttps://event-us.kr/ozcoding/event/138545
+URL:https://event-us.kr/ozcoding/event/138545
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:[마감] AI 헬스케어 미니 데이터 챌린지
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0073166521-end@korea-ai-contest-tracker
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
 SUMMARY:[마감] 2026년 생성형 AI를 활용한 사학연금 ESG경영 콘텐츠 공모전
 DESCRIPTION:사립학교교직원연금공단\nhttps://www.wevity.com/?c=find&s=1&gbn=view&ix=112601
 URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=112601
@@ -497,26 +385,12 @@ DESCRIPTION:[마감] 2026년 생성형 AI를 활용한 사학연금 ESG경영 �
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:7463aa699a-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:[마감] AI 헬스케어 미니 데이터 챌린지
-DESCRIPTION:ozcoding\n※ 마감일 확인 필요 — 원문 확인\nhttps://event-us.kr/ozcoding/event/138545
-URL:https://event-us.kr/ozcoding/event/138545
-BEGIN:VALARM
-TRIGGER:-P2D
-ACTION:DISPLAY
-DESCRIPTION:[마감] AI 헬스케어 미니 데이터 챌린지
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:7025f44af6-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:[마감] 대구광역시 남구 AI 행정혁신 경진대회
-DESCRIPTION:대구광역시 남구청\n상금 기타\n대상 대학생\, 대학원생\, 일반인\, 기타\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113265
+DESCRIPTION:대구광역시 남구청\n상금 기타\n대상 대학생\, 대학원생\, 일반인\, 기타\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113265
 URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113265
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -526,11 +400,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7025f44af6-ev0@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:[일정] 대구광역시 남구 AI 행정혁신 경진대회
-DESCRIPTION:대구광역시 남구청\n상금 기타\n대상 대학생\, 대학원생\, 일반인\, 기타\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113265
+DESCRIPTION:대구광역시 남구청\n상금 기타\n대상 대학생\, 대학원생\, 일반인\, 기타\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113265
 URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113265
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -540,11 +414,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7025f44af6-ev1@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:[일정] 대구광역시 남구 AI 행정혁신 경진대회
-DESCRIPTION:대구광역시 남구청\n상금 기타\n대상 대학생\, 대학원생\, 일반인\, 기타\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113265
+DESCRIPTION:대구광역시 남구청\n상금 기타\n대상 대학생\, 대학원생\, 일반인\, 기타\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113265
 URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113265
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -554,11 +428,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:11481666da-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:[마감] 2026 춘천MBC AI영상 공모전
-DESCRIPTION:춘천MBC\n상금 200만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112401
+DESCRIPTION:춘천MBC\n상금 200만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112401
 URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112401
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -568,11 +442,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:11481666da-ev0@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:[일정] 2026 춘천MBC AI영상 공모전
-DESCRIPTION:춘천MBC\n상금 200만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112401
+DESCRIPTION:춘천MBC\n상금 200만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112401
 URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112401
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -582,11 +456,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:11481666da-ev1@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:[일정] 2026 춘천MBC AI영상 공모전
-DESCRIPTION:춘천MBC\n상금 200만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112401
+DESCRIPTION:춘천MBC\n상금 200만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112401
 URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112401
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -596,7 +470,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6a1a9b0f0f-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:[마감] 2027년 상생협력 실증 프로그램 사전 공고
@@ -610,11 +484,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:948c5dde20-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:[마감] AI·공공데이터·정보공개 대국민 혁신 아이디어 공모전
-DESCRIPTION:국토안전관리원\n상금 20만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113260
+DESCRIPTION:국토안전관리원\n상금 20만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113260
 URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113260
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -623,8 +497,22 @@ DESCRIPTION:[마감] AI·공공데이터·정보공개 대국민 혁신 아이�
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:c6e5500534-end@korea-ai-contest-tracker
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:[마감] [영덕/무료] AI 교육부터 아로마·케이크 클래스까지! ✨ 2026 경북청년인생설계학교(영덕 편) 참여자 모집 (전 회차 참여 시 멀티탭 증정)
+DESCRIPTION:경상북도/경북여성정책개발원\nhttps://www.allforyoung.com/posts/91001
+URL:https://www.allforyoung.com/posts/91001
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:[마감] [영덕/무료] AI 교육부터 아로마·케이크 클래스까지! ✨ 2026 경북청년인생설계학교(영덕 편) 참여자 모집 (전 회차 참여 시 멀티탭 증정)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:6727cd8c07-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:[마감] 2026 사회보장 데이터를 활용한 AI 혁신 아이디어 경진대회
@@ -637,22 +525,8 @@ DESCRIPTION:[마감] 2026 사회보장 데이터를 활용한 AI 혁신 아이�
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:6727cd8c07-ev1@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:[일정] 2026 사회보장 데이터를 활용한 AI 혁신 아이디어 경진대회
-DESCRIPTION:한국사회보장정보원\, 대구가톨릭대학교\n상금 500만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112143
-URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112143
-BEGIN:VALARM
-TRIGGER:-P2D
-ACTION:DISPLAY
-DESCRIPTION:[일정] 2026 사회보장 데이터를 활용한 AI 혁신 아이디어 경진대회
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:a16eeb067f-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:[마감] 2026년 3차 서울 AI 허브 신규 입주기업 모집
@@ -666,7 +540,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8dea80c70e-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:[마감] 2026년 드론 AI 콘텐츠 경연대회 
@@ -680,11 +554,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ac34bb2159-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:[마감] 2026년 서울교육 AI 활용 공모전
-DESCRIPTION:서울특별시동부교육지원청\n상금 50만원 상당\n대상 일반인\, 기타\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113089
+DESCRIPTION:서울특별시동부교육지원청\n상금 50만원 상당\n대상 일반인\, 기타\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113089
 URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113089
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -694,11 +568,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b6b47fa6d7-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:[마감] 밀양아리랑대축제 AI 포스터 공모전
-DESCRIPTION:밀양시\n상금 50만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113088
+DESCRIPTION:밀양시\n상금 50만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113088
 URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113088
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -708,7 +582,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d0db9a5bfb-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:[마감] 전북형 스마트 제조AI 시범공장 조성사업 공고
@@ -721,8 +595,22 @@ DESCRIPTION:[마감] 전북형 스마트 제조AI 시범공장 조성사업 공�
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:4a25669965-end@korea-ai-contest-tracker
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:[마감] 제주·인천·AWS 글로벌 AI × SPACE 챌린지 참가자 모집
+DESCRIPTION:제주특별자치도\nhttps://www.allforyoung.com/posts/91111
+URL:https://www.allforyoung.com/posts/91111
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:[마감] 제주·인천·AWS 글로벌 AI × SPACE 챌린지 참가자 모집
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:363d76f7ff-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:[마감] 카카오 - 2026 비 마이 에이전트(Be My Agent) 공모전
@@ -736,7 +624,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:363d76f7ff-ev0@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:[일정] 카카오 - 2026 비 마이 에이전트(Be My Agent) 공모전
@@ -750,7 +638,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:363d76f7ff-ev1@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:[일정] 카카오 - 2026 비 마이 에이전트(Be My Agent) 공모전
@@ -764,7 +652,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:363d76f7ff-ev2@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:[일정] 카카오 - 2026 비 마이 에이전트(Be My Agent) 공모전
@@ -778,7 +666,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7d44c5bd8c-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:[마감] 📢AI학과 2026『일상의 편리를 위한 AI서비스개발 공모전』
@@ -791,26 +679,12 @@ DESCRIPTION:[마감] 📢AI학과 2026『일상의 편리를 위한 AI서비스�
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:34192f91d8-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:[마감] 2026 사회연대경제 AI뮤직비디오(영상) 공모전
-DESCRIPTION:경상북도\n상금 온누리 상품권 150만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113342
-URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113342
-BEGIN:VALARM
-TRIGGER:-P2D
-ACTION:DISPLAY
-DESCRIPTION:[마감] 2026 사회연대경제 AI뮤직비디오(영상) 공모전
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:9f6c30078d-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:[마감] 2026 전국민 AI 페스티벌_AI 호기심 연구소 사전등록
-DESCRIPTION:aifestival\n※ 마감일 확인 필요 — 원문 확인\nhttps://event-us.kr/aifestival/event/140598
+DESCRIPTION:aifestival\nhttps://event-us.kr/aifestival/event/140598
 URL:https://event-us.kr/aifestival/event/140598
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -820,7 +694,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8818c18780-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:[마감] 2026 전국민 AI 페스티벌_AI로보틱스 시대 학교 밖 교육 프로그램 융합 개발 사전등록
@@ -834,11 +708,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1d9cead40-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:[마감] 2026 전국민 AI 페스티벌_라이브 쿠킹 배틀쇼 사전등록
-DESCRIPTION:aifestival\n※ 마감일 확인 필요 — 원문 확인\nhttps://event-us.kr/aifestival/event/140597
+DESCRIPTION:aifestival\nhttps://event-us.kr/aifestival/event/140597
 URL:https://event-us.kr/aifestival/event/140597
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -848,7 +722,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:04581c7da5-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:[마감] HACK:ON AI Game Hackathon 2026
@@ -862,7 +736,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:04581c7da5-ev0@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:[일정] HACK:ON AI Game Hackathon 2026
@@ -876,7 +750,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:04581c7da5-ev1@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:[일정] HACK:ON AI Game Hackathon 2026
@@ -890,7 +764,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:04581c7da5-ev2@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:[일정] HACK:ON AI Game Hackathon 2026
@@ -903,26 +777,26 @@ DESCRIPTION:[일정] HACK:ON AI Game Hackathon 2026
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:efd6f695ef-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+UID:95b2a12f31-end@korea-ai-contest-tracker
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:[마감] VIVID RE:PLAY 6개 IP로 만드는 AI영상 공모전
-DESCRIPTION:(주)아캐인\nhttps://www.wevity.com/?c=find&s=1&gbn=view&ix=112021
-URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=112021
+SUMMARY:[마감] [HACK:ON] AI 게임 해커톤 2026\, 로블록스·마인크래프트로 우리 동네 축제 만들기
+DESCRIPTION:HACK:ON(해커온)\nhttps://www.allforyoung.com/posts/91126
+URL:https://www.allforyoung.com/posts/91126
 BEGIN:VALARM
 TRIGGER:-P2D
 ACTION:DISPLAY
-DESCRIPTION:[마감] VIVID RE:PLAY 6개 IP로 만드는 AI영상 공모전
+DESCRIPTION:[마감] [HACK:ON] AI 게임 해커톤 2026\, 로블록스·마인크래프트로 우리 동네 축제 만들기
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:76462a1f07-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:[마감] [대상 100만원] ⌜AI 안씀 공모전⌟ ✏️이번만큼은 '직접' 써볼게
-DESCRIPTION:theloginlab | 로그인 연구소\n상금 [나만의 강점찾기 분석권]\n대상 대학생\nhttps://linkareer.com/activity/367572
+DESCRIPTION:theloginlab | 로그인 연구소\n상금 [나만의 강점찾기 분석권]\n대상 대학생\n※ 마감일 확인 필요 — 원문 확인\nhttps://linkareer.com/activity/367572
 URL:https://linkareer.com/activity/367572
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -932,7 +806,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6cf1b27aaf-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:[마감] 퇴근 후 2시간 직장인 AI 바이브코딩 트랙! (12주 챌린지)
@@ -945,12 +819,26 @@ DESCRIPTION:[마감] 퇴근 후 2시간 직장인 AI 바이브코딩 트랙! (12
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:34192f91d8-end@korea-ai-contest-tracker
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:[마감] 2026 사회연대경제 AI뮤직비디오(영상) 공모전
+DESCRIPTION:경상북도\n상금 온누리 상품권 150만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113342
+URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113342
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:[마감] 2026 사회연대경제 AI뮤직비디오(영상) 공모전
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:d7c831513e-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:[마감] 2026 전국민 AI 페스티벌_라이브 피지컬 배틀쇼 사전등록
-DESCRIPTION:aifestival\n※ 마감일 확인 필요 — 원문 확인\nhttps://event-us.kr/aifestival/event/140938
+DESCRIPTION:aifestival\nhttps://event-us.kr/aifestival/event/140938
 URL:https://event-us.kr/aifestival/event/140938
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -960,7 +848,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d38c31f03a-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:[마감] 2026 전국민 AI 페스티벌_전국민 AI 로봇 미션 챌린지 사전등록
@@ -974,7 +862,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d38c31f03a-ev0@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:[일정] 2026 전국민 AI 페스티벌_전국민 AI 로봇 미션 챌린지 사전등록
@@ -988,7 +876,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e164b8c1b9-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:[마감] 2026 전국민 AI 페스티벌_제2회 2026 Minecraft Education E-Sports 경진대회 사전등록
@@ -1002,11 +890,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:21d07c46e8-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:[마감] AI x Seoul 혁신 콘텐츠 공모전 작품 공모
-DESCRIPTION:문화예술미디어융합원\n상금 100만원\n대상 대학생\, 대학원생\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113270
+DESCRIPTION:문화예술미디어융합원\n상금 100만원\n대상 대학생\, 대학원생\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113270
 URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113270
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -1016,11 +904,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:21d07c46e8-ev1@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:[일정] AI x Seoul 혁신 콘텐츠 공모전 작품 공모
-DESCRIPTION:문화예술미디어융합원\n상금 100만원\n대상 대학생\, 대학원생\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113270
+DESCRIPTION:문화예술미디어융합원\n상금 100만원\n대상 대학생\, 대학원생\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113270
 URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113270
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -1030,11 +918,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:21d07c46e8-ev2@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:[일정] AI x Seoul 혁신 콘텐츠 공모전 작품 공모
-DESCRIPTION:문화예술미디어융합원\n상금 100만원\n대상 대학생\, 대학원생\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113270
+DESCRIPTION:문화예술미디어융합원\n상금 100만원\n대상 대학생\, 대학원생\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113270
 URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113270
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -1043,22 +931,36 @@ DESCRIPTION:[일정] AI x Seoul 혁신 콘텐츠 공모전 작품 공모
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:01dc8802dc-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+UID:9591afc482-end@korea-ai-contest-tracker
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:[마감] FLIP 48 충주 48시간 지역 문제해결 해커톤 참가자 모집
-DESCRIPTION:국립한국교통대학교 앵커사업단\nhttps://www.wevity.com/?c=find&s=1&gbn=view&ix=112665
-URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=112665
+SUMMARY:[마감] AI게임·아트페스타 대학생디지털아트 공모전 with NACI
+DESCRIPTION:AI게임·아트페스타 조직위원회\n대상 대상 제한 없음\nhttps://linkareer.com/activity/368498
+URL:https://linkareer.com/activity/368498
 BEGIN:VALARM
 TRIGGER:-P2D
 ACTION:DISPLAY
-DESCRIPTION:[마감] FLIP 48 충주 48시간 지역 문제해결 해커톤 참가자 모집
+DESCRIPTION:[마감] AI게임·아트페스타 대학생디지털아트 공모전 with NACI
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:efd6f695ef-end@korea-ai-contest-tracker
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:[마감] VIVID RE:PLAY 6개 IP로 만드는 AI영상 공모전
+DESCRIPTION:(주)아캐인\nhttps://www.wevity.com/?c=find&s=1&gbn=view&ix=112021
+URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=112021
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:[마감] VIVID RE:PLAY 6개 IP로 만드는 AI영상 공모전
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:664ddc89c9-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:[마감] [짓다 해커톤] NEXT GEUMSAN 중부대 AI 해커톤 12/15~16
@@ -1072,7 +974,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fa527326ca-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:[마감] [총상금 2천만원] 비비드 RE: PLAY 6개 IP로 만드는 AI 영상 공모전
@@ -1085,22 +987,8 @@ DESCRIPTION:[마감] [총상금 2천만원] 비비드 RE: PLAY 6개 IP로 만드
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:25e637869a-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:[마감] 제1회 선봄 AI 박람회 - AI로 만든 서비스 부업 상품 공모전
-DESCRIPTION:선봄(SEONBOM)\n상금 10만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113375
-URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113375
-BEGIN:VALARM
-TRIGGER:-P2D
-ACTION:DISPLAY
-DESCRIPTION:[마감] 제1회 선봄 AI 박람회 - AI로 만든 서비스 부업 상품 공모전
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:7af5baf3df-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:[마감] ﻿VIVID RE: PLAY - 총상금 2천만원 AI 영상 창작 공모전
@@ -1114,7 +1002,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e8391c6a02-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:[마감] 🎵 2026년 제3회 AMT AI 작곡대회 – KILLING DANCE 챌린지
@@ -1128,11 +1016,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3170b525c4-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:[마감] 2026 국가시범도시 AI 아이디어 · 기술 공모전
-DESCRIPTION:국토교통부\n상금 300만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112955
+DESCRIPTION:국토교통부\n상금 300만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112955
 URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112955
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -1142,11 +1030,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3170b525c4-ev0@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:[일정] 2026 국가시범도시 AI 아이디어 · 기술 공모전
-DESCRIPTION:국토교통부\n상금 300만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112955
+DESCRIPTION:국토교통부\n상금 300만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112955
 URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112955
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -1156,11 +1044,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3170b525c4-ev1@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[일정] 2026 국가시범도시 AI 아이디어 · 기술 공모전
-DESCRIPTION:국토교통부\n상금 300만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112955
+DESCRIPTION:국토교통부\n상금 300만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112955
 URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112955
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -1169,8 +1057,22 @@ DESCRIPTION:[일정] 2026 국가시범도시 AI 아이디어 · 기술 공모전
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:01dc8802dc-end@korea-ai-contest-tracker
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:[마감] FLIP 48 충주 48시간 지역 문제해결 해커톤 참가자 모집
+DESCRIPTION:국립한국교통대학교 앵커사업단 (운영: 뉴키즈인베스트먼트)\nhttps://www.allforyoung.com/posts/91084
+URL:https://www.allforyoung.com/posts/91084
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:[마감] FLIP 48 충주 48시간 지역 문제해결 해커톤 참가자 모집
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:10073789e3-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:[마감] [경남] 창원시 2026년 3차 의료기기 부품ㆍ모듈 국산화 및 기술개발 지원사업 연장 공고(AI 빅데이터 기반 의료바이오 첨단기기 연구제조센터 구축사업)
@@ -1183,12 +1085,26 @@ DESCRIPTION:[마감] [경남] 창원시 2026년 3차 의료기기 부품ㆍ모�
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:25e637869a-end@korea-ai-contest-tracker
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:[마감] 제1회 선봄 AI 박람회 - AI로 만든 서비스 부업 상품 공모전
+DESCRIPTION:선봄(SEONBOM)\n상금 10만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113375
+URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113375
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:[마감] 제1회 선봄 AI 박람회 - AI로 만든 서비스 부업 상품 공모전
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:383ed4e7c1-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:[마감] 상상초월 무비대작전 - 제1회 RAYPLE AI 콘텐츠 공모전
-DESCRIPTION:주식회사 님에이아이 (서비스명: 레이플 RAYPLE)\n상금 100만원\n대상 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 기업\, 기타\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113314
+DESCRIPTION:주식회사 님에이아이 (서비스명: 레이플 RAYPLE)\n상금 100만원\n대상 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 기업\, 기타\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113314
 URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113314
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -1198,11 +1114,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:383ed4e7c1-ev2@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:[일정] 상상초월 무비대작전 - 제1회 RAYPLE AI 콘텐츠 공모전
-DESCRIPTION:주식회사 님에이아이 (서비스명: 레이플 RAYPLE)\n상금 100만원\n대상 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 기업\, 기타\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113314
+DESCRIPTION:주식회사 님에이아이 (서비스명: 레이플 RAYPLE)\n상금 100만원\n대상 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 기업\, 기타\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113314
 URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113314
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -1212,7 +1128,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4816598520-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:[마감] 숏만연구소X칼로데이터 AI 제품광고 공모전
@@ -1226,7 +1142,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2b47136af5-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:[마감] 전국 청소년 AI 경진대회
@@ -1240,11 +1156,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f25b8bb9eb-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:[마감] 제1회 AI 영상 공모전 (AI가 상상하는 중국)
-DESCRIPTION:공자아카데미(주)\n상금 상품권 50만원\, 주한중국대사관 명의 상장\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113189
+DESCRIPTION:공자아카데미(주)\n상금 상품권 50만원\, 주한중국대사관 명의 상장\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113189
 URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113189
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -1254,7 +1170,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:df704f68f9-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:[마감] 2026년 청년창업가 정주여건 지원 창업기업 모집 공고(대구 AI 활용 청년 기술창업 지원사업)
@@ -1268,7 +1184,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:06871bb413-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:[마감] 「2026년 경남형 스타트업 액셀러레이팅 지원사업」 (AI 리그\, 콘텐츠 리그\, 신산업 리그) 참여기업 모집공고
@@ -1281,22 +1197,8 @@ DESCRIPTION:[마감] 「2026년 경남형 스타트업 액셀러레이팅 지원
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:8c073230c1-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:[마감] [YBM] 수능 영어 부스터 AI영상 공모전
-DESCRIPTION:주식회사 와이비엠\n대상 대상 제한 없음\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://linkareer.com/activity/367363
-URL:https://linkareer.com/activity/367363
-BEGIN:VALARM
-TRIGGER:-P2D
-ACTION:DISPLAY
-DESCRIPTION:[마감] [YBM] 수능 영어 부스터 AI영상 공모전
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:83b445a283-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:[마감] AI 불씨
@@ -1310,7 +1212,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:83b445a283-ev2@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:[일정] AI 불씨
@@ -1323,12 +1225,54 @@ DESCRIPTION:[일정] AI 불씨
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:8c073230c1-end@korea-ai-contest-tracker
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:[마감] [YBM] 수능 영어 부스터 AI영상 공모전
+DESCRIPTION:주식회사 와이비엠\n대상 대상 제한 없음\nhttps://linkareer.com/activity/367363
+URL:https://linkareer.com/activity/367363
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:[마감] [YBM] 수능 영어 부스터 AI영상 공모전
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8c073230c1-ev1@korea-ai-contest-tracker
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:[일정] [YBM] 수능 영어 부스터 AI영상 공모전
+DESCRIPTION:주식회사 와이비엠\n대상 대상 제한 없음\nhttps://linkareer.com/activity/367363
+URL:https://linkareer.com/activity/367363
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:[일정] [YBM] 수능 영어 부스터 AI영상 공모전
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8c073230c1-ev2@korea-ai-contest-tracker
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:[일정] [YBM] 수능 영어 부스터 AI영상 공모전
+DESCRIPTION:주식회사 와이비엠\n대상 대상 제한 없음\nhttps://linkareer.com/activity/367363
+URL:https://linkareer.com/activity/367363
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:[일정] [YBM] 수능 영어 부스터 AI영상 공모전
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:8de3b8d60a-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:[마감] [saaskr] 2026 saaskr 게임 어워드 — AI로 만든 웹게임 연말 시상
-DESCRIPTION:saaskr\n상금 없음(확인서·배너·블로그 소개)\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112862
+DESCRIPTION:saaskr\n상금 없음(확인서·배너·블로그 소개)\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112862
 URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112862
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -1338,39 +1282,81 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f180dab498-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-SUMMARY:[마감] [매일경제] 매경 AladdinX AI 창업경진대회 (총 상금 1\,700만원)
+SUMMARY:[마감] [매일경제] 매경 AladdinX AI 창업경진대회
 DESCRIPTION:매일경제\n상금 1\,000만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113354
 URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113354
 BEGIN:VALARM
 TRIGGER:-P2D
 ACTION:DISPLAY
-DESCRIPTION:[마감] [매일경제] 매경 AladdinX AI 창업경진대회 (총 상금 1\,700만원)
+DESCRIPTION:[마감] [매일경제] 매경 AladdinX AI 창업경진대회
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f180dab498-ev0@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-SUMMARY:[일정] [매일경제] 매경 AladdinX AI 창업경진대회 (총 상금 1\,700만원)
+SUMMARY:[일정] [매일경제] 매경 AladdinX AI 창업경진대회
 DESCRIPTION:매일경제\n상금 1\,000만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113354
 URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113354
 BEGIN:VALARM
 TRIGGER:-P2D
 ACTION:DISPLAY
-DESCRIPTION:[일정] [매일경제] 매경 AladdinX AI 창업경진대회 (총 상금 1\,700만원)
+DESCRIPTION:[일정] [매일경제] 매경 AladdinX AI 창업경진대회
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:244804015c-end@korea-ai-contest-tracker
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:[마감] [참가팀 모집] 2026 제주 AX 해커톤 제주의 문제\, AI로 풀다
+DESCRIPTION:jejuaxisland\nhttps://event-us.kr/jejuaxisland/event/141392
+URL:https://event-us.kr/jejuaxisland/event/141392
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:[마감] [참가팀 모집] 2026 제주 AX 해커톤 제주의 문제\, AI로 풀다
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:244804015c-ev0@korea-ai-contest-tracker
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:[일정] [참가팀 모집] 2026 제주 AX 해커톤 제주의 문제\, AI로 풀다
+DESCRIPTION:jejuaxisland\nhttps://event-us.kr/jejuaxisland/event/141392
+URL:https://event-us.kr/jejuaxisland/event/141392
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:[일정] [참가팀 모집] 2026 제주 AX 해커톤 제주의 문제\, AI로 풀다
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4f4a599e42-end@korea-ai-contest-tracker
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:[마감] 더마드라이 AI디어 영상 광고 공모전
+DESCRIPTION:(주)트루석세스헬스앤메디컬\n대상 대학생\nhttps://linkareer.com/activity/368649
+URL:https://linkareer.com/activity/368649
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:[마감] 더마드라이 AI디어 영상 광고 공모전
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2b7e938211-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:[마감] 세종사이버대학교 전국민 AI 공모전 (AI 불씨)
-DESCRIPTION:세종사이버대학교\n상금 200만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112787
+DESCRIPTION:세종사이버대학교\n상금 200만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112787
 URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112787
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -1380,7 +1366,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9a8c678218-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:[마감] 제1회 제주어 AI 음악 경진대회 N 새글
@@ -1394,7 +1380,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c2e6adfb20-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:[마감] [데이콘]HAI(하이)! Hecto AI × Wallet Service Challenge(~12/21)
@@ -1408,7 +1394,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:10af187a91-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:[마감] 2027년 정보통신 및 정보문화 유공 정부포상 계획 공고
@@ -1421,12 +1407,26 @@ DESCRIPTION:[마감] 2027년 정보통신 및 정보문화 유공 정부포상 �
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:bef8dca96f-end@korea-ai-contest-tracker
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:[마감] 생성형 AI 레드팀(Red Team) 챌린지 - 과학기술정보통신부 장관상 / 300만원 상금 수여
+DESCRIPTION:selectstar\nhttps://event-us.kr/selectstar/event/141606
+URL:https://event-us.kr/selectstar/event/141606
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:[마감] 생성형 AI 레드팀(Red Team) 챌린지 - 과학기술정보통신부 장관상 / 300만원 상금 수여
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:74bab4965a-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:[마감] [부산과학기술대학교·KNN] 2026 부산 미래 직업·평생교육 AI 영상 공모전
-DESCRIPTION:부산과학기술대학교\n상금 100만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\, 기타\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112819
+DESCRIPTION:부산과학기술대학교\n상금 100만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\, 기타\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112819
 URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112819
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -1436,11 +1436,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9b6a55b98c-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:[마감] 제6회 플라이하이 AI 패션 디자인 고교 콘테스트
-DESCRIPTION:(주) 라사라패션교육개발\n상금 50만원\n대상 고등학생\, 동 연령대 청소년\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=110707
+DESCRIPTION:(주) 라사라패션교육개발\n상금 50만원\n대상 고등학생\, 동 연령대 청소년\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=110707
 URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=110707
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -1450,11 +1450,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9b6a55b98c-ev0@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:[일정] 제6회 플라이하이 AI 패션 디자인 고교 콘테스트
-DESCRIPTION:(주) 라사라패션교육개발\n상금 50만원\n대상 고등학생\, 동 연령대 청소년\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=110707
+DESCRIPTION:(주) 라사라패션교육개발\n상금 50만원\n대상 고등학생\, 동 연령대 청소년\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=110707
 URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=110707
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -1464,7 +1464,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6167f612ed-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:[마감] [충북] 2026년 AX 수준진단ㆍ컨설팅 수요기업 수시 모집 공고
@@ -1478,7 +1478,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:811e65d987-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:[마감] 2026 CWNU SW-DNA² 챌린지 대학생 AI·SW 경진대회
@@ -1492,11 +1492,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f891df760d-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:[마감] NEXMUSE AI Music Video Contest 2027
-DESCRIPTION:AI아트\n상금 1\,000만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=111919
+DESCRIPTION:AI아트\n상금 1\,000만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=111919
 URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=111919
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -1505,54 +1505,40 @@ DESCRIPTION:[마감] NEXMUSE AI Music Video Contest 2027
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:3094ac2d79-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+UID:097aa53202-end@korea-ai-contest-tracker
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-SUMMARY:[마감] [한국프로세스혁신협회] 2026 AI 서비스 기획 공모전
-DESCRIPTION:한국프로세스혁신협회\n상금 1\,000만원\n대상 대학생\, 직장인/일반인\nhttps://linkareer.com/activity/359841
-URL:https://linkareer.com/activity/359841
+SUMMARY:[마감] [한국프로세스혁신협회] 2026 AI 서비스 기획 공모전 | 최대 1364만원 전액 국비지원 AI 캠퍼스 과정 연계
+DESCRIPTION:kpii\nhttps://event-us.kr/kpii/event/129575
+URL:https://event-us.kr/kpii/event/129575
 BEGIN:VALARM
 TRIGGER:-P2D
 ACTION:DISPLAY
-DESCRIPTION:[마감] [한국프로세스혁신협회] 2026 AI 서비스 기획 공모전
+DESCRIPTION:[마감] [한국프로세스혁신협회] 2026 AI 서비스 기획 공모전 | 최대 1364만원 전액 국비지원 AI 캠퍼스 과정 연계
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ef8ca2b05b-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:[마감] [CPU AI 설교연구소 x 미주복음방송(KGBC)] AI와 신학 논문 공모전
-DESCRIPTION:CPU AI 설교연구소 x 미주복음방송(KGBC)\nhttps://www.wevity.com/?c=find&s=1&gbn=view&ix=111065
-URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=111065
+UID:da6b68fdf4-end@korea-ai-contest-tracker
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:[마감] 한국벤처투자 '스타트업에 날개를!' 대국민 AI 영상 공모전
+DESCRIPTION:한국벤처투자\n상금 기타\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113388
+URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113388
 BEGIN:VALARM
 TRIGGER:-P2D
 ACTION:DISPLAY
-DESCRIPTION:[마감] [CPU AI 설교연구소 x 미주복음방송(KGBC)] AI와 신학 논문 공모전
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2263f516f8-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:[마감] 공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께!
-DESCRIPTION:교정의 신\nhttps://www.wevity.com/?c=find&s=1&gbn=view&ix=111812
-URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=111812
-BEGIN:VALARM
-TRIGGER:-P2D
-ACTION:DISPLAY
-DESCRIPTION:[마감] 공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께!
+DESCRIPTION:[마감] 한국벤처투자 '스타트업에 날개를!' 대국민 AI 영상 공모전
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:83a30877fc-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[마감] 2026 AI 플레이 콘텐츠 제작 공모전
-DESCRIPTION:중앙대학교\n상금 30만원\n대상 기타\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112189
+DESCRIPTION:중앙대학교\n상금 30만원\n대상 기타\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112189
 URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112189
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -1562,11 +1548,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c1ba958729-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[마감] 2026 SCENE AI·실사 숏드라마 공모전
-DESCRIPTION:SCENE\n상금 300만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112913
+DESCRIPTION:SCENE\n상금 300만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112913
 URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112913
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -1576,7 +1562,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b3db27777f-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[마감] 2026 디지털커머스 전문기관(소담스퀘어 in 전주) 소상공인 지원 프로그램 지원대상 모집 공고
@@ -1590,7 +1576,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:795d9c9729-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[마감] 2026년 AI기반 슬립테크 국제협력 실증 확산 지원사업 기업지원 공고(미국 FDA or 유럽 MDR 임상시험 지원)
@@ -1604,7 +1590,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:969ab11846-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[마감] 2026년 지역ㆍ산업 맞춤형 인력양성사업 무료교육 참여자 및 참여기업 모집 공고
@@ -1617,8 +1603,22 @@ DESCRIPTION:[마감] 2026년 지역ㆍ산업 맞춤형 인력양성사업 무료
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:ef8ca2b05b-end@korea-ai-contest-tracker
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:[마감] [CPU AI 설교연구소 x 미주복음방송(KGBC)] AI와 신학 논문 공모전
+DESCRIPTION:CPU AI 설교연구소 x 미주복음방송(KGBC)\nhttps://www.wevity.com/?c=find&s=1&gbn=view&ix=111065
+URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=111065
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:[마감] [CPU AI 설교연구소 x 미주복음방송(KGBC)] AI와 신학 논문 공모전
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:3170844273-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[마감] [경기] 안산시 2026년 특화역량 BI 육성지원사업 ICTㆍSW 창업 컨설팅 지원 참여기업 모집 공고
@@ -1632,7 +1632,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:de6e1c1564-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[마감] [경북] 2026년 제조업AI융합기반조성사업 경북AX랩 활용기업 모집 공고
@@ -1646,7 +1646,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:91aa4e8227-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[마감] [부산] 2026년 AI실증지원센터 고성능 컴퓨터(HPC) 이용 지원사업 모집 공고
@@ -1659,8 +1659,36 @@ DESCRIPTION:[마감] [부산] 2026년 AI실증지원센터 고성능 컴퓨터(H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:24c9c8e855-end@korea-ai-contest-tracker
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:[마감] [울산] 2026년 자동차산업 미래차 전환을 위한 생태계 구축사업 수혜기업 모집 공고
+DESCRIPTION:울산광역시\n대상 중소기업\nhttps://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128226
+URL:https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128226
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:[마감] [울산] 2026년 자동차산업 미래차 전환을 위한 생태계 구축사업 수혜기업 모집 공고
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2263f516f8-end@korea-ai-contest-tracker
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:[마감] 공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께!
+DESCRIPTION:교정의 신\nhttps://www.wevity.com/?c=find&s=1&gbn=view&ix=111812
+URL:https://www.wevity.com/?c=find&s=1&gbn=view&ix=111812
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:[마감] 공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께!
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:fa33f370a5-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[마감] 데이터 분석 공모전 연합동아리 Discovery
@@ -1674,7 +1702,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7e754b8848-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[마감] 빅데이터 공모전 연합동아리 LOGICAL
@@ -1688,7 +1716,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:95a769f2c0-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[마감] 세종사이버대학교 정보보호학과 '나를 지키는 1분\, 디지털 호신술 챌린지' 공모전
@@ -1702,7 +1730,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0c8a026434-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[마감] 제32회 도시연구세미나 발표공모 - AI와 도시
@@ -1715,10 +1743,24 @@ DESCRIPTION:[마감] 제32회 도시연구세미나 발표공모 - AI와 도시
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:ed4ee24747-end@korea-ai-contest-tracker
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:[마감] [데이콘] 월간 해커톤: HUMAN IN THE LOOP(~01/04)
+DESCRIPTION:데이콘 주식회사\n대상 대상 제한 없음\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://linkareer.com/activity/368430
+URL:https://linkareer.com/activity/368430
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:[마감] [데이콘] 월간 해커톤: HUMAN IN THE LOOP(~01/04)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:5b0fc459b7-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270106
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
 SUMMARY:[마감] [방송미디어통신위원회] 제12회 한국문화AI영상대전
 DESCRIPTION:방송미디어통신위원회\n대상 초등학생 \, 중학생 \, 고등학생\nhttps://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202610210002
 URL:https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202610210002
@@ -1730,11 +1772,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6be096edc9-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:[마감] 제1회 서울국제AI광고영상제 (SIADAFF)
-DESCRIPTION:주식회사 케이미디어진흥원\n상금 100만원\n대상 고등학생\, 대학생\, 일반인\, 기업\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113194
+DESCRIPTION:주식회사 케이미디어진흥원\n상금 100만원\n대상 고등학생\, 대학생\, 일반인\, 기업\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113194
 URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113194
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -1744,7 +1786,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:42df0ae024-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:[마감] 2027 제2회 Superb AI X BDAI Vision AI 해커톤
@@ -1758,7 +1800,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:76d6ac5fd2-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:[마감] AI 역사 콘텐츠 공모전
@@ -1772,7 +1814,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7e822aa9d3-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:[마감] [청년 콘텐츠 공모전] 《인간인 줄 알았는데\, AI였습니다.》
@@ -1786,7 +1828,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c91aa021b8-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:[마감] 제1회 멜로이 대학생 AI 채팅 콘텐츠 공모전
@@ -1799,12 +1841,40 @@ DESCRIPTION:[마감] 제1회 멜로이 대학생 AI 채팅 콘텐츠 공모전
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:5730f4e7ae-end@korea-ai-contest-tracker
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:[마감] 제주·인천·AWS 글로벌 AI × SPACE 챌린지｜AI·우주항공 데이터 교육·프로젝트·해커톤
+DESCRIPTION:hellojejuhackathon\nhttps://event-us.kr/hellojejuhackathon/event/141593
+URL:https://event-us.kr/hellojejuhackathon/event/141593
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:[마감] 제주·인천·AWS 글로벌 AI × SPACE 챌린지｜AI·우주항공 데이터 교육·프로젝트·해커톤
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5730f4e7ae-ev0@korea-ai-contest-tracker
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:[일정] 제주·인천·AWS 글로벌 AI × SPACE 챌린지｜AI·우주항공 데이터 교육·프로젝트·해커톤
+DESCRIPTION:hellojejuhackathon\nhttps://event-us.kr/hellojejuhackathon/event/141593
+URL:https://event-us.kr/hellojejuhackathon/event/141593
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:[일정] 제주·인천·AWS 글로벌 AI × SPACE 챌린지｜AI·우주항공 데이터 교육·프로젝트·해커톤
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:35c8930651-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:[마감] 2026–27 스토리리그 AI 영상 예고편 공모전
-DESCRIPTION:티엔제이인터내셔널\n상금 200만원\n대상 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 기타\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112499
+DESCRIPTION:티엔제이인터내셔널\n상금 200만원\n대상 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 기타\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112499
 URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112499
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -1814,7 +1884,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f90a41535e-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:[마감] 2026 스마트농업 AI 경진대회 (딸기 원격재배)
@@ -1828,7 +1898,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:004edaf034-ev0@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:[일정] Capture\, Explain\, Defend — AI Cybersecurity Hackathon
@@ -1841,40 +1911,12 @@ DESCRIPTION:[일정] Capture\, Explain\, Defend — AI Cybersecurity Hackathon
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:c6e5500534-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:[마감] [영덕/무료] AI 교육부터 아로마·케이크 클래스까지! ✨ 2026 경북청년인생설계학교(영덕 편) 참여자 모집 (전 회차 참여 시 멀티탭 증정)
-DESCRIPTION:경상북도/경북여성정책개발원\nhttps://www.allforyoung.com/posts/91001
-URL:https://www.allforyoung.com/posts/91001
-BEGIN:VALARM
-TRIGGER:-P2D
-ACTION:DISPLAY
-DESCRIPTION:[마감] [영덕/무료] AI 교육부터 아로마·케이크 클래스까지! ✨ 2026 경북청년인생설계학교(영덕 편) 참여자 모집 (전 회차 참여 시 멀티탭 증정)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:c6e5500534-start@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:[접수 시작] [영덕/무료] AI 교육부터 아로마·케이크 클래스까지! ✨ 2026 경북청년인생설계학교(영덕 편) 참여자 모집 (전 회차 참여 시 멀티탭 증정)
-DESCRIPTION:경상북도/경북여성정책개발원\nhttps://www.allforyoung.com/posts/91001
-URL:https://www.allforyoung.com/posts/91001
-BEGIN:VALARM
-TRIGGER:-P2D
-ACTION:DISPLAY
-DESCRIPTION:[접수 시작] [영덕/무료] AI 교육부터 아로마·케이크 클래스까지! ✨ 2026 경북청년인생설계학교(영덕 편) 참여자 모집 (전 회차 참여 시 멀티탭 증정)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:a5b3de1a2d-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:[마감] 뉴테이크 AI 영상 공모전 - NEW TAKE ON AI
-DESCRIPTION:뉴테이크\n상금 20000000\n대상 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 기타\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113271
+DESCRIPTION:뉴테이크\n상금 20000000\n대상 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 기타\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113271
 URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113271
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -1884,11 +1926,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a5b3de1a2d-start@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:[접수 시작] 뉴테이크 AI 영상 공모전 - NEW TAKE ON AI
-DESCRIPTION:뉴테이크\n상금 20000000\n대상 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 기타\n※ 마감일 출처마다 다름 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113271
+DESCRIPTION:뉴테이크\n상금 20000000\n대상 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 기타\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113271
 URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113271
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -1898,7 +1940,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:99b67a5bc8-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:[마감] 2027년 스마트공장 구축지원사업 모집 공고
@@ -1912,7 +1954,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:99b67a5bc8-start@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:[접수 시작] 2027년 스마트공장 구축지원사업 모집 공고
@@ -1926,7 +1968,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3b72db448b-end@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20280110
 DTEND;VALUE=DATE:20280111
 SUMMARY:[마감] 2027 제 2회 Superb AI X BDAI Vision AI Hackathon
@@ -1940,7 +1982,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3b72db448b-start@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20271116
 DTEND;VALUE=DATE:20271117
 SUMMARY:[접수 시작] 2027 제 2회 Superb AI X BDAI Vision AI Hackathon
@@ -1953,50 +1995,8 @@ DESCRIPTION:[접수 시작] 2027 제 2회 Superb AI X BDAI Vision AI Hackathon
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:be219125f6-ev0@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:[일정] 제3회 K-ROBOTICS Startup CUP
-DESCRIPTION:KAIST 등\n대상 로봇 예비·초기창업자\n※ 마감일 확인 필요 — 원문 확인\nhttps://www.onoffmix.com/event/347634
-URL:https://www.onoffmix.com/event/347634
-BEGIN:VALARM
-TRIGGER:-P2D
-ACTION:DISPLAY
-DESCRIPTION:[일정] 제3회 K-ROBOTICS Startup CUP
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:e813b9962d-ev0@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:[일정] 제3회 부산국제AI영화제(BIAIF) 출품 공모
-DESCRIPTION:영화의전당(부산)\n상금 비경쟁 공모(순위 시상 없음\, 상영·창작 지원)\n대상 전 세계 누구나(AI 영화 창작자)\n※ 마감일 확인 필요 — 원문 확인\nhttps://biaif.dureraum.org/main
-URL:https://biaif.dureraum.org/main
-BEGIN:VALARM
-TRIGGER:-P2D
-ACTION:DISPLAY
-DESCRIPTION:[일정] 제3회 부산국제AI영화제(BIAIF) 출품 공모
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:7c32bcb4a3-ev1@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:[일정] 2026 정보보호 정책제안 공모전
-DESCRIPTION:과학기술정보통신부\n상금 200만원\n대상 대학생\, 대학원생\n※ 마감일 확인 필요 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=109034
-URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=109034
-BEGIN:VALARM
-TRIGGER:-P2D
-ACTION:DISPLAY
-DESCRIPTION:[일정] 2026 정보보호 정책제안 공모전
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:21277e2df4-ev2@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[일정] Hello World AI 해커톤
@@ -2010,7 +2010,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3b7016ca7f-ev2@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:[일정] 2026 AI 활용 숏폼 영상 공모전『나의 공단\, 나의 이야기』
@@ -2024,7 +2024,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:52d39bece2-ev5@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:[일정] LOTTE AX CHALLENGE 2026
@@ -2038,7 +2038,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:52d39bece2-ev6@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:[일정] LOTTE AX CHALLENGE 2026
@@ -2052,7 +2052,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a623ee2b15-ev5@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:[일정] 2026 AI 활용 전국 대학생 창업 해커톤 참가자 모집
@@ -2066,7 +2066,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a623ee2b15-ev6@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[일정] 2026 AI 활용 전국 대학생 창업 해커톤 참가자 모집
@@ -2080,7 +2080,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4f3fe0544d-ev6@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:[일정] [산사람 x AI-Kive] 진짜 오타쿠 AI MV 챌린지
@@ -2094,7 +2094,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4f3fe0544d-ev7@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:[일정] [산사람 x AI-Kive] 진짜 오타쿠 AI MV 챌린지
@@ -2108,7 +2108,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a43f628830-ev6@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:[일정] [채용/해커톤] 일본 IT 기업 주최 채용연계형 해커톤
@@ -2122,7 +2122,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6d13505a2d-ev12@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[일정] AI 콘텐츠 페스티벌 2026
@@ -2136,7 +2136,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4e7d39e38f-ev4@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:[일정] 제1회 AI 국제사진대전
@@ -2150,7 +2150,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2e3cac82ad-ev2@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:[일정] 2026 CTS 국제 AI 단편영화 제작지원사업
@@ -2164,7 +2164,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f082c20d3c-ev9@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:[일정] 2026 진안고원 치유골목 AI 쇼츠영상 콘테스트
@@ -2178,7 +2178,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f082c20d3c-ev10@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[일정] 2026 진안고원 치유골목 AI 쇼츠영상 콘테스트
@@ -2192,7 +2192,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:809848f78a-ev0@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:[일정] 제1회 전국 대학생 AI 재무설계 콘테스트 「AFPK 영 플래너 챌린지 2026」
@@ -2206,7 +2206,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:809848f78a-ev1@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:[일정] 제1회 전국 대학생 AI 재무설계 콘테스트 「AFPK 영 플래너 챌린지 2026」
@@ -2220,7 +2220,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:404160e5e1-ev1@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:[일정] 제2회 AI전자그림책 공모전 - AI 이야기 숲
@@ -2234,7 +2234,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:404160e5e1-ev2@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:[일정] 제2회 AI전자그림책 공모전 - AI 이야기 숲
@@ -2248,7 +2248,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:84b840cc3e-ev2@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:[일정] 2026 대구광역시 기후·환경·탄소중립 공공 데이터 AI 활용대회
@@ -2261,22 +2261,8 @@ DESCRIPTION:[일정] 2026 대구광역시 기후·환경·탄소중립 공공 �
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:28b0f450e2-ev1@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:[일정] 2026 성평등 AI 벤치마크 챌린지 참가팀 모집
-DESCRIPTION:성평등가족부\n상금 150만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\n※ 마감일 확인 필요 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112717
-URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112717
-BEGIN:VALARM
-TRIGGER:-P2D
-ACTION:DISPLAY
-DESCRIPTION:[일정] 2026 성평등 AI 벤치마크 챌린지 참가팀 모집
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:001312d772-ev1@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:[일정] 2026 제주 청소년 AI 리터러시 영상 공모전
@@ -2290,7 +2276,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:001312d772-ev2@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:[일정] 2026 제주 청소년 AI 리터러시 영상 공모전
@@ -2303,22 +2289,8 @@ DESCRIPTION:[일정] 2026 제주 청소년 AI 리터러시 영상 공모전
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:b6d90b6130-ev1@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:[일정] 당신의 AI 활용 꿀팁을 공유해주세요!
-DESCRIPTION:한국정보통신기술협회\n상금 기타\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\n※ 마감일 확인 필요 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112506
-URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112506
-BEGIN:VALARM
-TRIGGER:-P2D
-ACTION:DISPLAY
-DESCRIPTION:[일정] 당신의 AI 활용 꿀팁을 공유해주세요!
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:b6d90b6130-ev2@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:[일정] 당신의 AI 활용 꿀팁을 공유해주세요!
@@ -2332,7 +2304,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6e5b0c7433-ev11@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:[일정] 산림공공데이터 활용 사례 공모
@@ -2346,7 +2318,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8dfb3eb436-ev1@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[일정] 나무엑스 AI 숏폼 공모전
@@ -2359,36 +2331,8 @@ DESCRIPTION:[일정] 나무엑스 AI 숏폼 공모전
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:26acd0ae6b-ev15@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:[일정] 신한 스퀘어브릿지 청년 해커톤 4기 참가자 모집
-DESCRIPTION:신한금융희망재단\n대상 대학생 \, 대학원생 \, 일반인\n※ 마감일 확인 필요 — 원문 확인\nhttps://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611120022
-URL:https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611120022
-BEGIN:VALARM
-TRIGGER:-P2D
-ACTION:DISPLAY
-DESCRIPTION:[일정] 신한 스퀘어브릿지 청년 해커톤 4기 참가자 모집
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:26acd0ae6b-ev16@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:[일정] 신한 스퀘어브릿지 청년 해커톤 4기 참가자 모집
-DESCRIPTION:신한금융희망재단\n대상 대학생 \, 대학원생 \, 일반인\n※ 마감일 확인 필요 — 원문 확인\nhttps://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611120022
-URL:https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611120022
-BEGIN:VALARM
-TRIGGER:-P2D
-ACTION:DISPLAY
-DESCRIPTION:[일정] 신한 스퀘어브릿지 청년 해커톤 4기 참가자 모집
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:26acd0ae6b-ev17@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:[일정] 신한 스퀘어브릿지 청년 해커톤 4기 참가자 모집
@@ -2402,7 +2346,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:26acd0ae6b-ev18@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:[일정] 신한 스퀘어브릿지 청년 해커톤 4기 참가자 모집
@@ -2416,7 +2360,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:26acd0ae6b-ev19@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:[일정] 신한 스퀘어브릿지 청년 해커톤 4기 참가자 모집
@@ -2430,7 +2374,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:26acd0ae6b-ev20@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:[일정] 신한 스퀘어브릿지 청년 해커톤 4기 참가자 모집
@@ -2444,7 +2388,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:26acd0ae6b-ev21@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:[일정] 신한 스퀘어브릿지 청년 해커톤 4기 참가자 모집
@@ -2458,7 +2402,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8ab2565a26-ev1@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:[일정] 하나은행 『하나원픽 CUP AI 게임창작대회』
@@ -2472,7 +2416,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2c1fbcbc2e-ev2@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:[일정] 2026 경산시 AI 미디어 콘텐츠 공모전
@@ -2486,7 +2430,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cfd77ac5cc-ev1@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:[일정] 2026 한국세라믹기술원 AI 영상 공모전 (세라믹이 사라진 세상)
@@ -2500,7 +2444,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:693b6b3af5-ev3@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:[일정] 2026 포항시 AI 솔루션 아이디어 대회
@@ -2514,7 +2458,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:693b6b3af5-ev4@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[일정] 2026 포항시 AI 솔루션 아이디어 대회
@@ -2528,7 +2472,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6b9008b268-ev1@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:[일정] 제3회 생성형 AI 경진대회 (초·중·고 학생문화경진대회)
@@ -2542,7 +2486,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6b9008b268-ev2@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:[일정] 제3회 생성형 AI 경진대회 (초·중·고 학생문화경진대회)
@@ -2556,7 +2500,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5c19c21a75-ev8@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:[일정] 2026 동남권 이노베이션 해커톤 ICT INNOHACK
@@ -2570,7 +2514,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5c19c21a75-ev9@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:[일정] 2026 동남권 이노베이션 해커톤 ICT INNOHACK
@@ -2584,7 +2528,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5c19c21a75-ev10@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[일정] 2026 동남권 이노베이션 해커톤 ICT INNOHACK
@@ -2598,7 +2542,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:004e3cfd88-ev0@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:[일정] 제2회 2026 대한민국 AI 창조공모대전
@@ -2612,7 +2556,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:004e3cfd88-ev1@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:[일정] 제2회 2026 대한민국 AI 창조공모대전
@@ -2626,7 +2570,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:004e3cfd88-ev2@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:[일정] 제2회 2026 대한민국 AI 창조공모대전
@@ -2640,7 +2584,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:770367001f-ev1@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:[일정] TripPups AI Game Hackathon 2026
@@ -2654,7 +2598,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:770367001f-ev2@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:[일정] TripPups AI Game Hackathon 2026
@@ -2668,7 +2612,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:778e0ad31a-ev0@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:[일정] 『2026 SVC Seoul AI 해커톤』 | 현대건설과 함께하는 주거생활 AI 아이디어 도전
@@ -2682,7 +2626,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:778e0ad31a-ev1@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:[일정] 『2026 SVC Seoul AI 해커톤』 | 현대건설과 함께하는 주거생활 AI 아이디어 도전
@@ -2696,11 +2640,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c925e716d4-ev10@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:[일정] 듀라텍스 몽그리귀마개 AI 사진\, 영상 공모전
-DESCRIPTION:비타그램\n상금 기타\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113113
+DESCRIPTION:비타그램\n상금 기타\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\n※ 마감일 확인 필요 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113113
 URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113113
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -2710,11 +2654,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c925e716d4-ev11@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:[일정] 듀라텍스 몽그리귀마개 AI 사진\, 영상 공모전
-DESCRIPTION:비타그램\n상금 기타\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113113
+DESCRIPTION:비타그램\n상금 기타\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\n※ 마감일 확인 필요 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113113
 URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113113
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -2724,11 +2668,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c925e716d4-ev12@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[일정] 듀라텍스 몽그리귀마개 AI 사진\, 영상 공모전
-DESCRIPTION:비타그램\n상금 기타\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113113
+DESCRIPTION:비타그램\n상금 기타\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\n※ 마감일 확인 필요 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113113
 URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113113
 BEGIN:VALARM
 TRIGGER:-P2D
@@ -2737,22 +2681,8 @@ DESCRIPTION:[일정] 듀라텍스 몽그리귀마개 AI 사진\, 영상 공모�
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:e999667dc1-ev2@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:[일정] 2026 (사)한국화훼자조금협의회 30초 AI 영상 공모전
-DESCRIPTION:(사)한국화훼자조금협의회\n대상 대상 제한 없음\n※ 마감일 확인 필요 — 원문 확인\nhttps://linkareer.com/activity/363177
-URL:https://linkareer.com/activity/363177
-BEGIN:VALARM
-TRIGGER:-P2D
-ACTION:DISPLAY
-DESCRIPTION:[일정] 2026 (사)한국화훼자조금협의회 30초 AI 영상 공모전
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:08e208cb38-ev4@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:[일정] 2026 AI·데이터 기반 융복합 기업가정신 아이디어 공모전
@@ -2766,7 +2696,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:08e208cb38-ev5@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:[일정] 2026 AI·데이터 기반 융복합 기업가정신 아이디어 공모전
@@ -2780,7 +2710,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7ffe266abe-ev3@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:[일정] 2026 귀뚜라미 AI 숏폼 영상 챌린지 (내용 수정)
@@ -2794,7 +2724,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7ffe266abe-ev4@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:[일정] 2026 귀뚜라미 AI 숏폼 영상 챌린지 (내용 수정)
@@ -2808,7 +2738,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7ffe266abe-ev5@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:[일정] 2026 귀뚜라미 AI 숏폼 영상 챌린지 (내용 수정)
@@ -2822,7 +2752,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7ffe266abe-ev6@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:[일정] 2026 귀뚜라미 AI 숏폼 영상 챌린지 (내용 수정)
@@ -2836,7 +2766,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4e7aa8dec5-ev0@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:[일정] [제3회] 매경 AI 광고 공모전 대한민국 AI 광고대상
@@ -2850,7 +2780,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4e7aa8dec5-ev1@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:[일정] [제3회] 매경 AI 광고 공모전 대한민국 AI 광고대상
@@ -2864,7 +2794,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4e7aa8dec5-ev2@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:[일정] [제3회] 매경 AI 광고 공모전 대한민국 AI 광고대상
@@ -2878,7 +2808,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:77a664eef6-ev1@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[일정] 문경시 관광 AI영상 공모전
@@ -2892,7 +2822,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fc5c0b5041-ev1@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:[일정] 제1회 대한민국 AI창작문학상
@@ -2906,7 +2836,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fc5c0b5041-ev2@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:[일정] 제1회 대한민국 AI창작문학상
@@ -2919,22 +2849,8 @@ DESCRIPTION:[일정] 제1회 대한민국 AI창작문학상
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:42d97162e1-ev21@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:[일정] 제3회 대한민국인공지능영화제 서포터즈 모집
-DESCRIPTION:대한민국인공지능영화제\n대상 대학생 \, 일반인\n※ 마감일 확인 필요 — 원문 확인\nhttps://www.contestkorea.com/sub/view.php?int_gbn=2&str_no=202611120046
-URL:https://www.contestkorea.com/sub/view.php?int_gbn=2&str_no=202611120046
-BEGIN:VALARM
-TRIGGER:-P2D
-ACTION:DISPLAY
-DESCRIPTION:[일정] 제3회 대한민국인공지능영화제 서포터즈 모집
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:42d97162e1-ev22@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:[일정] 제3회 대한민국인공지능영화제 서포터즈 모집
@@ -2948,7 +2864,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:42d97162e1-ev23@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:[일정] 제3회 대한민국인공지능영화제 서포터즈 모집
@@ -2962,7 +2878,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:42d97162e1-ev24@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:[일정] 제3회 대한민국인공지능영화제 서포터즈 모집
@@ -2976,7 +2892,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:42d97162e1-ev25@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:[일정] 제3회 대한민국인공지능영화제 서포터즈 모집
@@ -2990,7 +2906,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:42d97162e1-ev26@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:[일정] 제3회 대한민국인공지능영화제 서포터즈 모집
@@ -3004,7 +2920,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:42d97162e1-ev27@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:[일정] 제3회 대한민국인공지능영화제 서포터즈 모집
@@ -3018,7 +2934,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:42d97162e1-ev28@korea-ai-contest-tracker
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:[일정] 제3회 대한민국인공지능영화제 서포터즈 모집
@@ -3028,6 +2944,34 @@ BEGIN:VALARM
 TRIGGER:-P2D
 ACTION:DISPLAY
 DESCRIPTION:[일정] 제3회 대한민국인공지능영화제 서포터즈 모집
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f89c63928a-ev1@korea-ai-contest-tracker
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:[일정] [한국체육산업개발(주)] 공공데이터 활용 경진대회
+DESCRIPTION:한국체육산업개발(주)\n상금 300만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\, 기타\n※ 마감일 확인 필요 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112631
+URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112631
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:[일정] [한국체육산업개발(주)] 공공데이터 활용 경진대회
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f89c63928a-ev2@korea-ai-contest-tracker
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:[일정] [한국체육산업개발(주)] 공공데이터 활용 경진대회
+DESCRIPTION:한국체육산업개발(주)\n상금 300만원\n대상 어린이\, 초등학생\, 중학생\, 고등학생\, 동 연령대 청소년\, 대학생\, 대학원생\, 일반인\, 제한 없음\, 기타\n※ 마감일 확인 필요 — 원문 확인\nhttps://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112631
+URL:https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112631
+BEGIN:VALARM
+TRIGGER:-P2D
+ACTION:DISPLAY
+DESCRIPTION:[일정] [한국체육산업개발(주)] 공공데이터 활용 경진대회
 END:VALARM
 END:VEVENT
 END:VCALENDAR
