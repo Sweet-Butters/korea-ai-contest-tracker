@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T21:14:48+00:00",
+ "updatedAt": "2026-12-03T22:30:32+00:00",
  "items": [
   {
    "id": "df707a5354",
@@ -33,7 +33,8 @@
    "lastSeen": "2026-12-04",
    "eventDates": "심사 12.07~12.11 발표 12.12",
    "status": "open",
-   "lastEvent": "2026-12-12"
+   "lastEvent": "2026-12-12",
+   "dateNote": "확인 필요"
   },
   {
    "id": "f7a1dd70b4",
@@ -78,7 +79,7 @@
    },
    "seenBySource": {
     "위비티": "2026-12-04",
-    "링커리어": "2026-12-04"
+    "링커리어": "2026-12-01"
    },
    "host": "충청북도교육청",
    "applyEnd": "2026-12-04",
@@ -126,6 +127,30 @@
    "lastSeen": "2026-12-04",
    "eventDates": "심사 10.09~11.27 발표 11.30",
    "status": "open",
+   "lastEvent": null,
+   "dateNote": "확인 필요"
+  },
+  {
+   "id": "1b3fe7cba0",
+   "name": "2026년 영원한 청년 이상재 디자인 공모전",
+   "firstSeen": "2026-12-04",
+   "sources": {
+    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112657"
+   },
+   "endBySource": {
+    "위비티": "2026-12-04"
+   },
+   "seenBySource": {
+    "위비티": "2026-12-04"
+   },
+   "host": "한서대학교 글로컬대학사업단",
+   "applyEnd": "2026-12-04",
+   "category": "creative",
+   "aiRelated": false,
+   "confidence": "low",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112657",
+   "lastSeen": "2026-12-04",
+   "status": "open",
    "lastEvent": null
   },
   {
@@ -172,9 +197,8 @@
     "링커리어": "2026-12-04"
    },
    "seenBySource": {
-    "씽굿": "2026-12-04",
-    "위비티": "2026-12-04",
-    "링커리어": "2026-12-04"
+    "씽굿": "2026-11-10",
+    "위비티": "2026-12-04"
    },
    "host": "(주)영풍 석포제련소",
    "applyStart": "2026-11-02",
@@ -212,12 +236,8 @@
     "올콘": "2026-12-04"
    },
    "seenBySource": {
-    "요즘것들": "2026-12-04",
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "올콘": "2026-12-03",
-    "Dev-Event": "2026-12-04"
+    "요즘것들": "2026-11-15",
+    "위비티": "2026-12-04"
    },
    "host": "현대모비스",
    "applyEnd": "2026-12-04",
@@ -316,9 +336,7 @@
     "콘테스트코리아": "2026-12-04"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "사단법인 춘천마임축제",
    "applyEnd": "2026-12-04",
@@ -433,9 +451,7 @@
     "콘테스트코리아": "2026-12-04"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "한국WWF",
    "applyEnd": "2026-12-04",
@@ -475,7 +491,8 @@
    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128008",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "ec0cf86f67",
@@ -504,7 +521,8 @@
    "url": "https://linkareer.com/activity/365521",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": "2026-12-04"
+   "lastEvent": "2026-12-04",
+   "dateNote": "확인 필요"
   },
   {
    "id": "5966fba8f9",
@@ -521,9 +539,8 @@
     "요즘것들": "2026-12-04"
    },
    "seenBySource": {
-    "링커리어": "2026-12-04",
-    "위비티": "2026-12-04",
-    "요즘것들": "2026-12-04"
+    "링커리어": "2026-11-24",
+    "위비티": "2026-12-04"
    },
    "host": "(주) 레인보우커뮤니케이션",
    "applyEnd": "2026-12-04",
@@ -608,7 +625,8 @@
    "url": "https://linkareer.com/activity/363255",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "eeb18be528",
@@ -631,7 +649,8 @@
    "url": "https://www.allforyoung.com/posts/90199",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "d5558ff76b",
@@ -690,6 +709,31 @@
    "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112454",
    "lastSeen": "2026-12-04",
    "status": "open",
+   "lastEvent": null,
+   "dateNote": "확인 필요"
+  },
+  {
+   "id": "40b71b3ace",
+   "name": "경기도 청년참여기구 6기 모집 공고",
+   "firstSeen": "2026-11-19",
+   "sources": {
+    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112454"
+   },
+   "endBySource": {
+    "위비티": "2026-12-04"
+   },
+   "seenBySource": {
+    "위비티": "2026-12-04"
+   },
+   "host": "경기도미래세대재단",
+   "applyEnd": "2026-12-04",
+   "region": "경기",
+   "category": "other",
+   "aiRelated": false,
+   "confidence": "low",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112454",
+   "lastSeen": "2026-12-04",
+   "status": "open",
    "lastEvent": null
   },
   {
@@ -720,7 +764,8 @@
    "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113328",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "24b86936fa",
@@ -820,6 +865,33 @@
    "aiRelated": false,
    "confidence": "low",
    "url": "https://www.allforyoung.com/posts/90787",
+   "lastSeen": "2026-11-30",
+   "status": "open",
+   "lastEvent": null,
+   "dateNote": "확인 필요"
+  },
+  {
+   "id": "cf195cdcfc",
+   "name": "신라불교초전지 가족사진 공모전",
+   "firstSeen": "2026-11-20",
+   "sources": {
+    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112437",
+    "링커리어": "https://linkareer.com/activity/368001"
+   },
+   "endBySource": {
+    "위비티": "2026-12-04",
+    "링커리어": "2026-12-04"
+   },
+   "seenBySource": {
+    "위비티": "2026-12-04",
+    "링커리어": "2026-12-01"
+   },
+   "host": "구미도시공사 신라불교초전지",
+   "applyEnd": "2026-12-04",
+   "category": "creative",
+   "aiRelated": false,
+   "confidence": "low",
+   "url": "https://linkareer.com/activity/368001",
    "lastSeen": "2026-12-04",
    "status": "open",
    "lastEvent": null
@@ -869,11 +941,7 @@
     "요즘것들": "2026-12-04"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "콘테스트코리아": "2026-12-04",
-    "요즘것들": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "광주대학교 문예창작과",
    "applyEnd": "2026-12-04",
@@ -910,10 +978,7 @@
     "씽굿": "2026-12-04"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "요즘것들": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "한국한센복지협회",
    "applyEnd": "2026-12-04",
@@ -970,8 +1035,8 @@
    },
    "seenBySource": {
     "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04"
+    "씽굿": "2026-11-25",
+    "링커리어": "2026-11-25"
    },
    "host": "김해시",
    "applyStart": "2026-11-05",
@@ -1034,7 +1099,7 @@
    },
    "seenBySource": {
     "위비티": "2026-12-04",
-    "올콘": "2026-12-04"
+    "올콘": "2026-12-01"
    },
    "host": "기후에너지환경부",
    "applyEnd": "2026-12-05",
@@ -1144,7 +1209,8 @@
    "url": "https://linkareer.com/activity/367661",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "90e0ef3a11",
@@ -1161,9 +1227,9 @@
     "올콘": "2026-12-05"
    },
    "seenBySource": {
-    "링커리어": "2026-12-04",
+    "링커리어": "2026-11-22",
     "위비티": "2026-12-04",
-    "올콘": "2026-12-04"
+    "올콘": "2026-11-22"
    },
    "host": "한국인터넷기업협회",
    "applyEnd": "2026-12-05",
@@ -1198,7 +1264,8 @@
    "url": "https://linkareer.com/activity/363261",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "67e70dd77a",
@@ -1217,10 +1284,7 @@
     "올콘": "2026-12-06"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "올콘": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "경상남도·경남문화예술진흥원",
    "applyEnd": "2026-12-06",
@@ -1249,21 +1313,22 @@
     "요즘것들": "2026-12-06"
    },
    "seenBySource": {
-    "콘테스트코리아": "2026-12-04",
-    "요즘것들": "2026-12-04"
+    "콘테스트코리아": "2026-12-01",
+    "요즘것들": "2026-12-01"
    },
    "host": "문화체육관광부",
    "applyStart": "2026-12-02",
    "applyEnd": "2026-12-06",
-   "eventDates": "활동 12.02~12.06 발표 12.02 D-2 마감임박 18 //--> --> 서포터즈 • 기자단 무몽샵 서포터즈 1기 모집 0 주최 . 무몽샵 대상 . 누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인 접수 11.20~12.10 활동 11.20~12.10 D-6 마감임박 33 //--> --> 교육 • 강연 • 멘토링 • 세미나 3차 BESS 중앙계약시장 제도 변화와 기업 대응전략 세미나 0 주최 . 산업교육연구소 대상 . 대학생 , 대학원생 , 일반인 , 해당자 ▶ 접수 11.27~12.16 활동 12.17",
+   "eventDates": "활동 12.02~12.06 발표 12.02 D-5 접수예정 8 //--> --> 서포터즈 • 기자단 무몽샵 서포터즈 1기 모집 0 주최 . 무몽샵 대상 . 누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인 접수 11.20~12.10 활동 11.20~12.10",
    "eligibility": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
    "category": "creative",
    "aiRelated": false,
    "confidence": "low",
    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=2&str_no=202611270038",
-   "lastSeen": "2026-12-04",
+   "lastSeen": "2026-12-01",
    "status": "open",
-   "lastEvent": "2026-12-17"
+   "lastEvent": "2026-12-10",
+   "dateNote": "확인 필요"
   },
   {
    "id": "ea463fd591",
@@ -1302,7 +1367,8 @@
    "lastSeen": "2026-12-04",
    "eventDates": "심사 12.07~12.16 발표 12.18",
    "status": "open",
-   "lastEvent": "2026-12-18"
+   "lastEvent": "2026-12-18",
+   "dateNote": "확인 필요"
   },
   {
    "id": "0739d3eb97",
@@ -1407,7 +1473,8 @@
    "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113351",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "1cffc6fd51",
@@ -1430,7 +1497,8 @@
    "url": "https://www.allforyoung.com/posts/90607",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "a93f3bb3a0",
@@ -1459,7 +1527,8 @@
    "eventDates": "심사 12.12 발표 12.12",
    "eligibility": "고등학생 , 대학생",
    "status": "open",
-   "lastEvent": "2026-12-12"
+   "lastEvent": "2026-12-12",
+   "dateNote": "확인 필요"
   },
   {
    "id": "75df671f23",
@@ -1506,7 +1575,8 @@
    "url": "https://www.allforyoung.com/posts/90895",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "6d5b0c274a",
@@ -1529,7 +1599,8 @@
    "url": "https://www.allforyoung.com/posts/91020",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "7955009557",
@@ -1556,7 +1627,8 @@
    "url": "https://linkareer.com/activity/367829",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "5b6d30bcb3",
@@ -1582,7 +1654,8 @@
    "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113150",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "d02865d1b7",
@@ -1601,10 +1674,9 @@
     "콘테스트코리아": "2026-12-06"
    },
    "seenBySource": {
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "위비티": "2026-12-04",
-    "콘테스트코리아": "2026-12-03"
+    "씽굿": "2026-11-26",
+    "링커리어": "2026-11-26",
+    "위비티": "2026-12-04"
    },
    "host": "한국식품산업클러스터진흥원",
    "applyStart": "2026-11-26",
@@ -1650,7 +1722,8 @@
    "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113016",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "4891dc9435",
@@ -1706,7 +1779,8 @@
    "lastSeen": "2026-12-04",
    "status": "open",
    "lastEvent": "2026-12-17",
-   "eventDates": "심사 12.07~12.16 발표 12.17"
+   "eventDates": "심사 12.07~12.16 발표 12.17",
+   "dateNote": "확인 필요"
   },
   {
    "id": "a63ab3bce2",
@@ -1725,9 +1799,7 @@
     "콘테스트코리아": "2026-12-06"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "한국전력공사",
    "applyEnd": "2026-12-06",
@@ -1758,9 +1830,7 @@
     "올콘": "2026-12-06"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "올콘": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "서민금융진흥원",
    "applyEnd": "2026-12-06",
@@ -1818,11 +1888,7 @@
     "요즘것들": "2026-12-06"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "올콘": "2026-12-04",
-    "요즘것들": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "중앙일보",
    "applyEnd": "2026-12-06",
@@ -1854,8 +1920,8 @@
     "위비티": "2026-12-06"
    },
    "seenBySource": {
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
+    "씽굿": "2026-09-28",
+    "링커리어": "2026-09-28",
     "위비티": "2026-12-04"
    },
    "host": "(사) 대한생활체육연맹",
@@ -1872,37 +1938,27 @@
    "lastEvent": null
   },
   {
-   "id": "dad34bb605",
-   "name": "제7회 한국섬유·패션디자인 콘테스트",
-   "firstSeen": "2026-10-29",
+   "id": "d5e14a8585",
+   "name": "크리에이터 광고 공모전 - 애드(AD)립 공모전",
+   "firstSeen": "2026-12-01",
    "sources": {
-    "씽굿": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112323",
-    "링커리어": "https://linkareer.com/activity/359860",
-    "콘테스트코리아": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202610270031"
+    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112399"
    },
    "endBySource": {
-    "씽굿": "2026-12-06",
-    "링커리어": "2026-11-30",
-    "콘테스트코리아": "2026-12-06"
+    "위비티": "2026-12-06"
    },
    "seenBySource": {
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-11-29",
-    "콘테스트코리아": "2026-11-28"
+    "위비티": "2026-12-04"
    },
-   "host": "(사)한국섬유패션산학협회",
-   "applyStart": "2026-10-22",
+   "host": "넥슨",
    "applyEnd": "2026-12-06",
-   "prize": "100만원",
-   "eligibility": "어린이, 초등학생, 중학생, 고등학생, 동 연령대 청소년, 대학생, 대학원생, 일반인, 제한 없음",
    "category": "creative",
    "aiRelated": false,
    "confidence": "low",
-   "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112323",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112399",
    "lastSeen": "2026-12-04",
-   "eventDates": "심사 12.01~12.08 발표 12.09",
    "status": "open",
-   "lastEvent": "2026-12-09"
+   "lastEvent": null
   },
   {
    "id": "6063af39cc",
@@ -1961,41 +2017,8 @@
    "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113343",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
-  },
-  {
-   "id": "beaac6e4c0",
-   "name": "효사랑 가족하모니 노래자랑",
-   "firstSeen": "2026-11-24",
-   "sources": {
-    "콘테스트코리아": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611270041",
-    "링커리어": "https://linkareer.com/activity/367102",
-    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112614",
-    "올콘": "https://www.all-con.co.kr/view/contest/545638"
-   },
-   "endBySource": {
-    "콘테스트코리아": "2026-12-06",
-    "위비티": "2026-12-01",
-    "링커리어": "2026-12-02",
-    "올콘": "2026-12-06"
-   },
-   "seenBySource": {
-    "콘테스트코리아": "2026-12-04",
-    "위비티": "2026-12-02",
-    "올콘": "2026-12-04"
-   },
-   "host": "화성신문",
-   "applyStart": "2026-11-12",
-   "applyEnd": "2026-12-06",
-   "eventDates": "심사 12.08~12.26 발표 12.26",
-   "eligibility": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인 , 해당자 ▶",
-   "category": "other",
-   "aiRelated": false,
-   "confidence": "low",
-   "url": "https://linkareer.com/activity/367102",
-   "lastSeen": "2026-12-04",
-   "status": "open",
-   "lastEvent": "2026-12-26"
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "c593a942b6",
@@ -2022,33 +2045,8 @@
    "url": "https://linkareer.com/activity/367200",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
-  },
-  {
-   "id": "f5f6527b14",
-   "name": "2026 비글루 숏드라마 페스티벌 2",
-   "firstSeen": "2026-12-03",
-   "sources": {
-    "콘테스트코리아": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611240009"
-   },
-   "endBySource": {
-    "콘테스트코리아": "2026-12-07"
-   },
-   "seenBySource": {
-    "콘테스트코리아": "2026-12-04"
-   },
-   "host": "Vigloo Studio",
-   "applyStart": "2026-11-16",
-   "applyEnd": "2026-12-07",
-   "eventDates": "심사 11.16~12.07 D-3 마감임박 28 //--> --> 아이디어•건축•창업 2026 슈만 챌린지: EU-한 파트너십 강화를 위한 정책 아이디어 공모전 0 주최 . 주한유럽연합대표부 대상 . 대학생 , 대학원생 접수 11.18~12.30 심사 12.01~02.25 발표 02.26",
-   "eligibility": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
-   "category": "other",
-   "aiRelated": false,
-   "confidence": "low",
-   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611240009",
-   "lastSeen": "2026-12-04",
-   "status": "open",
-   "lastEvent": "2026-12-30"
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "a9aa5c0b42",
@@ -2089,8 +2087,7 @@
    },
    "seenBySource": {
     "위비티": "2026-12-04",
-    "올콘": "2026-11-10",
-    "링커리어": "2026-12-04"
+    "올콘": "2026-11-10"
    },
    "host": "대한적십자사 부산지사",
    "applyEnd": "2026-12-07",
@@ -2123,9 +2120,7 @@
     "콘테스트코리아": "2026-12-07"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "영암문화관광재단",
    "applyEnd": "2026-12-07",
@@ -2175,7 +2170,8 @@
    "lastSeen": "2026-12-04",
    "status": "open",
    "lastEvent": "2026-12-15",
-   "eventDates": "심사 12.08~12.14 발표 12.15"
+   "eventDates": "심사 12.08~12.14 발표 12.15",
+   "dateNote": "확인 필요"
   },
   {
    "id": "a3466c2466",
@@ -2211,7 +2207,8 @@
    "lastSeen": "2026-12-04",
    "eventDates": "심사 12.07~01.07 발표 01.07",
    "status": "open",
-   "lastEvent": "2026-12-07"
+   "lastEvent": "2026-12-07",
+   "dateNote": "확인 필요"
   },
   {
    "id": "a1609c231a",
@@ -2234,7 +2231,8 @@
    "url": "https://www.allforyoung.com/posts/90990",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "db33ad3e7c",
@@ -2261,7 +2259,8 @@
    "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113355",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "3763c079a2",
@@ -2363,12 +2362,7 @@
     "콘테스트코리아": "2026-12-07"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "올콘": "2026-12-04",
-    "콘테스트코리아": "2026-12-04",
-    "요즘것들": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "농림식품기술기획평가원",
    "applyEnd": "2026-12-07",
@@ -2424,9 +2418,7 @@
     "씽굿": "2026-12-07"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "아산시",
    "applyEnd": "2026-12-07",
@@ -2465,7 +2457,31 @@
    "url": "https://event-us.kr/cnttech/event/141386",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": "2026-12-07"
+   "lastEvent": "2026-12-07",
+   "dateNote": "확인 필요"
+  },
+  {
+   "id": "3337406087",
+   "name": "제39회 무등일보 신춘문예 공모",
+   "firstSeen": "2026-12-01",
+   "sources": {
+    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=111791"
+   },
+   "endBySource": {
+    "위비티": "2026-12-07"
+   },
+   "seenBySource": {
+    "위비티": "2026-12-04"
+   },
+   "host": "무등일보",
+   "applyEnd": "2026-12-07",
+   "category": "other",
+   "aiRelated": false,
+   "confidence": "low",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=111791",
+   "lastSeen": "2026-12-04",
+   "status": "open",
+   "lastEvent": null
   },
   {
    "id": "d3d4ab147e",
@@ -2483,8 +2499,7 @@
    },
    "seenBySource": {
     "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04"
+    "씽굿": "2026-11-24"
    },
    "host": "미래엔",
    "applyEnd": "2026-12-07",
@@ -2530,7 +2545,8 @@
    "lastSeen": "2026-12-04",
    "status": "open",
    "lastEvent": "2026-12-22",
-   "eventDates": "심사 12.07~12.09 발표 12.22"
+   "eventDates": "심사 12.07~12.09 발표 12.22",
+   "dateNote": "확인 필요"
   },
   {
    "id": "b38ee26d40",
@@ -2559,7 +2575,8 @@
    "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113325",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "81f116343b",
@@ -2636,7 +2653,8 @@
    "url": "https://www.allforyoung.com/posts/88823",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "0227a153bd",
@@ -2644,18 +2662,14 @@
    "firstSeen": "2026-12-01",
    "sources": {
     "씽굿": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113378",
-    "링커리어": "https://linkareer.com/activity/368391",
     "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112633"
    },
    "endBySource": {
     "씽굿": "2026-12-08",
-    "링커리어": "2026-12-08",
     "위비티": "2026-12-08"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "전북연구원",
    "applyStart": "2026-11-18",
@@ -2828,9 +2842,7 @@
     "링커리어": "2026-12-08"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "시흥시",
    "applyEnd": "2026-12-08",
@@ -2858,8 +2870,7 @@
     "씽굿": "2026-12-08"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "부산광역시",
    "applyEnd": "2026-12-08",
@@ -2867,7 +2878,7 @@
    "category": "other",
    "aiRelated": false,
    "confidence": "low",
-   "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113436",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112598",
    "lastSeen": "2026-12-04",
    "status": "open",
    "lastEvent": null,
@@ -3040,7 +3051,8 @@
    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128128",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "6314b77d90",
@@ -3057,8 +3069,8 @@
     "위비티": "2026-12-09"
    },
    "seenBySource": {
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
+    "씽굿": "2026-09-28",
+    "링커리어": "2026-09-28",
     "위비티": "2026-12-04"
    },
    "host": "(사)재한다문화총연합회",
@@ -3130,7 +3142,8 @@
    "url": "https://linkareer.com/activity/368665",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": "2026-12-18"
+   "lastEvent": "2026-12-18",
+   "dateNote": "확인 필요"
   },
   {
    "id": "4b3f04ca91",
@@ -3147,9 +3160,7 @@
     "링커리어": "2026-12-10"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "광주일보",
    "applyEnd": "2026-12-10",
@@ -3238,9 +3249,7 @@
     "링커리어": "2026-12-10"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "주식회사 에이아이아트",
    "applyEnd": "2026-12-10",
@@ -3255,35 +3264,6 @@
    "applyStart": "2026-11-01",
    "prize": "100만원",
    "eligibility": "어린이, 초등학생, 중학생, 고등학생, 동 연령대 청소년, 대학생, 대학원생, 일반인, 제한 없음"
-  },
-  {
-   "id": "7cd09545e7",
-   "name": "내가 만난 경주, 나만의 이야기",
-   "firstSeen": "2026-12-03",
-   "sources": {
-    "링커리어": "https://linkareer.com/activity/368656",
-    "콘테스트코리아": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611240018"
-   },
-   "endBySource": {
-    "링커리어": "2026-12-10",
-    "콘테스트코리아": "2026-12-10"
-   },
-   "seenBySource": {
-    "링커리어": "2026-12-04",
-    "콘테스트코리아": "2026-12-04"
-   },
-   "host": "경주시시설관리공단",
-   "applyEnd": "2026-12-10",
-   "category": "other",
-   "aiRelated": false,
-   "confidence": "low",
-   "url": "https://linkareer.com/activity/368656",
-   "lastSeen": "2026-12-04",
-   "applyStart": "2026-11-23",
-   "eventDates": "심사 11.23~12.10 D-7 마감임박 54 //--> --> 아이디어•건축•창업 GSEA Korea 2027 학생 창업가 국제대회 참가자 모집 0 주최 . EO Korea 대상 . 대학생 , 대학원생 접수 11.01~12.11 심사 12.19~01.15 발표 01.15",
-   "eligibility": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
-   "status": "open",
-   "lastEvent": "2026-12-19"
   },
   {
    "id": "5126ca4c39",
@@ -3301,8 +3281,7 @@
    },
    "seenBySource": {
     "위비티": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "콘테스트코리아": "2026-12-04"
+    "링커리어": "2026-11-24"
    },
    "host": "더하트컴퍼니",
    "applyEnd": "2026-12-10",
@@ -3315,8 +3294,7 @@
    "lastEvent": "2026-12-16",
    "applyStart": "2026-11-25",
    "eventDates": "심사 11.25~12.16 발표 11.20",
-   "eligibility": "대학생",
-   "upcoming": true
+   "eligibility": "대학생"
   },
   {
    "id": "156c246fc2",
@@ -3395,41 +3373,8 @@
    "url": "https://linkareer.com/activity/366098",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
-  },
-  {
-   "id": "36acc57550",
-   "name": "필전 2026 조선 백일장",
-   "firstSeen": "2026-11-11",
-   "sources": {
-    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112226",
-    "링커리어": "https://linkareer.com/activity/362986",
-    "콘테스트코리아": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611030034"
-   },
-   "endBySource": {
-    "위비티": "2026-12-15",
-    "링커리어": "2026-12-10",
-    "콘테스트코리아": "2026-12-19"
-   },
-   "seenBySource": {
-    "위비티": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "콘테스트코리아": "2026-12-04"
-   },
-   "host": "조선일보사",
-   "applyEnd": "2026-12-10",
-   "category": "other",
-   "aiRelated": false,
-   "confidence": "low",
-   "url": "https://linkareer.com/activity/362986",
-   "lastSeen": "2026-12-04",
-   "status": "open",
-   "lastEvent": "2026-12-19",
-   "prize": "50만원",
-   "applyStart": "2026-11-07",
-   "eventDates": "심사 11.07~12.19",
-   "eligibility": "대학생",
-   "dateNote": "출처마다 다름"
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "4a041775f9",
@@ -3509,7 +3454,7 @@
     "위비티": "2026-12-11"
    },
    "seenBySource": {
-    "링커리어": "2026-12-04",
+    "링커리어": "2026-12-01",
     "위비티": "2026-12-04"
    },
    "host": "울산항만공사",
@@ -3542,6 +3487,29 @@
    "aiRelated": false,
    "confidence": "low",
    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178803",
+   "lastSeen": "2026-12-04",
+   "status": "open",
+   "lastEvent": null
+  },
+  {
+   "id": "108a5c9868",
+   "name": "2026 경찰청 인권주간 대국민 인권 슬로건 공모전",
+   "firstSeen": "2026-12-04",
+   "sources": {
+    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112653"
+   },
+   "endBySource": {
+    "위비티": "2026-12-11"
+   },
+   "seenBySource": {
+    "위비티": "2026-12-04"
+   },
+   "host": "경찰청",
+   "applyEnd": "2026-12-11",
+   "category": "other",
+   "aiRelated": false,
+   "confidence": "low",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112653",
    "lastSeen": "2026-12-04",
    "status": "open",
    "lastEvent": null
@@ -3630,7 +3598,8 @@
    "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112863",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "7ecdc63990",
@@ -3649,10 +3618,7 @@
     "콘테스트코리아": "2026-12-11"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "콘테스트코리아": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "음성군",
    "applyEnd": "2026-12-11",
@@ -3665,32 +3631,7 @@
    "lastEvent": "2026-12-31",
    "applyStart": "2026-11-16",
    "prize": "100만원",
-   "eligibility": "어린이, 초등학생, 중학생, 고등학생, 동 연령대 청소년, 대학생, 대학원생, 일반인, 제한 없음",
-   "eventDates": "심사 12.14~12.17 발표 12.18 D-7 마감임박 403 //--> --> 음악•콩쿠르•댄스 2026 부산 신인 음악 콩쿠르 0 주최 . 사)한국방송문화예술진흥원, 시사음악신문사 대상 . 초등학생 , 중학생 , 고등학생 , 대학생 , 일반인 접수 11.16~12.11 심사 12.12 발표 12.12 D-7 마감임박 121 //--> ￦ 유료 접수 --> 음악•콩쿠르•댄스 효사랑 가족하모니 노래자랑 0 주최 . 화성신문 대상 . 누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인 , 해당자 ▶ 접수 11.12~12.02 심사 12.08~12.26 발표 12.26 심사대기 --> 음악•콩쿠르•댄스 2026 한국가창지도자협회 전국 성악 콩쿨 0 주최 . 한국가창지도자협회 대상 . 유치원 , 초등학생 , 중학생 , 고등학생 , 일반인 접수 11.05~12.03 심사 12.05 심사대기 ￦ 유료 접수 --> 음악•콩쿠르•댄스 2026 프리모 전국음악콩쿠르 0 주최 . 프리모 음악예술기획 대상 . 초등학생 , 중학생 , 고등학생 , 대학생 , 일반인 접수 11.16~11.29 심사 12.05 발표 12.05 심사대기 ￦ 유료 접수 --> 요리•뷰티•배우•오디션 SOURCE MUSIC DAILY AUDITION 1 주최 . 쏘스뮤직 대상 . 해당자 ▶ 접수 11.13~12.31 심사 11.13~12.31"
-  },
-  {
-   "id": "9df3bc4f55",
-   "name": "2026 제11회 경민효백일장공모전",
-   "firstSeen": "2026-12-04",
-   "sources": {
-    "이벤터스": "https://event-us.kr/kyungmin/event/141670"
-   },
-   "endBySource": {
-    "이벤터스": "2026-12-11"
-   },
-   "seenBySource": {
-    "이벤터스": "2026-12-04"
-   },
-   "host": "kyungmin",
-   "applyEnd": "2026-12-11",
-   "eventDates": "2026-12-03",
-   "category": "other",
-   "aiRelated": false,
-   "confidence": "low",
-   "url": "https://event-us.kr/kyungmin/event/141670",
-   "lastSeen": "2026-12-04",
-   "status": "open",
-   "lastEvent": null
+   "eligibility": "어린이, 초등학생, 중학생, 고등학생, 동 연령대 청소년, 대학생, 대학원생, 일반인, 제한 없음"
   },
   {
    "id": "0ffbf75c58",
@@ -3800,16 +3741,14 @@
     "링커리어": "2026-12-11"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "김천시시설관리공단",
    "applyEnd": "2026-12-11",
    "category": "idea",
    "aiRelated": false,
    "confidence": "low",
-   "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113332",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112617",
    "lastSeen": "2026-12-04",
    "status": "open",
    "lastEvent": null,
@@ -3834,10 +3773,7 @@
     "씽굿": "2026-12-11"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "콘테스트코리아": "2026-12-03"
+    "위비티": "2026-12-04"
    },
    "host": "음성군장애인복지관",
    "applyEnd": "2026-12-11",
@@ -3852,6 +3788,35 @@
    "eventDates": "심사 11.09~12.11",
    "eligibility": "어린이, 초등학생, 중학생, 고등학생, 동 연령대 청소년, 대학생, 대학원생, 일반인, 지역 제한",
    "prize": "5만원"
+  },
+  {
+   "id": "a867a3ec19",
+   "name": "2027 강원일보 신춘문예 작품공모",
+   "firstSeen": "2026-11-11",
+   "sources": {
+    "씽굿": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113332",
+    "링커리어": "https://linkareer.com/activity/368147"
+   },
+   "endBySource": {
+    "씽굿": "2026-12-11",
+    "링커리어": "2026-12-11"
+   },
+   "seenBySource": {
+    "위비티": "2026-12-02"
+   },
+   "host": "김천시시설관리공단",
+   "applyStart": "2026-11-27",
+   "applyEnd": "2026-12-11",
+   "prize": "10만원",
+   "eligibility": "기타",
+   "category": "idea",
+   "aiRelated": false,
+   "confidence": "low",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112222",
+   "lastSeen": "2026-12-02",
+   "status": "open",
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "a867a3ec19",
@@ -3944,7 +3909,7 @@
    },
    "seenBySource": {
     "위비티": "2026-12-04",
-    "링커리어": "2026-12-04"
+    "링커리어": "2026-12-01"
    },
    "host": "한국극작가협회",
    "applyEnd": "2026-12-11",
@@ -4104,30 +4069,6 @@
    "lastEvent": null
   },
   {
-   "id": "1a71099750",
-   "name": "[인천콘텐츠코리아랩] 제 1회 추경 미드폼 제작 지원 결과물 시사회 신청자 모집(~12.11)",
-   "firstSeen": "2026-12-03",
-   "sources": {
-    "요즘것들": "https://www.allforyoung.com/posts/91100"
-   },
-   "endBySource": {
-    "요즘것들": "2026-12-11"
-   },
-   "seenBySource": {
-    "요즘것들": "2026-12-04"
-   },
-   "host": "인천콘텐츠코리아랩",
-   "applyEnd": "2026-12-11",
-   "region": "인천",
-   "category": "creative",
-   "aiRelated": false,
-   "confidence": "low",
-   "url": "https://www.allforyoung.com/posts/91100",
-   "lastSeen": "2026-12-04",
-   "status": "open",
-   "lastEvent": null
-  },
-  {
    "id": "fd6bc1d7c6",
    "name": "국회의원 김영환 청년명예보좌관 1기 모집",
    "firstSeen": "2026-11-20",
@@ -4213,7 +4154,7 @@
     "위비티": "2026-12-11"
    },
    "seenBySource": {
-    "링커리어": "2026-12-04",
+    "링커리어": "2026-12-01",
     "위비티": "2026-12-04"
    },
    "host": "국민체육진흥공단",
@@ -4301,39 +4242,8 @@
    "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113299",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
-  },
-  {
-   "id": "32424ae98e",
-   "name": "이상한 나라의 백설공주 챕터1 전투 BGM 공모전",
-   "firstSeen": "2026-12-04",
-   "sources": {
-    "씽굿": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113412",
-    "링커리어": "https://linkareer.com/activity/368765",
-    "요즘것들": "https://www.allforyoung.com/posts/91140"
-   },
-   "endBySource": {
-    "씽굿": "2026-12-12",
-    "링커리어": "2026-12-12",
-    "요즘것들": "2026-12-12"
-   },
-   "seenBySource": {
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "요즘것들": "2026-12-04"
-   },
-   "host": "Sesi Studio",
-   "applyStart": "2026-11-28",
-   "applyEnd": "2026-12-12",
-   "prize": "100만원",
-   "eligibility": "어린이, 초등학생, 중학생, 고등학생, 동 연령대 청소년, 대학생, 대학원생, 일반인, 제한 없음",
-   "category": "creative",
-   "aiRelated": false,
-   "confidence": "low",
-   "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113412",
-   "lastSeen": "2026-12-04",
-   "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "1101f0af4b",
@@ -4379,12 +4289,7 @@
     "요즘것들": "2026-12-13"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "올콘": "2026-12-04",
-    "콘테스트코리아": "2026-12-04",
-    "요즘것들": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "서민금융진흥원",
    "applyEnd": "2026-12-13",
@@ -4551,7 +4456,7 @@
    },
    "seenBySource": {
     "위비티": "2026-12-04",
-    "링커리어": "2026-12-04"
+    "링커리어": "2026-12-01"
    },
    "host": "국립공원공단",
    "applyEnd": "2026-12-13",
@@ -4604,10 +4509,8 @@
     "콘테스트코리아": "2026-12-13"
    },
    "seenBySource": {
-    "씽굿": "2026-12-04",
-    "위비티": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "콘테스트코리아": "2026-12-04"
+    "씽굿": "2026-11-29",
+    "위비티": "2026-12-04"
    },
    "host": "한국세라믹기술원",
    "applyStart": "2026-11-23",
@@ -4622,6 +4525,29 @@
    "status": "open",
    "lastEvent": "2026-12-13",
    "eventDates": "심사 11.23~12.13"
+  },
+  {
+   "id": "41e8e3adb5",
+   "name": "세븐일레븐 사진공모전 (너의 곁에 세븐일레븐)",
+   "firstSeen": "2026-12-04",
+   "sources": {
+    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112699"
+   },
+   "endBySource": {
+    "위비티": "2026-12-13"
+   },
+   "seenBySource": {
+    "위비티": "2026-12-04"
+   },
+   "host": "세븐일레븐",
+   "applyEnd": "2026-12-13",
+   "category": "creative",
+   "aiRelated": false,
+   "confidence": "low",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112699",
+   "lastSeen": "2026-12-04",
+   "status": "open",
+   "lastEvent": null
   },
   {
    "id": "42fffce7f2",
@@ -4642,11 +4568,7 @@
     "콘테스트코리아": "2026-12-13"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "올콘": "2026-12-04",
-    "콘테스트코리아": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "웨이노벨",
    "applyEnd": "2026-12-13",
@@ -4718,33 +4640,7 @@
    "lastEvent": "2026-12-24",
    "applyStart": "2026-11-25",
    "eligibility": "기타(동아리, 캠프, 멘토링 등), 일반인, 대학생, 대학원생",
-   "dateNote": "출처마다 다름"
-  },
-  {
-   "id": "441ac99128",
-   "name": "흔들리지 않는 빛 (빛의혁명 대국민 공모전 및 상징디자인 공모전 수상작 전시)",
-   "firstSeen": "2026-12-03",
-   "sources": {
-    "콘테스트코리아": "https://www.contestkorea.com/sub/view.php?int_gbn=2&str_no=202611300015"
-   },
-   "endBySource": {
-    "콘테스트코리아": "2026-12-13"
-   },
-   "seenBySource": {
-    "콘테스트코리아": "2026-12-04"
-   },
-   "host": "빛의위원회",
-   "applyStart": "2026-12-02",
-   "applyEnd": "2026-12-13",
-   "eventDates": "활동 12.02~12.13 발표 12.02",
-   "eligibility": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
-   "category": "creative",
-   "aiRelated": false,
-   "confidence": "low",
-   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=2&str_no=202611300015",
-   "lastSeen": "2026-12-04",
-   "status": "open",
-   "lastEvent": "2026-12-13"
+   "dateNote": "확인 필요"
   },
   {
    "id": "b9994168fc",
@@ -4788,9 +4684,9 @@
     "위비티": "2026-12-14"
    },
    "seenBySource": {
-    "링커리어": "2026-12-04",
-    "올콘": "2026-12-04",
-    "씽굿": "2026-12-04",
+    "링커리어": "2026-11-25",
+    "올콘": "2026-11-25",
+    "씽굿": "2026-11-25",
     "위비티": "2026-12-04"
    },
    "host": "해양수산부",
@@ -4825,11 +4721,7 @@
     "콘테스트코리아": "2026-12-14"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "올콘": "2026-12-04",
-    "콘테스트코리아": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "김광석추모사업회",
    "applyEnd": "2026-12-14",
@@ -4844,39 +4736,6 @@
    "prize": "200만원",
    "eligibility": "중학생, 고등학생, 동 연령대 청소년, 대학생, 대학원생, 일반인, 기타",
    "eventDates": "심사 12.16~12.20 발표 12.22"
-  },
-  {
-   "id": "726bc9f5c5",
-   "name": "2027 서울대 ANCHOR 소형 자율드론 미션 챌린지 참가팀 모집 \"조종기 없이…",
-   "firstSeen": "2026-12-03",
-   "sources": {
-    "올콘": "https://www.all-con.co.kr/view/contest/545691",
-    "Dev-Event": "https://forms.gle/vw5qxDLS2HKqjioB6",
-    "씽굿": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113440"
-   },
-   "endBySource": {
-    "올콘": "2026-12-14",
-    "Dev-Event": "2026-12-14",
-    "씽굿": "2026-12-14"
-   },
-   "seenBySource": {
-    "올콘": "2026-12-04",
-    "Dev-Event": "2026-12-04",
-    "씽굿": "2026-12-04"
-   },
-   "host": "서울대학교 앵커사업단",
-   "applyStart": "2026-11-30",
-   "applyEnd": "2026-12-14",
-   "eligibility": "대학생, 대학원생",
-   "region": "서울",
-   "category": "other",
-   "aiRelated": false,
-   "confidence": "low",
-   "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113440",
-   "lastSeen": "2026-12-04",
-   "status": "open",
-   "lastEvent": null,
-   "prize": "100만원"
   },
   {
    "id": "545cea5534",
@@ -4899,7 +4758,8 @@
    "url": "https://www.allforyoung.com/posts/90991",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "bdde6f69ce",
@@ -4925,7 +4785,8 @@
    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128125",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "3095878981",
@@ -4951,7 +4812,8 @@
    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128135",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "4919d0ada9",
@@ -4980,7 +4842,8 @@
    "applyStart": "2026-11-30",
    "eligibility": "대학생, 대학원생",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "e7e8c229d8",
@@ -5006,7 +4869,8 @@
    "url": "https://linkareer.com/activity/364060",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "a9c6a6810d",
@@ -5040,7 +4904,8 @@
    "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112648",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "9582c42a6f",
@@ -5061,11 +4926,9 @@
     "올콘": "2026-12-14"
    },
    "seenBySource": {
-    "링커리어": "2026-12-04",
-    "요즘것들": "2026-12-04",
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "올콘": "2026-12-04"
+    "링커리어": "2026-11-29",
+    "요즘것들": "2026-11-29",
+    "위비티": "2026-12-04"
    },
    "host": "신용보증재단중앙회",
    "applyEnd": "2026-12-14",
@@ -5101,7 +4964,8 @@
    "url": "https://www.allforyoung.com/posts/90877",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "697d815392",
@@ -5141,16 +5005,14 @@
     "씽굿": "2026-12-15"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "씽굿": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "한국융합예술심리학회",
    "applyEnd": "2026-12-15",
    "category": "creative",
    "aiRelated": false,
    "confidence": "low",
-   "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113421",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112564",
    "lastSeen": "2026-12-04",
    "status": "open",
    "lastEvent": null,
@@ -5228,10 +5090,9 @@
    },
    "seenBySource": {
     "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "요즘것들": "2026-12-04",
-    "콘테스트코리아": "2026-12-04"
+    "씽굿": "2026-11-10",
+    "링커리어": "2026-11-10",
+    "요즘것들": "2026-11-10"
    },
    "host": "(사)실종아동찾기협회",
    "applyEnd": "2026-12-15",
@@ -5280,7 +5141,40 @@
    "lastSeen": "2026-12-04",
    "status": "open",
    "lastEvent": "2026-12-29",
-   "prize": "50만원"
+   "dateNote": "확인 필요"
+  },
+  {
+   "id": "36acc57550",
+   "name": "필전 2026 조선 백일장",
+   "firstSeen": "2026-11-11",
+   "sources": {
+    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112226",
+    "링커리어": "https://linkareer.com/activity/362986",
+    "콘테스트코리아": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611030034"
+   },
+   "endBySource": {
+    "위비티": "2026-12-15",
+    "링커리어": "2026-12-10",
+    "콘테스트코리아": "2026-12-19"
+   },
+   "seenBySource": {
+    "위비티": "2026-12-04",
+    "링커리어": "2026-12-01",
+    "콘테스트코리아": "2026-12-01"
+   },
+   "host": "조선일보사",
+   "applyEnd": "2026-12-15",
+   "category": "other",
+   "aiRelated": false,
+   "confidence": "low",
+   "url": "https://linkareer.com/activity/362986",
+   "lastSeen": "2026-12-04",
+   "status": "open",
+   "lastEvent": "2026-12-19",
+   "prize": "50만원",
+   "applyStart": "2026-11-07",
+   "eventDates": "심사 11.07~12.19",
+   "eligibility": "대학생"
   },
   {
    "id": "d559a80bf7",
@@ -5296,7 +5190,7 @@
    },
    "seenBySource": {
     "위비티": "2026-12-04",
-    "링커리어": "2026-12-04"
+    "링커리어": "2026-12-01"
    },
    "host": "화이트샌즈",
    "applyEnd": "2026-12-15",
@@ -5327,9 +5221,9 @@
     "위비티": "2026-12-16"
    },
    "seenBySource": {
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "콘테스트코리아": "2026-12-04",
+    "씽굿": "2026-09-28",
+    "링커리어": "2026-09-28",
+    "콘테스트코리아": "2026-09-28",
     "위비티": "2026-12-04"
    },
    "host": "(사)한국경비원협회중앙회",
@@ -5373,7 +5267,30 @@
    "applyStart": "2026-10-29",
    "eventDates": "심사 11.28~02.06 발표 02.06",
    "eligibility": "유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인",
-   "dateNote": "출처마다 다름",
+   "dateNote": "확인 필요",
+   "status": "open",
+   "lastEvent": null
+  },
+  {
+   "id": "42a088e8cf",
+   "name": "2027년 경찰대학 치안정책연구소 연구주제 공모",
+   "firstSeen": "2026-12-04",
+   "sources": {
+    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112652"
+   },
+   "endBySource": {
+    "위비티": "2026-12-16"
+   },
+   "seenBySource": {
+    "위비티": "2026-12-04"
+   },
+   "host": "경찰대학 치안정책연구소",
+   "applyEnd": "2026-12-16",
+   "category": "idea",
+   "aiRelated": false,
+   "confidence": "low",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112652",
+   "lastSeen": "2026-12-04",
    "status": "open",
    "lastEvent": null
   },
@@ -5530,7 +5447,8 @@
    "eventDates": "심사 12.19 발표 12.19",
    "eligibility": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
    "status": "open",
-   "lastEvent": "2026-12-19"
+   "lastEvent": "2026-12-19",
+   "dateNote": "확인 필요"
   },
   {
    "id": "8f440573e1",
@@ -5577,9 +5495,7 @@
     "링커리어": "2026-12-18"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "영남대학교YUnicorn창업지원단(앵커사업단)",
    "applyEnd": "2026-12-18",
@@ -5593,33 +5509,6 @@
    "applyStart": "2026-11-26",
    "prize": "소니 노이즈캔슬링 블루투스 헤드폰",
    "eligibility": "대학생, 대학원생, 지역 제한"
-  },
-  {
-   "id": "250601686e",
-   "name": "2026 계양 마을굿즈 캐릭터 디자인 공모전",
-   "firstSeen": "2026-12-03",
-   "sources": {
-    "콘테스트코리아": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611240029"
-   },
-   "endBySource": {
-    "콘테스트코리아": "2026-12-18"
-   },
-   "seenBySource": {
-    "콘테스트코리아": "2026-12-03"
-   },
-   "host": "교육협동조합 드림위버",
-   "applyStart": "2026-11-23",
-   "applyEnd": "2026-12-18",
-   "eventDates": "심사 12.21~12.25 발표 12.28",
-   "eligibility": "중학생 , 고등학생 , 일반인 , 해당자 ▶",
-   "category": "creative",
-   "aiRelated": false,
-   "confidence": "low",
-   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611240029",
-   "lastSeen": "2026-12-03",
-   "status": "open",
-   "lastEvent": "2026-12-28",
-   "dateNote": "확인 필요"
   },
   {
    "id": "330d427ad0",
@@ -5636,9 +5525,7 @@
     "링커리어": "2026-12-18"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "전남광주통합특별시 동구",
    "applyEnd": "2026-12-18",
@@ -5683,6 +5570,30 @@
    "host": "금융위원회",
    "applyStart": "2026-11-16",
    "eligibility": "창업벤처"
+  },
+  {
+   "id": "70b7f321c3",
+   "name": "2028 남녀공학 중학교 전환에 따른 제주중앙여자중학교 학교 이름 공모",
+   "firstSeen": "2026-12-04",
+   "sources": {
+    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112654"
+   },
+   "endBySource": {
+    "위비티": "2026-12-18"
+   },
+   "seenBySource": {
+    "위비티": "2026-12-04"
+   },
+   "host": "제주중앙여자중학교",
+   "applyEnd": "2026-12-18",
+   "region": "제주",
+   "category": "youth",
+   "aiRelated": false,
+   "confidence": "low",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112654",
+   "lastSeen": "2026-12-04",
+   "status": "open",
+   "lastEvent": null
   },
   {
    "id": "70b7f321c3",
@@ -5797,6 +5708,29 @@
    "lastEvent": "2026-12-18"
   },
   {
+   "id": "708f6adc19",
+   "name": "㈜이오북스 로고 디자인 공모전",
+   "firstSeen": "2026-12-04",
+   "sources": {
+    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112707"
+   },
+   "endBySource": {
+    "위비티": "2026-12-18"
+   },
+   "seenBySource": {
+    "위비티": "2026-12-04"
+   },
+   "host": "㈜이오북스",
+   "applyEnd": "2026-12-18",
+   "category": "creative",
+   "aiRelated": false,
+   "confidence": "low",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112707",
+   "lastSeen": "2026-12-04",
+   "status": "open",
+   "lastEvent": null
+  },
+  {
    "id": "c636296ab7",
    "name": "전국 알밤 베이커리·떡 경연대회",
    "firstSeen": "2026-10-31",
@@ -5813,10 +5747,8 @@
     "씽굿": "2026-12-18"
    },
    "seenBySource": {
-    "링커리어": "2026-12-04",
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "콘테스트코리아": "2026-12-04"
+    "링커리어": "2026-10-31",
+    "위비티": "2026-12-04"
    },
    "host": "공주시",
    "applyEnd": "2026-12-18",
@@ -5849,9 +5781,9 @@
     "위비티": "2026-12-18"
    },
    "seenBySource": {
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "콘테스트코리아": "2026-12-04",
+    "씽굿": "2026-10-16",
+    "링커리어": "2026-10-16",
+    "콘테스트코리아": "2026-09-28",
     "위비티": "2026-12-04"
    },
    "host": "한국풍력산업협회",
@@ -5889,11 +5821,7 @@
     "씽굿": "2026-12-18"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "올콘": "2026-12-04",
-    "콘테스트코리아": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "보령축제관광재단",
    "applyEnd": "2026-12-18",
@@ -5936,7 +5864,8 @@
    "url": "https://linkareer.com/activity/368667",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": "2026-12-19"
+   "lastEvent": "2026-12-19",
+   "dateNote": "확인 필요"
   },
   {
    "id": "33fa595057",
@@ -5962,7 +5891,8 @@
    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202607220005",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": "2026-12-20"
+   "lastEvent": "2026-12-20",
+   "dateNote": "확인 필요"
   },
   {
    "id": "35f243388c",
@@ -6023,7 +5953,8 @@
    "lastSeen": "2026-12-04",
    "status": "open",
    "lastEvent": null,
-   "prize": "기타"
+   "prize": "기타",
+   "dateNote": "확인 필요"
   },
   {
    "id": "116dbd97b8",
@@ -6044,10 +5975,7 @@
     "요즘것들": "2026-12-20"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "올콘": "2026-12-04",
-    "요즘것들": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "KT&G 상상마당 부산",
    "applyEnd": "2026-12-20",
@@ -6164,7 +6092,8 @@
    "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112834",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "37c7ca13d6",
@@ -6187,12 +6116,7 @@
     "콘테스트코리아": "2026-12-20"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "올콘": "2026-12-04",
-    "콘테스트코리아": "2026-12-04",
-    "요즘것들": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "사단법인한국코다이협회",
    "applyEnd": "2026-12-20",
@@ -6225,10 +6149,7 @@
     "콘테스트코리아": "2026-12-20"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "콘테스트코리아": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "위즈덤하우스",
    "applyEnd": "2026-12-20",
@@ -6243,32 +6164,6 @@
    "prize": "2천만 원",
    "eligibility": "대학생, 대학원생, 일반인, 기타",
    "eventDates": "심사 12.21~03.31 발표 03.31"
-  },
-  {
-   "id": "4b3420905a",
-   "name": "2027 성평등사회조성사업 정기공모",
-   "firstSeen": "2026-12-03",
-   "sources": {
-    "콘테스트코리아": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611240022"
-   },
-   "endBySource": {
-    "콘테스트코리아": "2026-12-21"
-   },
-   "seenBySource": {
-    "콘테스트코리아": "2026-12-04"
-   },
-   "host": "한국여성재단",
-   "applyStart": "2026-11-23",
-   "applyEnd": "2026-12-21",
-   "eventDates": "심사 12.22~02.19 발표 02.22",
-   "eligibility": "일반인 , 해당자 ▶",
-   "category": "other",
-   "aiRelated": false,
-   "confidence": "low",
-   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611240022",
-   "lastSeen": "2026-12-04",
-   "status": "open",
-   "lastEvent": "2026-12-22"
   },
   {
    "id": "63ae00cf53",
@@ -6294,35 +6189,9 @@
    "lastEvent": null
   },
   {
-   "id": "1feb0e05af",
-   "name": "[울산] 울주군 2027년 청년어촌정착지원 사업 신청 공고",
-   "firstSeen": "2026-12-03",
-   "sources": {
-    "기업마당": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128236"
-   },
-   "endBySource": {
-    "기업마당": "2026-12-21"
-   },
-   "seenBySource": {
-    "기업마당": "2026-12-04"
-   },
-   "host": "울산광역시",
-   "applyStart": "2026-12-01",
-   "applyEnd": "2026-12-21",
-   "eligibility": "창업벤처",
-   "region": "울산",
-   "category": "other",
-   "aiRelated": false,
-   "confidence": "low",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128236",
-   "lastSeen": "2026-12-04",
-   "status": "open",
-   "lastEvent": null
-  },
-  {
    "id": "9e53c36003",
    "name": "제12기 고용·산재보험 바로알리미 모집",
-   "firstSeen": "2026-12-03",
+   "firstSeen": "2026-12-04",
    "sources": {
     "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112678"
    },
@@ -6366,7 +6235,8 @@
    "url": "https://www.all-con.co.kr/view/contest/545610",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "4726f675b4",
@@ -6398,7 +6268,8 @@
    "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113277",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "693b6e55b4",
@@ -6465,7 +6336,8 @@
    "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=111159",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "e05b1cd00a",
@@ -6513,10 +6385,7 @@
     "씽굿": "2026-12-23"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "콘테스트코리아": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "신안군",
    "applyEnd": "2026-12-23",
@@ -6531,30 +6400,6 @@
    "eventDates": "심사 12.24~02.25 발표 02.26",
    "eligibility": "어린이, 초등학생, 중학생, 고등학생, 동 연령대 청소년, 대학생, 대학원생, 일반인, 제한 없음",
    "prize": "100만원"
-  },
-  {
-   "id": "8b40e4251a",
-   "name": "2027 첨단산업 스케일업 참여 희망기업 수요조사",
-   "firstSeen": "2026-12-04",
-   "sources": {
-    "K-Startup": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179947",
-    "스타트업레시피": "https://startuprecipe.co.kr/announcement/5843701"
-   },
-   "endBySource": {
-    "K-Startup": "2026-12-24"
-   },
-   "seenBySource": {
-    "K-Startup": "2026-12-04",
-    "스타트업레시피": "2026-12-04"
-   },
-   "applyEnd": "2026-12-24",
-   "category": "other",
-   "aiRelated": false,
-   "confidence": "low",
-   "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179947",
-   "lastSeen": "2026-12-04",
-   "status": "open",
-   "lastEvent": null
   },
   {
    "id": "3232b33665",
@@ -6575,11 +6420,7 @@
     "요즘것들": "2026-12-24"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "콘테스트코리아": "2026-12-04",
-    "요즘것들": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "한국스마트그리드협회",
    "applyEnd": "2026-12-24",
@@ -6625,7 +6466,8 @@
    "lastEvent": null,
    "applyStart": "2026-11-16",
    "prize": "기타",
-   "eligibility": "대학생, 대학원생, 일반인, 기타"
+   "eligibility": "대학생, 대학원생, 일반인, 기타",
+   "dateNote": "확인 필요"
   },
   {
    "id": "014f0a173f",
@@ -6652,7 +6494,8 @@
    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=2&str_no=202606190044",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": "2026-12-26"
+   "lastEvent": "2026-12-26",
+   "dateNote": "확인 필요"
   },
   {
    "id": "032c104c3b",
@@ -6680,7 +6523,8 @@
    "url": "https://linkareer.com/activity/353346",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "f69b5e164d",
@@ -6744,7 +6588,8 @@
    "applyStart": "2026-11-25",
    "prize": "기타",
    "eligibility": "대학생, 대학원생, 일반인",
-   "eventDates": "심사 12.28~12.31 발표 01.05"
+   "eventDates": "심사 12.28~12.31 발표 01.05",
+   "dateNote": "확인 필요"
   },
   {
    "id": "921045b2bb",
@@ -6773,7 +6618,8 @@
    "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112918",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "2b8b2915bf",
@@ -6826,6 +6672,30 @@
    "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112688",
    "lastSeen": "2026-12-04",
    "status": "open",
+   "lastEvent": null,
+   "dateNote": "확인 필요"
+  },
+  {
+   "id": "247c9818ec",
+   "name": "그루터기 학습멘토링 같이에듀 7기 대학생 멘토 모집",
+   "firstSeen": "2026-12-04",
+   "sources": {
+    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112688"
+   },
+   "endBySource": {
+    "위비티": "2026-12-28"
+   },
+   "seenBySource": {
+    "위비티": "2026-12-04"
+   },
+   "host": "청소년그루터기재단",
+   "applyEnd": "2026-12-28",
+   "category": "other",
+   "aiRelated": false,
+   "confidence": "low",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112688",
+   "lastSeen": "2026-12-04",
+   "status": "open",
    "lastEvent": null
   },
   {
@@ -6859,10 +6729,8 @@
    "url": "https://linkareer.com/activity/368655",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": "2026-12-29",
-   "applyStart": "2026-11-02",
-   "eventDates": "심사 12.29~01.14 발표 01.15",
-   "eligibility": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인"
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "3fe590c998",
@@ -6880,8 +6748,8 @@
    },
    "seenBySource": {
     "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04"
+    "씽굿": "2026-12-01",
+    "링커리어": "2026-12-01"
    },
    "host": "(사)한옥건축학회",
    "applyEnd": "2026-12-28",
@@ -6895,8 +6763,7 @@
    "lastEvent": null,
    "applyStart": "2026-10-01",
    "prize": "200만원",
-   "eligibility": "대학생, 대학원생, 일반인, 기타",
-   "dateNote": "출처마다 다름"
+   "eligibility": "대학생, 대학원생, 일반인, 기타"
   },
   {
    "id": "00552eb237",
@@ -6922,7 +6789,8 @@
    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611130011",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": "2026-12-31"
+   "lastEvent": "2026-12-31",
+   "dateNote": "확인 필요"
   },
   {
    "id": "19b703b24a",
@@ -6954,7 +6822,8 @@
    "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113279",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "5af2834cd7",
@@ -6995,7 +6864,7 @@
     "씽굿": "2026-12-30"
    },
    "seenBySource": {
-    "씽굿": "2026-12-04"
+    "씽굿": "2026-12-01"
    },
    "host": "K-디카시저널",
    "applyStart": "2026-12-01",
@@ -7006,9 +6875,10 @@
    "aiRelated": false,
    "confidence": "low",
    "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113267",
-   "lastSeen": "2026-12-04",
+   "lastSeen": "2026-12-01",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "27fa8fdbe8",
@@ -7066,7 +6936,8 @@
    "url": "https://www.all-con.co.kr/view/contest/545346",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "5764e10b6e",
@@ -7109,9 +6980,8 @@
     "씽굿": "2026-12-30"
    },
    "seenBySource": {
-    "링커리어": "2026-12-04",
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04"
+    "링커리어": "2026-11-23",
+    "위비티": "2026-12-04"
    },
    "host": "주한유럽연합대표부",
    "applyEnd": "2026-12-30",
@@ -7147,11 +7017,7 @@
     "요즘것들": "2026-12-30"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "올콘": "2026-12-04",
-    "요즘것들": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "여성신문, (사)여성문화네트워크",
    "applyEnd": "2026-12-30",
@@ -7220,7 +7086,8 @@
    "url": "https://linkareer.com/activity/366104",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": "2026-12-31"
+   "lastEvent": "2026-12-31",
+   "dateNote": "확인 필요"
   },
   {
    "id": "33ffecff2c",
@@ -7246,7 +7113,31 @@
    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611130037",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": "2026-12-31"
+   "lastEvent": "2026-12-31",
+   "dateNote": "확인 필요"
+  },
+  {
+   "id": "3d7d54fdf9",
+   "name": "2026 KSDC DB 활용 사례 공모전",
+   "firstSeen": "2026-12-04",
+   "sources": {
+    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112664"
+   },
+   "endBySource": {
+    "위비티": "2026-12-31"
+   },
+   "seenBySource": {
+    "위비티": "2026-12-04"
+   },
+   "host": "한국사회과학데이터센터",
+   "applyEnd": "2026-12-31",
+   "category": "idea",
+   "aiRelated": false,
+   "confidence": "low",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112664",
+   "lastSeen": "2026-12-04",
+   "status": "open",
+   "lastEvent": null
   },
   {
    "id": "3d7d54fdf9",
@@ -7295,7 +7186,8 @@
    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611100027",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": "2026-12-31"
+   "lastEvent": "2026-12-31",
+   "dateNote": "확인 필요"
   },
   {
    "id": "ac3cdcfd87",
@@ -7325,7 +7217,8 @@
    "lastSeen": "2026-12-04",
    "eventDates": "심사 01.01~01.14 발표 01.15",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "58d8515767",
@@ -7515,7 +7408,8 @@
    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611100037",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": "2026-12-31"
+   "lastEvent": "2026-12-31",
+   "dateNote": "확인 필요"
   },
   {
    "id": "211b7baca3",
@@ -7624,7 +7518,8 @@
    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611100039",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": "2026-12-31"
+   "lastEvent": "2026-12-31",
+   "dateNote": "확인 필요"
   },
   {
    "id": "2111efef2a",
@@ -7672,18 +7567,14 @@
     "이벤터스": "2026-12-30"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "올콘": "2026-12-04",
-    "이벤터스": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "국민의힘",
    "applyEnd": "2026-12-31",
    "category": "creative",
    "aiRelated": false,
    "confidence": "low",
-   "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113349",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112615",
    "lastSeen": "2026-12-04",
    "status": "open",
    "lastEvent": null,
@@ -7746,7 +7637,8 @@
    "lastSeen": "2026-12-04",
    "upcoming": true,
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "28cdedfa89",
@@ -7767,11 +7659,7 @@
     "요즘것들": "2026-12-31"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "올콘": "2026-12-04",
-    "요즘것들": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "KB국민은행 · HUG 주택도시보증공사 · 사피엔스4.0",
    "applyEnd": "2026-12-31",
@@ -7792,20 +7680,14 @@
    "firstSeen": "2026-12-01",
    "sources": {
     "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112621",
-    "콘테스트코리아": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202612010017",
-    "링커리어": "https://linkareer.com/activity/368661",
-    "올콘": "https://www.all-con.co.kr/view/contest/545718"
+    "콘테스트코리아": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202612010017"
    },
    "endBySource": {
     "콘테스트코리아": "2026-12-31",
-    "링커리어": "2026-12-31",
-    "올콘": "2026-12-31",
     "위비티": "2026-12-31"
    },
    "seenBySource": {
-    "콘테스트코리아": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "올콘": "2026-12-04",
+    "콘테스트코리아": "2026-12-01",
     "위비티": "2026-12-04"
    },
    "host": "(주)미래엔",
@@ -7816,7 +7698,7 @@
    "category": "youth",
    "aiRelated": false,
    "confidence": "low",
-   "url": "https://linkareer.com/activity/368661",
+   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202612010017",
    "lastSeen": "2026-12-04",
    "status": "open",
    "lastEvent": null
@@ -7848,7 +7730,8 @@
    "url": "https://linkareer.com/activity/365519",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": "2026-12-31"
+   "lastEvent": "2026-12-31",
+   "dateNote": "확인 필요"
   },
   {
    "id": "8cefe793e3",
@@ -7874,7 +7757,8 @@
    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611100031",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": "2026-12-31"
+   "lastEvent": "2026-12-31",
+   "dateNote": "확인 필요"
   },
   {
    "id": "a1bc7ea5e7",
@@ -7903,7 +7787,8 @@
    "url": "https://linkareer.com/activity/366100",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": "2026-12-31"
+   "lastEvent": "2026-12-31",
+   "dateNote": "확인 필요"
   },
   {
    "id": "1d8b1b7e7c",
@@ -7968,7 +7853,7 @@
     "위비티": "2026-12-31"
    },
    "seenBySource": {
-    "씽굿": "2026-12-04",
+    "씽굿": "2026-12-01",
     "위비티": "2026-12-04"
    },
    "host": "김포시",
@@ -8011,7 +7896,31 @@
    "url": "https://linkareer.com/activity/356979",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": "2026-12-31"
+   "lastEvent": "2026-12-31",
+   "dateNote": "확인 필요"
+  },
+  {
+   "id": "e4df954873",
+   "name": "2027 빛의소리 영아티스트 오디션 장학생 모집",
+   "firstSeen": "2026-12-04",
+   "sources": {
+    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112713"
+   },
+   "endBySource": {
+    "위비티": "2026-12-31"
+   },
+   "seenBySource": {
+    "위비티": "2026-12-04"
+   },
+   "host": "사회복지법인 함께걷는아이들",
+   "applyEnd": "2026-12-31",
+   "category": "other",
+   "aiRelated": false,
+   "confidence": "low",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112713",
+   "lastSeen": "2026-12-04",
+   "status": "open",
+   "lastEvent": null
   },
   {
    "id": "e4df954873",
@@ -8066,7 +7975,8 @@
    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=2&str_no=202607310019",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "f14a0f8254",
@@ -8167,9 +8077,7 @@
     "링커리어": "2026-12-31"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "한국미니픽션작가회",
    "applyEnd": "2026-12-31",
@@ -8219,7 +8127,8 @@
    "lastSeen": "2026-12-04",
    "status": "open",
    "lastEvent": null,
-   "eventDates": "심사 11.01 발표 11.01"
+   "eventDates": "심사 11.01 발표 11.01",
+   "dateNote": "확인 필요"
   },
   {
    "id": "30d76632c4",
@@ -8245,7 +8154,8 @@
    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202604090021",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": "2026-12-31"
+   "lastEvent": "2026-12-31",
+   "dateNote": "확인 필요"
   },
   {
    "id": "a8c44e2383",
@@ -8262,9 +8172,7 @@
     "링커리어": "2026-12-31"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "(주) 에이치제이씨 (HJC Corporation)",
    "applyEnd": "2026-12-31",
@@ -8301,7 +8209,8 @@
    "url": "https://www.allforyoung.com/posts/90103",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "082ea26368",
@@ -8382,7 +8291,8 @@
    "url": "https://linkareer.com/activity/367096",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": "2026-12-31"
+   "lastEvent": "2026-12-31",
+   "dateNote": "확인 필요"
   },
   {
    "id": "07c937c2e1",
@@ -8439,7 +8349,8 @@
    "applyEnd": "2026-12-31",
    "eventDates": "활동 11.21 발표 11.20 캠페인마감 36 //--> --> 교육 • 강연 • 멘토링 • 세미나 NHN CLOUD 활용 AI 팩토리 구현을 위한 GPU 가속 MLOps 스쿨 2기 0 주최 . 구디아카데미 대상 . 대학생 , 일반인 , 해당자 ▶ 접수 11.10~12.29 활동 12.30~07.02 발표 12.25",
    "eligibility": "어린이, 초등학생, 중학생, 고등학생, 동 연령대 청소년, 대학생, 대학원생, 일반인, 제한 없음",
-   "prize": "1천만원 미만"
+   "prize": "1천만원 미만",
+   "dateNote": "확인 필요"
   },
   {
    "id": "32cc03ecf2",
@@ -8466,7 +8377,8 @@
    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202605040066",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": "2026-12-31"
+   "lastEvent": "2026-12-31",
+   "dateNote": "확인 필요"
   },
   {
    "id": "cb683b87f0",
@@ -8486,9 +8398,8 @@
    },
    "seenBySource": {
     "위비티": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "콘테스트코리아": "2026-12-04",
-    "씽굿": "2026-12-04"
+    "링커리어": "2026-09-28",
+    "콘테스트코리아": "2026-09-28"
    },
    "host": "영남대학교 법학전문대학원, 대구지방변호사회",
    "applyEnd": "2026-12-31",
@@ -8524,6 +8435,30 @@
    "aiRelated": false,
    "confidence": "low",
    "url": "https://event-us.kr/bookmeinpeople/event/140944",
+   "lastSeen": "2026-11-28",
+   "status": "open",
+   "lastEvent": null,
+   "dateNote": "확인 필요"
+  },
+  {
+   "id": "a67b323488",
+   "name": "[인사혁신처] 우리가 쓰는 국민추천제 첫 문장 - 국민추천제 홍보 문구 공모",
+   "firstSeen": "2026-12-01",
+   "sources": {
+    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112585"
+   },
+   "endBySource": {
+    "위비티": "2026-12-31"
+   },
+   "seenBySource": {
+    "위비티": "2026-12-04"
+   },
+   "host": "인사혁신처",
+   "applyEnd": "2026-12-31",
+   "category": "other",
+   "aiRelated": false,
+   "confidence": "low",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112585",
    "lastSeen": "2026-12-04",
    "status": "open",
    "lastEvent": null
@@ -8709,7 +8644,7 @@
    },
    "seenBySource": {
     "위비티": "2026-12-04",
-    "링커리어": "2026-12-04"
+    "링커리어": "2026-12-01"
    },
    "host": "샤오미코리아",
    "applyEnd": "2026-12-31",
@@ -8753,10 +8688,9 @@
    "firstSeen": "2026-10-29",
    "sources": {
     "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112658",
-    "링커리어": "https://linkareer.com/activity/368080",
+    "링커리어": "https://linkareer.com/activity/360416",
     "요즘것들": "https://www.allforyoung.com/posts/90890",
-    "씽굿": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113348",
-    "콘테스트코리아": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202612010018"
+    "씽굿": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112371"
    },
    "endBySource": {
     "위비티": "2026-12-31",
@@ -8765,17 +8699,14 @@
     "콘테스트코리아": "2026-12-31"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "콘테스트코리아": "2026-12-03"
+    "위비티": "2026-12-04"
    },
    "host": "주식회사 엠코스",
    "applyEnd": "2026-12-31",
    "category": "creative",
    "aiRelated": false,
    "confidence": "low",
-   "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113348",
+   "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112371",
    "lastSeen": "2026-12-04",
    "status": "open",
    "lastEvent": null,
@@ -8808,6 +8739,29 @@
    "lastEvent": null
   },
   {
+   "id": "e5f777a04b",
+   "name": "닭도리탕은 도리당 연말 사진리뷰 공모전",
+   "firstSeen": "2026-12-04",
+   "sources": {
+    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112717"
+   },
+   "endBySource": {
+    "위비티": "2026-12-31"
+   },
+   "seenBySource": {
+    "위비티": "2026-12-04"
+   },
+   "host": "주식회사 도리당",
+   "applyEnd": "2026-12-31",
+   "category": "creative",
+   "aiRelated": false,
+   "confidence": "low",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112717",
+   "lastSeen": "2026-12-04",
+   "status": "open",
+   "lastEvent": null
+  },
+  {
    "id": "f1d44d98b2",
    "name": "닭도리탕은 도리당 연말 콘텐츠 공모전",
    "firstSeen": "2026-11-30",
@@ -8829,35 +8783,6 @@
    "confidence": "low",
    "upcoming": true,
    "url": "https://linkareer.com/activity/367578",
-   "lastSeen": "2026-12-04",
-   "status": "open",
-   "lastEvent": null
-  },
-  {
-   "id": "7efa5d70b7",
-   "name": "도리당 사진리뷰 공모전",
-   "firstSeen": "2026-12-04",
-   "sources": {
-    "씽굿": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113428",
-    "요즘것들": "https://www.allforyoung.com/posts/91156"
-   },
-   "endBySource": {
-    "씽굿": "2026-12-31",
-    "요즘것들": "2026-12-31"
-   },
-   "seenBySource": {
-    "씽굿": "2026-12-04",
-    "요즘것들": "2026-12-04"
-   },
-   "host": "도리당",
-   "applyStart": "2026-12-01",
-   "applyEnd": "2026-12-31",
-   "prize": "100만원",
-   "eligibility": "어린이, 초등학생, 중학생, 고등학생, 동 연령대 청소년, 대학생, 대학원생, 일반인, 제한 없음",
-   "category": "creative",
-   "aiRelated": false,
-   "confidence": "low",
-   "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113428",
    "lastSeen": "2026-12-04",
    "status": "open",
    "lastEvent": null
@@ -8944,7 +8869,8 @@
    "url": "https://linkareer.com/activity/360877",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "95a769f2c0",
@@ -8963,9 +8889,9 @@
     "위비티": "2026-12-31"
    },
    "seenBySource": {
-    "링커리어": "2026-12-04",
-    "올콘": "2026-12-04",
-    "요즘것들": "2026-12-04",
+    "링커리어": "2026-09-28",
+    "올콘": "2026-09-28",
+    "요즘것들": "2026-09-28",
     "위비티": "2026-12-04"
    },
    "host": "세종사이버대학교 정보보호학과",
@@ -8998,10 +8924,9 @@
     "링커리어": "2026-12-31"
    },
    "seenBySource": {
-    "올콘": "2026-12-04",
-    "요즘것들": "2026-12-04",
-    "위비티": "2026-12-04",
-    "링커리어": "2026-12-04"
+    "올콘": "2026-09-28",
+    "요즘것들": "2026-09-28",
+    "위비티": "2026-12-04"
    },
    "host": "도서출판 득수",
    "applyStart": "2026-05-04",
@@ -9059,9 +8984,7 @@
     "콘테스트코리아": "2026-12-31"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "콘테스트코리아": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "(사)부산불교문인협회",
    "applyEnd": "2026-12-31",
@@ -9099,7 +9022,8 @@
    "url": "https://www.all-con.co.kr/view/contest/544003",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "7055089dab",
@@ -9125,7 +9049,8 @@
    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611140008",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": "2026-12-31"
+   "lastEvent": "2026-12-31",
+   "dateNote": "확인 필요"
   },
   {
    "id": "3bbe7bc50f",
@@ -9151,7 +9076,8 @@
    "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=111293",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "d16cd27e4b",
@@ -9225,7 +9151,8 @@
    "url": "https://www.all-con.co.kr/view/contest/532604",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "8be3fd8e35",
@@ -9262,7 +9189,8 @@
    "upcoming": true,
    "status": "open",
    "lastEvent": null,
-   "prize": "5만원"
+   "prize": "5만원",
+   "dateNote": "확인 필요"
   },
   {
    "id": "225d34cd6e",
@@ -9279,9 +9207,7 @@
     "링커리어": "2026-12-31"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "푸슐랭",
    "applyEnd": "2026-12-31",
@@ -9338,6 +9264,29 @@
    "aiRelated": false,
    "confidence": "low",
    "url": "https://www.allforyoung.com/posts/90906",
+   "lastSeen": "2026-12-04",
+   "status": "open",
+   "lastEvent": null
+  },
+  {
+   "id": "d077806232",
+   "name": "제2회 달리 그림책&동화책 공모전",
+   "firstSeen": "2026-12-04",
+   "sources": {
+    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112724"
+   },
+   "endBySource": {
+    "위비티": "2026-12-31"
+   },
+   "seenBySource": {
+    "위비티": "2026-12-04"
+   },
+   "host": "달리출판사",
+   "applyEnd": "2026-12-31",
+   "category": "other",
+   "aiRelated": false,
+   "confidence": "low",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112724",
    "lastSeen": "2026-12-04",
    "status": "open",
    "lastEvent": null
@@ -9431,7 +9380,7 @@
    },
    "seenBySource": {
     "위비티": "2026-12-04",
-    "링커리어": "2026-12-04"
+    "링커리어": "2026-12-01"
    },
    "host": "주식회사 아른",
    "applyEnd": "2026-12-31",
@@ -9474,7 +9423,8 @@
    "eligibility": "대학생 , 대학원생 , 일반인",
    "upcoming": true,
    "status": "open",
-   "lastEvent": "2026-12-31"
+   "lastEvent": "2026-12-31",
+   "dateNote": "확인 필요"
   },
   {
    "id": "8d084d67c2",
@@ -9495,11 +9445,8 @@
     "요즘것들": "2026-12-31"
    },
    "seenBySource": {
-    "링커리어": "2026-12-04",
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "올콘": "2026-12-04",
-    "요즘것들": "2026-12-04"
+    "링커리어": "2026-11-21",
+    "위비티": "2026-12-04"
    },
    "host": "(주)해냄에듀",
    "applyEnd": "2026-12-31",
@@ -9542,7 +9489,8 @@
    "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=110128",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "fd215301e8",
@@ -9565,11 +9513,11 @@
     "위비티": "2026-12-31"
    },
    "seenBySource": {
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "올콘": "2026-12-04",
-    "콘테스트코리아": "2026-12-04",
-    "요즘것들": "2026-12-04",
+    "씽굿": "2026-10-31",
+    "링커리어": "2026-10-31",
+    "올콘": "2026-10-31",
+    "콘테스트코리아": "2026-09-28",
+    "요즘것들": "2026-09-28",
     "위비티": "2026-12-04"
    },
    "host": "책읽는곰",
@@ -9611,7 +9559,8 @@
    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202610120023",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": "2026-12-31"
+   "lastEvent": "2026-12-31",
+   "dateNote": "확인 필요"
   },
   {
    "id": "60dca09780",
@@ -9640,7 +9589,8 @@
    "eventDates": "심사 01.01~04.02 발표 04.05",
    "eligibility": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "e41de11363",
@@ -9664,7 +9614,8 @@
    "url": "https://event-us.kr/kimhyunju/event/140463",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "c18deb743a",
@@ -9693,7 +9644,8 @@
    "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=109066",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "44f8a94d20",
@@ -9744,7 +9696,8 @@
    "status": "open",
    "lastEvent": null,
    "applyStart": "2026-11-25",
-   "eligibility": "일반인, 대학생, 대학원생"
+   "eligibility": "일반인, 대학생, 대학원생",
+   "dateNote": "확인 필요"
   },
   {
    "id": "18a6ef19b0",
@@ -9821,12 +9774,7 @@
     "콘테스트코리아": "2027-01-05"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "올콘": "2026-12-04",
-    "요즘것들": "2026-12-04",
-    "콘테스트코리아": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "아트파이즈(ARTPIEZ)",
    "applyEnd": "2027-01-05",
@@ -9839,8 +9787,7 @@
    "lastEvent": null,
    "applyStart": "2026-11-20",
    "prize": "천만원",
-   "eligibility": "어린이, 초등학생, 중학생, 고등학생, 동 연령대 청소년, 대학생, 대학원생, 일반인, 제한 없음",
-   "eventDates": "심사 01.06~01.12 발표 03.02"
+   "eligibility": "어린이, 초등학생, 중학생, 고등학생, 동 연령대 청소년, 대학생, 대학원생, 일반인, 제한 없음"
   },
   {
    "id": "42d1af1d1d",
@@ -9861,10 +9808,7 @@
     "요즘것들": "2027-01-05"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "요즘것들": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "(주)케이피알앤드어소시에이츠",
    "applyEnd": "2027-01-05",
@@ -9902,9 +9846,10 @@
    "aiRelated": false,
    "confidence": "low",
    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611300002",
-   "lastSeen": "2026-12-04",
+   "lastSeen": "2026-12-01",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "28ac508384",
@@ -9930,7 +9875,8 @@
    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202608030050",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "428cc17b59",
@@ -9953,7 +9899,8 @@
    "url": "https://linkareer.com/activity/366054",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "3dc897cc8c",
@@ -10010,7 +9957,8 @@
    "lastSeen": "2026-12-04",
    "eventDates": "심사 01.09~02.13",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "d254eb8953",
@@ -10027,9 +9975,7 @@
     "링커리어": "2027-01-10"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "서울공예박물관",
    "applyEnd": "2027-01-10",
@@ -10080,7 +10026,8 @@
    "lastSeen": "2026-12-04",
    "status": "open",
    "lastEvent": null,
-   "eventDates": "심사 11.01~01.10"
+   "eventDates": "심사 11.01~01.10",
+   "dateNote": "확인 필요"
   },
   {
    "id": "b53f1e071a",
@@ -10102,10 +10049,9 @@
    },
    "seenBySource": {
     "위비티": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "요즘것들": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "콘테스트코리아": "2026-12-04"
+    "링커리어": "2026-11-14",
+    "요즘것들": "2026-11-14",
+    "씽굿": "2026-11-14"
    },
    "host": "ALONA",
    "applyEnd": "2027-01-10",
@@ -10139,10 +10085,7 @@
     "올콘": "2027-01-10"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "올콘": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "소통과공론연구소",
    "applyEnd": "2027-01-10",
@@ -10163,10 +10106,6 @@
    "name": "2027년 부동산경매 낙찰가 맞추기 전국경연대회",
    "firstSeen": "2026-12-04",
    "sources": {
-    "씽굿": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113408",
-    "링커리어": "https://linkareer.com/activity/368834",
-    "콘테스트코리아": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202612030001",
-    "요즘것들": "https://www.allforyoung.com/posts/91139",
     "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112701"
    },
    "endBySource": {
@@ -10177,24 +10116,15 @@
     "위비티": "2027-01-14"
    },
    "seenBySource": {
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "콘테스트코리아": "2026-12-04",
-    "요즘것들": "2026-12-04",
     "위비티": "2026-12-04"
    },
-   "host": "(주)디지털태인",
-   "applyStart": "2026-11-27",
+   "host": "세종사이버대학교 자산관리건축건설학부",
    "applyEnd": "2027-01-14",
-   "prize": "1등 상금 150만원 + 태인경매 전국 1년 이용권(74만원) + 경매도서",
-   "eligibility": "어린이, 초등학생, 중학생, 고등학생, 동 연령대 청소년, 대학생, 대학원생, 일반인, 제한 없음, 기타",
    "category": "other",
    "aiRelated": false,
    "confidence": "low",
-   "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113408",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112701",
    "lastSeen": "2026-12-04",
-   "eventDates": "심사 01.15~01.18 발표 01.19",
-   "dateNote": "출처마다 다름",
    "status": "open",
    "lastEvent": null
   },
@@ -10219,12 +10149,7 @@
     "올콘": "2027-01-14"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "올콘": "2026-12-04",
-    "콘테스트코리아": "2026-12-03",
-    "요즘것들": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "GIA 마이크로 스쿨, 매경미디어그룹, 매경비즈",
    "applyEnd": "2027-01-14",
@@ -10264,7 +10189,8 @@
    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611020040",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "5a486a88b2",
@@ -10342,11 +10268,11 @@
     "위비티": "2027-01-15"
    },
    "seenBySource": {
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "올콘": "2026-12-04",
-    "콘테스트코리아": "2026-12-04",
-    "요즘것들": "2026-12-04",
+    "씽굿": "2026-10-18",
+    "링커리어": "2026-10-18",
+    "올콘": "2026-10-18",
+    "콘테스트코리아": "2026-09-28",
+    "요즘것들": "2026-09-28",
     "위비티": "2026-12-04"
    },
    "host": "상주시청",
@@ -10401,7 +10327,8 @@
    "lastSeen": "2026-12-04",
    "status": "open",
    "lastEvent": null,
-   "eventDates": "심사 01.01~02.28 발표 03.31"
+   "eventDates": "심사 01.01~02.28 발표 03.31",
+   "dateNote": "확인 필요"
   },
   {
    "id": "e4ad8fce27",
@@ -10420,10 +10347,9 @@
     "콘테스트코리아": "2027-01-15"
    },
    "seenBySource": {
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "위비티": "2026-12-04",
-    "콘테스트코리아": "2026-12-04"
+    "씽굿": "2026-11-29",
+    "링커리어": "2026-11-29",
+    "위비티": "2026-12-04"
    },
    "host": "한국상하수도협회",
    "applyStart": "2026-09-01",
@@ -10463,7 +10389,8 @@
    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202605150002",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "fbac0356df",
@@ -10475,21 +10402,17 @@
     "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112647"
    },
    "endBySource": {
-    "위비티": "2027-01-17",
-    "씽굿": "2027-01-17",
-    "링커리어": "2027-01-17"
+    "위비티": "2027-01-17"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "주식회사 메타툰",
    "applyEnd": "2027-01-17",
    "category": "other",
    "aiRelated": false,
    "confidence": "low",
-   "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113338",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112647",
    "lastSeen": "2026-12-04",
    "status": "open",
    "lastEvent": null,
@@ -10518,7 +10441,8 @@
    "url": "https://linkareer.com/activity/364442",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "175f0aa8b8",
@@ -10545,6 +10469,36 @@
    "upcoming": true,
    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611050013",
    "lastSeen": "2026-11-22",
+   "status": "open",
+   "lastEvent": null,
+   "dateNote": "확인 필요"
+  },
+  {
+   "id": "e3323209df",
+   "name": "[메타툰] 여성향 단편 노블코믹스 작화 모집 공모전",
+   "firstSeen": "2026-12-01",
+   "sources": {
+    "씽굿": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113338",
+    "링커리어": "https://linkareer.com/activity/368021"
+   },
+   "endBySource": {
+    "씽굿": "2027-01-17",
+    "링커리어": "2027-01-17"
+   },
+   "seenBySource": {
+    "씽굿": "2026-12-01",
+    "링커리어": "2026-12-01"
+   },
+   "host": "주식회사 메타툰",
+   "applyStart": "2026-12-01",
+   "applyEnd": "2027-01-17",
+   "prize": "기타",
+   "eligibility": "대학생, 대학원생, 일반인, 기타",
+   "category": "other",
+   "aiRelated": false,
+   "confidence": "low",
+   "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113338",
+   "lastSeen": "2026-12-01",
    "status": "open",
    "lastEvent": null,
    "dateNote": "확인 필요"
@@ -10577,7 +10531,8 @@
    "eligibility": "초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인",
    "upcoming": true,
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "d3c8a13664",
@@ -10603,7 +10558,40 @@
    "url": "https://event-us.kr/bearbusan40/event/139920",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": "2027-01-17"
+   "lastEvent": "2027-01-17",
+   "dateNote": "확인 필요"
+  },
+  {
+   "id": "404e67f91d",
+   "name": "2027 오펜 공모전 (스토리텔러)",
+   "firstSeen": "2026-11-14",
+   "sources": {
+    "링커리어": "https://linkareer.com/activity/364816",
+    "콘테스트코리아": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611160022",
+    "씽굿": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112241",
+    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=111477"
+   },
+   "endBySource": {
+    "링커리어": "2027-01-17",
+    "콘테스트코리아": "2027-01-17",
+    "위비티": "2027-01-18"
+   },
+   "seenBySource": {
+    "위비티": "2026-12-04"
+   },
+   "host": "루브 골드버그 재단",
+   "applyEnd": "2027-01-18",
+   "category": "other",
+   "aiRelated": false,
+   "confidence": "low",
+   "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112241",
+   "lastSeen": "2026-12-04",
+   "applyStart": "2026-11-19",
+   "eventDates": "심사 01.18~01.26 발표 01.27",
+   "eligibility": "초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인",
+   "upcoming": true,
+   "status": "open",
+   "lastEvent": null
   },
   {
    "id": "059c590cad",
@@ -10695,9 +10683,7 @@
     "콘테스트코리아": "2027-01-20"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "콘테스트코리아": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "대한구강보건협회",
    "applyEnd": "2027-01-20",
@@ -10757,12 +10743,10 @@
     "콘테스트코리아": "2027-01-22"
    },
    "seenBySource": {
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "요즘것들": "2026-12-04",
-    "위비티": "2026-12-04",
-    "올콘": "2026-12-04",
-    "콘테스트코리아": "2026-12-04"
+    "씽굿": "2026-11-10",
+    "링커리어": "2026-11-10",
+    "요즘것들": "2026-11-10",
+    "위비티": "2026-12-04"
    },
    "host": "밝은성모안과의원",
    "applyStart": "2026-11-09",
@@ -10793,9 +10777,7 @@
     "링커리어": "2027-01-24"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "하나금융그룹",
    "applyEnd": "2027-01-24",
@@ -10867,7 +10849,8 @@
    "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112825",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "d0d0f584c8",
@@ -10884,9 +10867,7 @@
     "링커리어": "2027-01-30"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "진주남강문학회",
    "applyEnd": "2027-01-30",
@@ -10921,11 +10902,8 @@
     "올콘": "2027-01-31"
    },
    "seenBySource": {
-    "링커리어": "2026-12-04",
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "올콘": "2026-12-04",
-    "콘테스트코리아": "2026-12-04"
+    "링커리어": "2026-10-31",
+    "위비티": "2026-12-04"
    },
    "host": "(주)미미월드",
    "applyEnd": "2027-01-31",
@@ -10966,7 +10944,8 @@
    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611300003",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "7dd3e1a212",
@@ -10988,10 +10967,10 @@
    },
    "seenBySource": {
     "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "올콘": "2026-12-04",
-    "콘테스트코리아": "2026-12-04"
+    "씽굿": "2026-10-16",
+    "링커리어": "2026-10-16",
+    "올콘": "2026-10-16",
+    "콘테스트코리아": "2026-10-16"
    },
    "host": "주식회사 소원나무",
    "applyEnd": "2027-01-31",
@@ -11056,6 +11035,31 @@
    "confidence": "low",
    "upcoming": true,
    "url": "https://linkareer.com/activity/355277",
+   "lastSeen": "2026-11-30",
+   "status": "open",
+   "lastEvent": null,
+   "dateNote": "확인 필요"
+  },
+  {
+   "id": "070c5057c4",
+   "name": "2027 핀업컨셉디자인어워드",
+   "firstSeen": "2026-11-28",
+   "sources": {
+    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112556"
+   },
+   "endBySource": {
+    "위비티": "2027-01-31"
+   },
+   "seenBySource": {
+    "위비티": "2026-12-04"
+   },
+   "host": "한국디자인혁신협회",
+   "applyEnd": "2027-01-31",
+   "category": "creative",
+   "aiRelated": false,
+   "confidence": "low",
+   "upcoming": true,
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112556",
    "lastSeen": "2026-12-04",
    "status": "open",
    "lastEvent": null
@@ -11077,10 +11081,10 @@
     "콘테스트코리아": "2027-01-31"
    },
    "seenBySource": {
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
+    "씽굿": "2026-09-28",
+    "링커리어": "2026-09-28",
     "위비티": "2026-12-04",
-    "콘테스트코리아": "2026-12-04"
+    "콘테스트코리아": "2026-09-28"
    },
    "host": "Da-Ho Construction",
    "applyStart": "2026-08-01",
@@ -11097,29 +11101,6 @@
    "eventDates": "심사 08.01~01.31"
   },
   {
-   "id": "b232b9d159",
-   "name": "GPY Korea 2027 원코리아 유스챌린지 공모전",
-   "firstSeen": "2026-12-04",
-   "sources": {
-    "요즘것들": "https://www.allforyoung.com/posts/91151"
-   },
-   "endBySource": {
-    "요즘것들": "2027-01-31"
-   },
-   "seenBySource": {
-    "요즘것들": "2026-12-04"
-   },
-   "host": "Global Peace Youth Korea",
-   "applyEnd": "2027-01-31",
-   "category": "other",
-   "aiRelated": false,
-   "confidence": "low",
-   "url": "https://www.allforyoung.com/posts/91151",
-   "lastSeen": "2026-12-04",
-   "status": "open",
-   "lastEvent": null
-  },
-  {
    "id": "4b495c4997",
    "name": "IN:SENSE Design Award 2027 국제 감각디자인 공모전",
    "firstSeen": "2026-09-27",
@@ -11134,8 +11115,8 @@
     "위비티": "2027-01-31"
    },
    "seenBySource": {
-    "링커리어": "2026-12-04",
-    "콘테스트코리아": "2026-12-04",
+    "링커리어": "2026-09-28",
+    "콘테스트코리아": "2026-09-28",
     "위비티": "2026-12-04"
    },
    "host": "IN:SENSE Design",
@@ -11178,7 +11159,8 @@
    "applyStart": "2026-09-21",
    "eligibility": "제한없음",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "c47f1e77d1",
@@ -11298,6 +11280,63 @@
    "dateNote": "확인 필요"
   },
   {
+   "id": "bc2b0dfb8a",
+   "name": "[인사혁신처] 국민추천제 개편 누리집 탐정단 모집",
+   "firstSeen": "2026-12-01",
+   "sources": {
+    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112587",
+    "씽굿": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113374"
+   },
+   "endBySource": {
+    "위비티": "2027-01-31",
+    "씽굿": "2027-01-31"
+   },
+   "seenBySource": {
+    "위비티": "2026-12-04",
+    "씽굿": "2026-12-01"
+   },
+   "host": "인사혁신처",
+   "applyEnd": "2027-01-31",
+   "category": "other",
+   "aiRelated": false,
+   "confidence": "low",
+   "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113374",
+   "lastSeen": "2026-12-04",
+   "status": "open",
+   "lastEvent": null,
+   "applyStart": "2026-11-30",
+   "prize": "기타",
+   "eligibility": "기타"
+  },
+  {
+   "id": "eb2ca5c4e1",
+   "name": "도리당 콘텐츠 공모전",
+   "firstSeen": "2026-11-30",
+   "sources": {
+    "콘테스트코리아": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611270039"
+   },
+   "endBySource": {
+    "콘테스트코리아": "2027-01-31"
+   },
+   "seenBySource": {
+    "콘테스트코리아": "2026-11-30"
+   },
+   "host": "주식회사 도리당",
+   "applyStart": "2026-12-01",
+   "applyEnd": "2027-01-31",
+   "eventDates": "심사 02.01~02.27 발표 02.28",
+   "eligibility": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
+   "category": "creative",
+   "aiRelated": false,
+   "confidence": "low",
+   "upcoming": true,
+   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611270039",
+   "lastSeen": "2026-11-30",
+   "status": "open",
+   "lastEvent": null,
+   "dateNote": "확인 필요"
+  },
+  {
    "id": "851321c9eb",
    "name": "저스트런텐 세종 10K 러닝대회",
    "firstSeen": "2026-12-01",
@@ -11326,8 +11365,8 @@
    "category": "other",
    "aiRelated": false,
    "confidence": "low",
-   "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113377",
-   "lastSeen": "2026-12-04",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112587",
+   "lastSeen": "2026-12-02",
    "status": "open",
    "lastEvent": null,
    "eventDates": "심사 11.24~01.31 발표 02.27"
@@ -11362,7 +11401,8 @@
    "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112394",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "8e7d2863a0",
@@ -11381,9 +11421,9 @@
     "위비티": "2027-01-31"
    },
    "seenBySource": {
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "콘테스트코리아": "2026-12-04",
+    "씽굿": "2026-09-28",
+    "링커리어": "2026-09-28",
+    "콘테스트코리아": "2026-09-28",
     "위비티": "2026-12-04"
    },
    "host": "현대문학",
@@ -11423,7 +11463,8 @@
    "url": "https://www.all-con.co.kr/view/contest/542868",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "023d08594c",
@@ -11442,9 +11483,7 @@
     "콘테스트코리아": "2027-02-01"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "키위",
    "applyEnd": "2027-02-01",
@@ -11482,10 +11521,10 @@
    },
    "seenBySource": {
     "씽굿": "2026-09-28",
-    "링커리어": "2026-12-04",
-    "올콘": "2026-12-04",
-    "콘테스트코리아": "2026-12-04",
-    "요즘것들": "2026-12-04",
+    "링커리어": "2026-09-28",
+    "올콘": "2026-09-28",
+    "콘테스트코리아": "2026-09-28",
+    "요즘것들": "2026-09-28",
     "위비티": "2026-12-04"
    },
    "host": "(주)해냄에듀",
@@ -11562,52 +11601,17 @@
    },
    "endBySource": {
     "위비티": "2027-02-15",
-    "콘테스트코리아": "2027-02-15",
-    "링커리어": "2027-02-15"
+    "콘테스트코리아": "2027-02-15"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "콘테스트코리아": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "Scientific Figure",
    "applyEnd": "2027-02-15",
    "category": "academic",
    "aiRelated": false,
    "confidence": "low",
-   "url": "https://linkareer.com/activity/368664",
-   "lastSeen": "2026-12-04",
-   "status": "open",
-   "lastEvent": null,
-   "applyStart": "2026-11-19",
-   "eventDates": "심사 02.16~03.12 발표 03.15",
-   "eligibility": "대학생 , 대학원생"
-  },
-  {
-   "id": "338d28d849",
-   "name": "[좋은생각] 제22회 생활문예대상(총 상금 2,250만 원 상당)",
-   "firstSeen": "2026-12-03",
-   "sources": {
-    "씽굿": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113341",
-    "올콘": "https://www.all-con.co.kr/view/contest/545753"
-   },
-   "endBySource": {
-    "씽굿": "2027-02-15",
-    "올콘": "2027-02-15"
-   },
-   "seenBySource": {
-    "씽굿": "2026-12-04",
-    "올콘": "2026-12-04"
-   },
-   "host": "(주)좋은생각사람들",
-   "applyStart": "2026-12-01",
-   "applyEnd": "2027-02-15",
-   "prize": "300만원",
-   "eligibility": "어린이, 초등학생, 중학생, 고등학생, 동 연령대 청소년, 대학생, 대학원생, 일반인, 제한 없음",
-   "category": "other",
-   "aiRelated": false,
-   "confidence": "low",
-   "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113341",
+   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611230005",
    "lastSeen": "2026-12-04",
    "status": "open",
    "lastEvent": null
@@ -11690,11 +11694,7 @@
     "콘테스트코리아": "2027-02-15"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "콘테스트코리아": "2026-12-04",
-    "요즘것들": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "블루카이트 출판사",
    "applyEnd": "2027-02-15",
@@ -11709,6 +11709,32 @@
    "prize": "기타",
    "eligibility": "중학생, 고등학생, 동 연령대 청소년",
    "eventDates": "심사 02.16~03.15 발표 03.16"
+  },
+  {
+   "id": "630b3eea66",
+   "name": "좋은생각 제22회 생활문예대상 공모전",
+   "firstSeen": "2026-12-01",
+   "sources": {
+    "요즘것들": "https://www.allforyoung.com/posts/91044",
+    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112681"
+   },
+   "endBySource": {
+    "요즘것들": "2027-02-15",
+    "위비티": "2027-02-15"
+   },
+   "seenBySource": {
+    "요즘것들": "2026-12-01",
+    "위비티": "2026-12-04"
+   },
+   "host": "좋은생각사람들",
+   "applyEnd": "2027-02-15",
+   "category": "other",
+   "aiRelated": false,
+   "confidence": "low",
+   "url": "https://www.allforyoung.com/posts/91044",
+   "lastSeen": "2026-12-04",
+   "status": "open",
+   "lastEvent": null
   },
   {
    "id": "847a342df0",
@@ -11731,7 +11757,8 @@
    "url": "https://linkareer.com/activity/364948",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "1ebaa69a5d",
@@ -11775,8 +11802,6 @@
     "위비티": "2027-02-26"
    },
    "seenBySource": {
-    "링커리어": "2026-12-04",
-    "올콘": "2026-12-04",
     "위비티": "2026-12-04"
    },
    "host": "개똥이네 놀이터",
@@ -11784,10 +11809,59 @@
    "category": "creative",
    "aiRelated": false,
    "confidence": "low",
-   "url": "https://linkareer.com/activity/368648",
+   "upcoming": true,
+   "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=111725",
    "lastSeen": "2026-12-04",
-   "applyStart": "2026-12-01",
-   "eligibility": "제한없음",
+   "status": "open",
+   "lastEvent": null
+  },
+  {
+   "id": "6893658ed7",
+   "name": "제8회 보리 개똥이네 놀이터 창작동화 공모전",
+   "firstSeen": "2026-12-04",
+   "sources": {
+    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112687"
+   },
+   "endBySource": {
+    "위비티": "2027-02-26"
+   },
+   "seenBySource": {
+    "위비티": "2026-12-04"
+   },
+   "host": "개똥이네 놀이터",
+   "applyEnd": "2027-02-26",
+   "category": "creative",
+   "aiRelated": false,
+   "confidence": "low",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112687",
+   "lastSeen": "2026-12-04",
+   "status": "open",
+   "lastEvent": null
+  },
+  {
+   "id": "2d7093d1ee",
+   "name": "2027 레드버튼 보드게임 공모전",
+   "firstSeen": "2026-12-01",
+   "sources": {
+    "씽굿": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113340",
+    "링커리어": "https://linkareer.com/activity/368161",
+    "요즘것들": "https://www.allforyoung.com/posts/90996",
+    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112650"
+   },
+   "endBySource": {
+    "위비티": "2027-02-28"
+   },
+   "seenBySource": {
+    "위비티": "2026-12-04"
+   },
+   "host": "(주)레드버튼",
+   "applyEnd": "2027-02-28",
+   "category": "other",
+   "aiRelated": false,
+   "confidence": "low",
+   "upcoming": true,
+   "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113340",
+   "lastSeen": "2026-12-04",
    "status": "open",
    "lastEvent": null
   },
@@ -11803,20 +11877,12 @@
     "올콘": "https://www.all-con.co.kr/view/contest/545701"
    },
    "endBySource": {
-    "위비티": "2027-02-28",
-    "씽굿": "2027-02-28",
-    "링커리어": "2027-02-28",
-    "올콘": "2027-02-28",
-    "요즘것들": "2027-02-28"
+    "위비티": "2027-02-28"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "올콘": "2026-12-04",
-    "요즘것들": "2026-12-04"
+    "위비티": "2026-12-04"
    },
-   "host": "DB김준기문화재단",
+   "host": "(주)레드버튼",
    "applyEnd": "2027-02-28",
    "category": "other",
    "aiRelated": false,
@@ -11824,10 +11890,7 @@
    "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113336",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null,
-   "applyStart": "2026-12-01",
-   "prize": "500만원",
-   "eligibility": "대학생, 대학원생"
+   "lastEvent": null
   },
   {
    "id": "694a7ec8fd",
@@ -11922,6 +11985,30 @@
    "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112693",
    "lastSeen": "2026-12-04",
    "status": "open",
+   "lastEvent": null,
+   "dateNote": "확인 필요"
+  },
+  {
+   "id": "3edfed8c0e",
+   "name": "키위웹툰 제1회 웹소설 공모전 - 당신의 이야기를 연재하세요",
+   "firstSeen": "2026-12-04",
+   "sources": {
+    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112693"
+   },
+   "endBySource": {
+    "위비티": "2027-02-28"
+   },
+   "seenBySource": {
+    "위비티": "2026-12-04"
+   },
+   "host": "키위툴즈(키위웹툰)",
+   "applyEnd": "2027-02-28",
+   "category": "creative",
+   "aiRelated": false,
+   "confidence": "low",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112693",
+   "lastSeen": "2026-12-04",
+   "status": "open",
    "lastEvent": null
   },
   {
@@ -11945,7 +12032,8 @@
    "url": "https://linkareer.com/activity/358118",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "323ff9795e",
@@ -11969,6 +12057,31 @@
    "aiRelated": false,
    "confidence": "low",
    "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=111538",
+   "lastSeen": "2026-10-20",
+   "status": "open",
+   "lastEvent": null,
+   "dateNote": "확인 필요"
+  },
+  {
+   "id": "3ce0a522aa",
+   "name": "2027 5·18문학상 신인상 작품 공모",
+   "firstSeen": "2026-12-02",
+   "sources": {
+    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112619"
+   },
+   "endBySource": {
+    "위비티": "2027-03-11"
+   },
+   "seenBySource": {
+    "위비티": "2026-12-04"
+   },
+   "host": "5‧18기념재단",
+   "applyEnd": "2027-03-11",
+   "category": "creative",
+   "aiRelated": false,
+   "confidence": "low",
+   "upcoming": true,
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112619",
    "lastSeen": "2026-12-04",
    "status": "open",
    "lastEvent": null
@@ -11984,7 +12097,7 @@
     "콘테스트코리아": "2027-03-02"
    },
    "seenBySource": {
-    "콘테스트코리아": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "굿노벨 (GoodNovel)",
    "applyStart": "2026-12-02",
@@ -11994,7 +12107,8 @@
    "category": "other",
    "aiRelated": false,
    "confidence": "low",
-   "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202612020002",
+   "upcoming": true,
+   "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112190",
    "lastSeen": "2026-12-04",
    "status": "open",
    "lastEvent": null
@@ -12018,6 +12132,34 @@
    "aiRelated": false,
    "confidence": "low",
    "url": "https://linkareer.com/activity/354558",
+   "lastSeen": "2026-12-01",
+   "status": "open",
+   "lastEvent": null,
+   "dateNote": "확인 필요"
+  },
+  {
+   "id": "52232a893b",
+   "name": "제2회 그린스테이지 희곡 공모전",
+   "firstSeen": "2026-12-01",
+   "sources": {
+    "링커리어": "https://linkareer.com/activity/367826",
+    "올콘": "https://www.all-con.co.kr/view/contest/545680",
+    "콘테스트코리아": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611300027",
+    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112620"
+   },
+   "endBySource": {
+    "위비티": "2027-03-31"
+   },
+   "seenBySource": {
+    "위비티": "2026-12-04"
+   },
+   "host": "서강대학교 커뮤니케이션센터",
+   "applyEnd": "2027-03-31",
+   "category": "other",
+   "aiRelated": false,
+   "confidence": "low",
+   "upcoming": true,
+   "url": "https://linkareer.com/activity/367826",
    "lastSeen": "2026-12-04",
    "status": "open",
    "lastEvent": null
@@ -12037,9 +12179,8 @@
     "콘테스트코리아": "2027-04-30"
    },
    "seenBySource": {
-    "링커리어": "2026-12-04",
-    "위비티": "2026-12-04",
-    "콘테스트코리아": "2026-12-04"
+    "링커리어": "2026-11-07",
+    "위비티": "2026-12-04"
    },
    "host": "디멘시아북스/디멘시아뉴스",
    "applyEnd": "2027-04-30",
@@ -12069,8 +12210,8 @@
     "위비티": "2027-05-01"
    },
    "seenBySource": {
-    "링커리어": "2026-12-04",
-    "콘테스트코리아": "2026-12-04",
+    "링커리어": "2026-11-25",
+    "콘테스트코리아": "2026-11-10",
     "위비티": "2026-12-04"
    },
    "host": "GoodNovel (굿노벨)",
@@ -12113,6 +12254,34 @@
    "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=111630",
    "lastSeen": "2026-12-04",
    "eventDates": "심사 10.24~05.22 발표 05.22",
+   "status": "open",
+   "lastEvent": null,
+   "dateNote": "확인 필요"
+  },
+  {
+   "id": "8db3b2a921",
+   "name": "제1회 자갈치문학상 공모",
+   "firstSeen": "2026-09-27",
+   "sources": {
+    "콘테스트코리아": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202607160008",
+    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=109195",
+    "씽굿": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112129",
+    "링커리어": "https://linkareer.com/activity/362700"
+   },
+   "endBySource": {
+    "위비티": "2027-05-31"
+   },
+   "seenBySource": {
+    "위비티": "2026-12-04"
+   },
+   "host": "자갈치문학상운영위원회",
+   "applyEnd": "2027-05-31",
+   "category": "creative",
+   "aiRelated": false,
+   "confidence": "low",
+   "upcoming": true,
+   "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112129",
+   "lastSeen": "2026-12-04",
    "status": "open",
    "lastEvent": null
   },
@@ -12163,7 +12332,8 @@
    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202609160013",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "55e22e6da3",
@@ -12201,7 +12371,35 @@
    "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=108721",
    "lastSeen": "2026-12-04",
    "eventDates": "심사 08.03~07.31",
-   "dateNote": "출처마다 다름",
+   "dateNote": "확인 필요",
+   "status": "open",
+   "lastEvent": null
+  },
+  {
+   "id": "7d3b139226",
+   "name": "제3회 내포문화숲길 사진 공모전",
+   "firstSeen": "2026-11-21",
+   "sources": {
+    "링커리어": "https://linkareer.com/activity/366094",
+    "콘테스트코리아": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611200026",
+    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112453",
+    "씽굿": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113191",
+    "올콘": "https://www.all-con.co.kr/view/contest/545377"
+   },
+   "endBySource": {
+    "위비티": "2027-08-06"
+   },
+   "seenBySource": {
+    "위비티": "2026-12-04"
+   },
+   "host": "내포문화숲길",
+   "applyEnd": "2027-08-06",
+   "category": "creative",
+   "aiRelated": false,
+   "confidence": "low",
+   "upcoming": true,
+   "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113191",
+   "lastSeen": "2026-12-04",
    "status": "open",
    "lastEvent": null
   },
@@ -12232,7 +12430,8 @@
    "url": "https://linkareer.com/activity/363609",
    "lastSeen": "2026-12-04",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "d3bb0c7842",
@@ -12251,10 +12450,7 @@
     "콘테스트코리아": "2027-09-30"
    },
    "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "콘테스트코리아": "2026-12-04"
+    "위비티": "2026-12-04"
    },
    "host": "우리학교",
    "applyEnd": "2027-09-30",
@@ -12304,7 +12500,8 @@
    "lastSeen": "2026-12-04",
    "eventDates": "심사 10.01~10.30",
    "status": "open",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "42236b7a59",
@@ -12350,6 +12547,40 @@
    "aiRelated": false,
    "confidence": "low",
    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=171419",
+   "lastSeen": "2026-11-30",
+   "status": "open",
+   "lastEvent": null,
+   "dateNote": "확인 필요"
+  },
+  {
+   "id": "843664ed30",
+   "name": "문익환 목사 창작희곡 공모전",
+   "firstSeen": "2026-12-01",
+   "sources": {
+    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112327",
+    "씽굿": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112603",
+    "링커리어": "https://linkareer.com/activity/358190",
+    "콘테스트코리아": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202610130037"
+   },
+   "endBySource": {
+    "위비티": "2027-12-31",
+    "씽굿": "2026-12-31",
+    "링커리어": "2026-12-31",
+    "콘테스트코리아": "2026-12-31"
+   },
+   "seenBySource": {
+    "위비티": "2026-12-04",
+    "씽굿": "2026-12-01",
+    "링커리어": "2026-12-01",
+    "콘테스트코리아": "2026-12-01"
+   },
+   "host": "문익환 공연작품 기획모임",
+   "applyEnd": "2027-12-31",
+   "category": "creative",
+   "aiRelated": false,
+   "confidence": "low",
+   "upcoming": true,
+   "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112603",
    "lastSeen": "2026-12-04",
    "status": "open",
    "lastEvent": null
@@ -12786,9 +13017,9 @@
    },
    "seenBySource": {
     "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "올콘": "2026-12-04",
+    "씽굿": "2026-11-14",
+    "링커리어": "2026-11-14",
+    "올콘": "2026-11-14",
     "콘테스트코리아": "2026-11-14",
     "요즘것들": "2026-12-04"
    },
@@ -12836,7 +13067,8 @@
    "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=110319",
    "lastSeen": "2026-12-04",
    "status": "upcoming",
-   "lastEvent": null
+   "lastEvent": null,
+   "dateNote": "확인 필요"
   },
   {
    "id": "fc9bacccc0",
@@ -12859,11 +13091,11 @@
     "위비티": "2026-12-18"
    },
    "seenBySource": {
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "올콘": "2026-12-04",
-    "콘테스트코리아": "2026-12-04",
-    "요즘것들": "2026-12-04",
+    "씽굿": "2026-09-28",
+    "링커리어": "2026-09-28",
+    "올콘": "2026-09-28",
+    "콘테스트코리아": "2026-09-28",
+    "요즘것들": "2026-09-28",
     "위비티": "2026-12-04"
    },
    "host": "경기도한의사회",
@@ -12899,9 +13131,9 @@
     "콘테스트코리아": "2026-12-31"
    },
    "seenBySource": {
-    "링커리어": "2026-12-04",
+    "링커리어": "2026-11-03",
     "위비티": "2026-12-04",
-    "씽굿": "2026-12-04"
+    "씽굿": "2026-11-03"
    },
    "host": "(사)한국녹색플랜연구원",
    "applyEnd": "2026-12-31",
@@ -12919,36 +13151,6 @@
    "eventDates": "심사 12.28~12.31"
   },
   {
-   "id": "61200b1926",
-   "name": "제21회 속뜻사전 꽃잎달기 사진 콘테스트",
-   "firstSeen": "2026-10-18",
-   "sources": {
-    "씽굿": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113320",
-    "링커리어": "https://linkareer.com/activity/368121"
-   },
-   "endBySource": {
-    "씽굿": "2026-12-31",
-    "링커리어": "2026-12-31"
-   },
-   "seenBySource": {
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04"
-   },
-   "host": "(주)속뜻사전교육출판사",
-   "applyStart": "2026-12-25",
-   "applyEnd": "2026-12-31",
-   "prize": "기타",
-   "eligibility": "어린이, 초등학생, 중학생, 고등학생, 동 연령대 청소년, 대학생, 대학원생, 일반인, 제한 없음, 기타",
-   "category": "creative",
-   "aiRelated": false,
-   "confidence": "low",
-   "upcoming": true,
-   "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113320",
-   "lastSeen": "2026-12-04",
-   "status": "upcoming",
-   "lastEvent": null
-  },
-  {
    "id": "302d2fc0e7",
    "name": "2027 협성장학생 선발",
    "firstSeen": "2026-11-24",
@@ -12962,7 +13164,7 @@
    },
    "seenBySource": {
     "위비티": "2026-12-04",
-    "콘테스트코리아": "2026-12-04"
+    "콘테스트코리아": "2026-12-01"
    },
    "host": "(재)협성문화재단",
    "applyEnd": "2027-01-04",
@@ -12977,42 +13179,6 @@
    "applyStart": "2026-12-14",
    "eventDates": "심사 01.04~01.22 발표 01.25",
    "eligibility": "대학생"
-  },
-  {
-   "id": "404e67f91d",
-   "name": "2027 오펜 공모전 (스토리텔러)",
-   "firstSeen": "2026-11-14",
-   "sources": {
-    "링커리어": "https://linkareer.com/activity/359533",
-    "콘테스트코리아": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611160022",
-    "씽굿": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112241",
-    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=111477"
-   },
-   "endBySource": {
-    "링커리어": "2027-01-18",
-    "콘테스트코리아": "2027-01-17",
-    "위비티": "2027-01-18",
-    "씽굿": "2027-01-18"
-   },
-   "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04"
-   },
-   "host": "(주)씨제이이엔엠",
-   "applyEnd": "2027-01-18",
-   "category": "other",
-   "aiRelated": false,
-   "confidence": "low",
-   "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112241",
-   "lastSeen": "2026-12-04",
-   "applyStart": "2027-01-04",
-   "eventDates": "심사 01.18~01.26 발표 01.27",
-   "eligibility": "어린이, 초등학생, 중학생, 고등학생, 동 연령대 청소년, 대학생, 대학원생, 일반인, 제한 없음",
-   "upcoming": true,
-   "status": "upcoming",
-   "lastEvent": null,
-   "prize": "기타"
   },
   {
    "id": "dbe93d7aa4",
@@ -13049,7 +13215,8 @@
    "lastSeen": "2026-12-04",
    "status": "upcoming",
    "lastEvent": null,
-   "eventDates": "심사 01.22~01.25 발표 01.26"
+   "eventDates": "심사 01.22~01.25 발표 01.26",
+   "dateNote": "확인 필요"
   },
   {
    "id": "e181e911b2",
@@ -13069,9 +13236,7 @@
    },
    "seenBySource": {
     "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "콘테스트코리아": "2026-12-04"
+    "씽굿": "2026-10-08"
    },
    "host": "시산맥",
    "applyEnd": "2027-01-20",
@@ -13089,113 +13254,6 @@
    "eventDates": "심사 01.20~02.10"
   },
   {
-   "id": "239ec32ef2",
-   "name": "2027 국제학생미술대회",
-   "firstSeen": "2026-12-03",
-   "sources": {
-    "씽굿": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113309",
-    "링커리어": "https://linkareer.com/activity/367996",
-    "올콘": "https://www.all-con.co.kr/view/contest/545666",
-    "콘테스트코리아": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611300006",
-    "요즘것들": "https://www.allforyoung.com/posts/90986"
-   },
-   "endBySource": {
-    "씽굿": "2027-01-27",
-    "링커리어": "2027-01-27",
-    "올콘": "2027-01-27",
-    "콘테스트코리아": "2027-01-27",
-    "요즘것들": "2027-01-27"
-   },
-   "seenBySource": {
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "올콘": "2026-12-04",
-    "콘테스트코리아": "2026-12-04",
-    "요즘것들": "2026-12-04"
-   },
-   "host": "키드잡아동문화협회",
-   "applyStart": "2026-12-05",
-   "applyEnd": "2027-01-27",
-   "prize": "기타",
-   "eligibility": "어린이, 초등학생, 기타",
-   "category": "other",
-   "aiRelated": false,
-   "confidence": "low",
-   "upcoming": true,
-   "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113309",
-   "lastSeen": "2026-12-04",
-   "eventDates": "심사 01.27~02.10 발표 02.11",
-   "status": "upcoming",
-   "lastEvent": null
-  },
-  {
-   "id": "070c5057c4",
-   "name": "2027 핀업컨셉디자인어워드",
-   "firstSeen": "2026-11-28",
-   "sources": {
-    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112556",
-    "씽굿": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113297",
-    "링커리어": "https://linkareer.com/activity/367850"
-   },
-   "endBySource": {
-    "위비티": "2027-01-31",
-    "씽굿": "2027-01-31",
-    "링커리어": "2027-01-31"
-   },
-   "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04"
-   },
-   "host": "사단법인 한국디자인혁신협회",
-   "applyEnd": "2027-01-31",
-   "category": "creative",
-   "aiRelated": false,
-   "confidence": "low",
-   "upcoming": true,
-   "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113297",
-   "lastSeen": "2026-12-04",
-   "status": "upcoming",
-   "lastEvent": null,
-   "applyStart": "2027-01-01",
-   "prize": "300만원",
-   "eligibility": "대학생, 대학원생, 일반인"
-  },
-  {
-   "id": "a67b323488",
-   "name": "[인사혁신처] 우리가 쓰는 국민추천제 첫 문장 - 국민추천제 홍보 문구 공모",
-   "firstSeen": "2026-12-01",
-   "sources": {
-    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112585",
-    "씽굿": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113373",
-    "링커리어": "https://linkareer.com/activity/368364"
-   },
-   "endBySource": {
-    "위비티": "2026-12-31",
-    "씽굿": "2027-01-31",
-    "링커리어": "2027-01-31"
-   },
-   "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04"
-   },
-   "host": "인사혁신처",
-   "applyEnd": "2027-01-31",
-   "category": "other",
-   "aiRelated": false,
-   "confidence": "low",
-   "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113373",
-   "lastSeen": "2026-12-04",
-   "status": "upcoming",
-   "lastEvent": null,
-   "applyStart": "2026-12-30",
-   "prize": "기타",
-   "eligibility": "어린이, 초등학생, 중학생, 고등학생, 동 연령대 청소년, 대학생, 대학원생, 일반인, 제한 없음",
-   "upcoming": true,
-   "dateNote": "출처마다 다름"
-  },
-  {
    "id": "8527f0d3da",
    "name": "제17회 천강문학상 작품 공모",
    "firstSeen": "2026-11-02",
@@ -13211,8 +13269,8 @@
    },
    "seenBySource": {
     "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04"
+    "씽굿": "2026-11-03",
+    "링커리어": "2026-11-03"
    },
    "host": "의령군",
    "applyEnd": "2027-01-31",
@@ -13263,112 +13321,6 @@
    "prize": "기타"
   },
   {
-   "id": "d6789de5cd",
-   "name": "농업가치 확산을 위한 농심천심 대학(원)생 논문 공모전",
-   "firstSeen": "2026-11-14",
-   "sources": {
-    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=111582",
-    "씽굿": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=111725",
-    "링커리어": "https://linkareer.com/activity/356284",
-    "콘테스트코리아": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202610120066"
-   },
-   "endBySource": {
-    "위비티": "2027-02-26",
-    "씽굿": "2027-02-26",
-    "링커리어": "2027-02-26",
-    "콘테스트코리아": "2027-02-26"
-   },
-   "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "콘테스트코리아": "2026-12-04"
-   },
-   "host": "농업협동조합중앙회",
-   "applyEnd": "2027-02-26",
-   "category": "academic",
-   "aiRelated": false,
-   "confidence": "low",
-   "upcoming": true,
-   "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=111725",
-   "lastSeen": "2026-12-04",
-   "status": "upcoming",
-   "lastEvent": null,
-   "applyStart": "2027-02-22",
-   "prize": "250만원",
-   "eligibility": "대학생, 대학원생",
-   "eventDates": "심사 03.01~03.30 발표 03.31"
-  },
-  {
-   "id": "2d7093d1ee",
-   "name": "2027 레드버튼 보드게임 공모전",
-   "firstSeen": "2026-12-01",
-   "sources": {
-    "씽굿": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113340",
-    "링커리어": "https://linkareer.com/activity/368161",
-    "요즘것들": "https://www.allforyoung.com/posts/90996",
-    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112650"
-   },
-   "endBySource": {
-    "위비티": "2027-02-28",
-    "씽굿": "2027-02-28",
-    "링커리어": "2027-02-28",
-    "요즘것들": "2027-02-28"
-   },
-   "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "요즘것들": "2026-12-04"
-   },
-   "host": "레드버튼",
-   "applyEnd": "2027-02-28",
-   "category": "other",
-   "aiRelated": false,
-   "confidence": "low",
-   "upcoming": true,
-   "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113340",
-   "lastSeen": "2026-12-04",
-   "status": "upcoming",
-   "lastEvent": null,
-   "applyStart": "2027-01-01",
-   "prize": "200만원",
-   "eligibility": "어린이, 초등학생, 중학생, 고등학생, 동 연령대 청소년, 대학생, 대학원생, 일반인, 제한 없음"
-  },
-  {
-   "id": "3ce0a522aa",
-   "name": "2027 5·18문학상 신인상 작품 공모",
-   "firstSeen": "2026-12-02",
-   "sources": {
-    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112619",
-    "씽굿": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113442",
-    "링커리어": "https://linkareer.com/activity/368896"
-   },
-   "endBySource": {
-    "위비티": "2027-03-11",
-    "씽굿": "2027-03-11",
-    "링커리어": "2027-03-11"
-   },
-   "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04"
-   },
-   "host": "5·18기념재단",
-   "applyEnd": "2027-03-11",
-   "category": "creative",
-   "aiRelated": false,
-   "confidence": "low",
-   "upcoming": true,
-   "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113442",
-   "lastSeen": "2026-12-04",
-   "status": "upcoming",
-   "lastEvent": null,
-   "applyStart": "2027-03-02",
-   "prize": "300만원",
-   "eligibility": "기타"
-  },
-  {
    "id": "9b4f088535",
    "name": "2027 제주 국제무용콩쿠르 지역 예선전",
    "firstSeen": "2026-11-03",
@@ -13401,40 +13353,8 @@
    "lastSeen": "2026-12-04",
    "status": "upcoming",
    "lastEvent": null,
-   "eventDates": "심사 01.02~03.28"
-  },
-  {
-   "id": "3f801d5f32",
-   "name": "2027 창비 청소년 문학상 공모",
-   "firstSeen": "2026-09-27",
-   "sources": {
-    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=109881",
-    "씽굿": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112190",
-    "링커리어": "https://linkareer.com/activity/362663"
-   },
-   "endBySource": {
-    "위비티": "2027-03-31",
-    "씽굿": "2027-03-31",
-    "링커리어": "2027-03-31"
-   },
-   "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04"
-   },
-   "host": "창비",
-   "applyEnd": "2027-03-31",
-   "category": "creative",
-   "aiRelated": false,
-   "confidence": "low",
-   "upcoming": true,
-   "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112190",
-   "lastSeen": "2026-12-04",
-   "status": "upcoming",
-   "lastEvent": null,
-   "applyStart": "2027-01-04",
-   "prize": "2000만원",
-   "eligibility": "어린이, 초등학생, 중학생, 고등학생, 동 연령대 청소년, 대학생, 대학원생, 일반인, 제한 없음"
+   "eventDates": "심사 01.02~03.28",
+   "dateNote": "확인 필요"
   },
   {
    "id": "21dd2430d3",
@@ -13489,47 +13409,8 @@
    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202610010002",
    "lastSeen": "2026-12-04",
    "status": "upcoming",
-   "lastEvent": null
-  },
-  {
-   "id": "52232a893b",
-   "name": "제2회 그린스테이지 희곡 공모전",
-   "firstSeen": "2026-12-01",
-   "sources": {
-    "링커리어": "https://linkareer.com/activity/367826",
-    "올콘": "https://www.all-con.co.kr/view/contest/545680",
-    "콘테스트코리아": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611300027",
-    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112620",
-    "씽굿": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113441"
-   },
-   "endBySource": {
-    "위비티": "2027-03-31",
-    "링커리어": "2027-03-31",
-    "올콘": "2027-03-31",
-    "콘테스트코리아": "2027-03-31",
-    "씽굿": "2027-03-31"
-   },
-   "seenBySource": {
-    "위비티": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "올콘": "2026-12-04",
-    "콘테스트코리아": "2026-12-04",
-    "씽굿": "2026-12-04"
-   },
-   "host": "서강대학교 커뮤니케이션센터",
-   "applyEnd": "2027-03-31",
-   "category": "other",
-   "aiRelated": false,
-   "confidence": "low",
-   "upcoming": true,
-   "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113441",
-   "lastSeen": "2026-12-04",
-   "status": "upcoming",
    "lastEvent": null,
-   "applyStart": "2027-03-02",
-   "eligibility": "어린이, 초등학생, 중학생, 고등학생, 동 연령대 청소년, 대학생, 대학원생, 일반인, 제한 없음",
-   "eventDates": "심사 04.01~06.26 발표 06.30",
-   "prize": "400만원"
+   "dateNote": "확인 필요"
   },
   {
    "id": "7a4e7c1456",
@@ -13546,8 +13427,8 @@
     "위비티": "2027-05-05"
    },
    "seenBySource": {
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
+    "씽굿": "2026-09-28",
+    "링커리어": "2026-09-28",
     "위비티": "2026-12-04"
    },
    "host": "청주시, 청주공예비엔날레조직위원회",
@@ -13563,83 +13444,6 @@
    "lastSeen": "2026-12-04",
    "status": "upcoming",
    "lastEvent": null
-  },
-  {
-   "id": "8db3b2a921",
-   "name": "제1회 자갈치문학상 공모",
-   "firstSeen": "2026-09-27",
-   "sources": {
-    "콘테스트코리아": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202607160008",
-    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=109195",
-    "씽굿": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112129",
-    "링커리어": "https://linkareer.com/activity/362700"
-   },
-   "endBySource": {
-    "위비티": "2027-05-31",
-    "씽굿": "2027-05-31",
-    "링커리어": "2027-05-31",
-    "콘테스트코리아": "2027-05-31"
-   },
-   "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "콘테스트코리아": "2026-12-04"
-   },
-   "host": "자갈치문학상운영위원회",
-   "applyEnd": "2027-05-31",
-   "category": "creative",
-   "aiRelated": false,
-   "confidence": "low",
-   "upcoming": true,
-   "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112129",
-   "lastSeen": "2026-12-04",
-   "status": "upcoming",
-   "lastEvent": null,
-   "applyStart": "2027-04-01",
-   "prize": "3천만원 미만~1천만원 이상",
-   "eligibility": "어린이, 초등학생, 중학생, 고등학생, 동 연령대 청소년, 대학생, 대학원생, 일반인, 제한 없음",
-   "eventDates": "심사 06.01~07.29 발표 07.30"
-  },
-  {
-   "id": "7d3b139226",
-   "name": "제3회 내포문화숲길 사진 공모전",
-   "firstSeen": "2026-11-21",
-   "sources": {
-    "링커리어": "https://linkareer.com/activity/366094",
-    "콘테스트코리아": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611200026",
-    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112453",
-    "씽굿": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113191",
-    "올콘": "https://www.all-con.co.kr/view/contest/545377"
-   },
-   "endBySource": {
-    "위비티": "2027-08-06",
-    "씽굿": "2027-08-06",
-    "링커리어": "2027-08-06",
-    "올콘": "2027-08-06",
-    "콘테스트코리아": "2027-08-06"
-   },
-   "seenBySource": {
-    "위비티": "2026-12-04",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-04",
-    "올콘": "2026-12-04",
-    "콘테스트코리아": "2026-12-03"
-   },
-   "host": "사)내포문화숲길",
-   "applyEnd": "2027-08-06",
-   "category": "creative",
-   "aiRelated": false,
-   "confidence": "low",
-   "upcoming": true,
-   "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113191",
-   "lastSeen": "2026-12-04",
-   "status": "upcoming",
-   "lastEvent": null,
-   "applyStart": "2027-01-01",
-   "prize": "150만원",
-   "eligibility": "어린이, 초등학생, 중학생, 고등학생, 동 연령대 청소년, 대학생, 대학원생, 일반인, 제한 없음",
-   "eventDates": "심사 08.07~08.16 발표 08.31"
   },
   {
    "id": "689f4c6fa6",
@@ -19970,7 +19774,8 @@
    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611160045",
    "lastSeen": "2026-12-04",
    "status": "in_progress",
-   "lastEvent": "2026-12-31"
+   "lastEvent": "2026-12-31",
+   "dateNote": "확인 필요"
   },
   {
    "id": "40b340a1b7",
@@ -20540,7 +20345,8 @@
    "lastEvent": "2026-12-08",
    "applyStart": "2026-11-17",
    "eligibility": "과학·공학·학술, 일반인, 대학생, 대학원생",
-   "eventDates": "심사 12.01~12.04 발표 12.08"
+   "eventDates": "심사 12.01~12.04 발표 12.08",
+   "dateNote": "확인 필요"
   },
   {
    "id": "756a15d4af",
@@ -20733,7 +20539,8 @@
    "applyStart": "2026-11-05",
    "prize": "기타",
    "eligibility": "초등학생, 중학생, 고등학생, 동 연령대 청소년, 대학생, 대학원생, 일반인",
-   "eventDates": "심사 12.01~12.08 발표 12.11"
+   "eventDates": "심사 12.01~12.08 발표 12.11",
+   "dateNote": "확인 필요"
   },
   {
    "id": "4b7a7a37e2",
@@ -20770,35 +20577,6 @@
    "eligibility": "초등학생, 중학생, 고등학생",
    "eventDates": "심사 12.01~12.07 발표 12.11",
    "dateNote": "확인 필요"
-  },
-  {
-   "id": "05b0c03fa6",
-   "name": "2026-27 시즌 SALA KOREA 국제무용콩쿠르 온라인 경연",
-   "firstSeen": "2026-11-24",
-   "sources": {
-    "링커리어": "https://linkareer.com/activity/366462",
-    "콘테스트코리아": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611140017"
-   },
-   "endBySource": {
-    "링커리어": "2026-11-30",
-    "콘테스트코리아": "2026-11-30"
-   },
-   "seenBySource": {
-    "링커리어": "2026-11-29",
-    "콘테스트코리아": "2026-12-04"
-   },
-   "host": "SALA International Art Competition Organizing Committee",
-   "applyEnd": "2026-11-30",
-   "category": "other",
-   "aiRelated": false,
-   "confidence": "low",
-   "url": "https://linkareer.com/activity/366462",
-   "lastSeen": "2026-12-04",
-   "status": "in_progress",
-   "lastEvent": "2026-12-31",
-   "applyStart": "2026-10-15",
-   "eventDates": "심사 12.01~12.04 발표 12.07 심사중 ￦ 유료 접수 --> 미술•디자인•웹툰 사진•영상•영화제 2026년 수산물 검역대상 홍보 공모전 1 주최 . 해양수산부 대상 . 누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인 접수 11.15~11.30 심사 11.15~11.30 발표 12.01 캠페인마감 249 //--> --> 요리•뷰티•배우•오디션 2026 이든엔터테인먼트 오디션 0 주최 . 이든엔터테인먼트 대상 . 해당자 ▶ 접수 11.13~12.31 심사 11.13~12.31",
-   "eligibility": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인"
   },
   {
    "id": "c413e69e77",
@@ -20869,7 +20647,8 @@
    "lastEvent": "2026-12-04",
    "applyStart": "2026-10-26",
    "eventDates": "심사 12.01~12.03 발표 12.04",
-   "eligibility": "일반인 , 해당자 ▶"
+   "eligibility": "일반인 , 해당자 ▶",
+   "dateNote": "확인 필요"
   },
   {
    "id": "9fbdca58ff",
@@ -20903,7 +20682,8 @@
    "applyStart": "2026-11-10",
    "prize": "1천만원 미만",
    "eligibility": "어린이, 초등학생, 중학생, 동 연령대 청소년, 대학생, 대학원생, 제한 없음",
-   "eventDates": "심사 12.01~12.07 발표 12.08"
+   "eventDates": "심사 12.01~12.07 발표 12.08",
+   "dateNote": "확인 필요"
   },
   {
    "id": "33277ec7e5",
@@ -21056,7 +20836,8 @@
    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611120008",
    "lastSeen": "2026-12-04",
    "status": "in_progress",
-   "lastEvent": "2026-12-24"
+   "lastEvent": "2026-12-24",
+   "dateNote": "확인 필요"
   },
   {
    "id": "d83d316113",
@@ -21094,7 +20875,8 @@
    "prize": "오즈모 포켓3 액션캠",
    "eligibility": "어린이, 초등학생, 중학생, 고등학생, 동 연령대 청소년, 대학생, 대학원생, 일반인, 제한 없음",
    "eventDates": "심사 12.01~12.06 발표 12.07",
-   "upcoming": true
+   "upcoming": true,
+   "dateNote": "확인 필요"
   },
   {
    "id": "6839a5ed4e",
@@ -21488,7 +21270,42 @@
    "eligibility": "대학생",
    "status": "in_progress",
    "lastEvent": "2026-12-06",
-   "prize": "100만원"
+   "prize": "100만원",
+   "dateNote": "확인 필요"
+  },
+  {
+   "id": "dad34bb605",
+   "name": "제7회 한국섬유·패션디자인 콘테스트",
+   "firstSeen": "2026-10-29",
+   "sources": {
+    "씽굿": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112323",
+    "링커리어": "https://linkareer.com/activity/359860",
+    "콘테스트코리아": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202610270031"
+   },
+   "endBySource": {
+    "씽굿": "2026-11-30",
+    "링커리어": "2026-11-30",
+    "콘테스트코리아": "2026-12-06"
+   },
+   "seenBySource": {
+    "씽굿": "2026-11-29",
+    "링커리어": "2026-11-29",
+    "콘테스트코리아": "2026-11-28"
+   },
+   "host": "(사)한국섬유패션산학협회",
+   "applyStart": "2026-10-22",
+   "applyEnd": "2026-11-30",
+   "prize": "100만원",
+   "eligibility": "어린이, 초등학생, 중학생, 고등학생, 동 연령대 청소년, 대학생, 대학원생, 일반인, 제한 없음",
+   "category": "creative",
+   "aiRelated": false,
+   "confidence": "low",
+   "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112323",
+   "lastSeen": "2026-11-29",
+   "eventDates": "심사 12.01~12.08 발표 12.09",
+   "status": "in_progress",
+   "lastEvent": "2026-12-09",
+   "dateNote": "확인 필요"
   },
   {
    "id": "1e98d55cfe",
@@ -21640,7 +21457,7 @@
    },
    "seenBySource": {
     "위비티": "2026-12-02",
-    "씽굿": "2026-12-03",
+    "씽굿": "2026-11-03",
     "올콘": "2026-11-03"
    },
    "host": "대한건축사협회",
@@ -21653,7 +21470,7 @@
    "confidence": "low",
    "upcoming": true,
    "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=110686",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-02",
    "status": "in_progress",
    "lastEvent": "2026-12-12",
    "eventDates": "심사 12.12",
@@ -21702,7 +21519,7 @@
     "링커리어": "2026-12-02"
    },
    "seenBySource": {
-    "콘테스트코리아": "2026-12-04",
+    "콘테스트코리아": "2026-12-01",
     "링커리어": "2026-12-01"
    },
    "host": "남해문화원",
@@ -21714,9 +21531,10 @@
    "aiRelated": false,
    "confidence": "low",
    "url": "https://linkareer.com/activity/368000",
-   "lastSeen": "2026-12-04",
+   "lastSeen": "2026-12-01",
    "status": "in_progress",
-   "lastEvent": "2026-12-31"
+   "lastEvent": "2026-12-31",
+   "dateNote": "확인 필요"
   },
   {
    "id": "5ddab1a85c",
@@ -21736,7 +21554,7 @@
     "콘테스트코리아": "2026-10-19"
    },
    "seenBySource": {
-    "씽굿": "2026-12-03",
+    "씽굿": "2026-11-26",
     "링커리어": "2026-11-26",
     "위비티": "2026-12-02",
     "콘테스트코리아": "2026-11-24"
@@ -21750,10 +21568,44 @@
    "aiRelated": false,
    "confidence": "low",
    "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=109863",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-02",
    "status": "in_progress",
    "lastEvent": "2026-12-12",
    "eventDates": "심사 12.12",
+   "dateNote": "확인 필요"
+  },
+  {
+   "id": "beaac6e4c0",
+   "name": "효사랑 가족하모니 노래자랑",
+   "firstSeen": "2026-11-24",
+   "sources": {
+    "콘테스트코리아": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611170010",
+    "링커리어": "https://linkareer.com/activity/367102",
+    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112614",
+    "올콘": "https://www.all-con.co.kr/view/contest/545638"
+   },
+   "endBySource": {
+    "콘테스트코리아": "2026-12-02",
+    "위비티": "2026-12-01",
+    "링커리어": "2026-12-02",
+    "올콘": "2026-12-06"
+   },
+   "seenBySource": {
+    "콘테스트코리아": "2026-11-24",
+    "위비티": "2026-12-02"
+   },
+   "host": "화성신문",
+   "applyStart": "2026-11-12",
+   "applyEnd": "2026-12-02",
+   "eventDates": "심사 12.08~12.26 발표 12.26",
+   "eligibility": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인 , 해당자 ▶",
+   "category": "other",
+   "aiRelated": false,
+   "confidence": "low",
+   "url": "https://linkareer.com/activity/367102",
+   "lastSeen": "2026-12-02",
+   "status": "in_progress",
+   "lastEvent": "2026-12-26",
    "dateNote": "확인 필요"
   },
   {
@@ -21767,15 +21619,15 @@
     "콘테스트코리아": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202610010095"
    },
    "endBySource": {
-    "위비티": "2026-12-03",
+    "위비티": "2026-12-02",
     "씽굿": "2026-12-03",
     "링커리어": "2026-12-03",
     "콘테스트코리아": "2026-12-03"
    },
    "seenBySource": {
-    "위비티": "2026-12-03",
-    "씽굿": "2026-12-03",
-    "링커리어": "2026-12-03"
+    "위비티": "2026-12-02",
+    "씽굿": "2026-10-15",
+    "링커리어": "2026-10-15"
    },
    "host": "국제파인아트디자인협회",
    "applyStart": "2026-11-25",
@@ -21787,7 +21639,7 @@
    "confidence": "low",
    "upcoming": true,
    "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=111460",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-02",
    "status": "in_progress",
    "lastEvent": "2026-12-12",
    "eventDates": "심사 12.12",
@@ -21807,7 +21659,7 @@
    },
    "seenBySource": {
     "콘테스트코리아": "2026-11-24",
-    "링커리어": "2026-12-03"
+    "링커리어": "2026-12-01"
    },
    "host": "한국가창지도자협회",
    "applyStart": "2026-11-05",
@@ -21818,7 +21670,7 @@
    "aiRelated": false,
    "confidence": "low",
    "url": "https://linkareer.com/activity/367103",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-01",
    "status": "in_progress",
    "lastEvent": "2026-12-05",
    "dateNote": "확인 필요"
@@ -21834,20 +21686,21 @@
     "콘테스트코리아": "2026-12-03"
    },
    "seenBySource": {
-    "콘테스트코리아": "2026-12-04"
+    "콘테스트코리아": "2026-12-01"
    },
    "host": "METRO(메트로)",
    "applyStart": "2026-11-23",
    "applyEnd": "2026-12-03",
-   "eventDates": "심사 11.23~12.03 캠페인마감 72 //--> --> 음악•콩쿠르•댄스 [앵커사업단 충북생활연구소] 2026 원씬(One-Scene) 루키 페스티벌 0 주최 . 청주대학교 앵커사업단 대상 . 중학생 , 고등학생 , 대학생 접수 11.20~12.02 심사 11.23~12.19 발표 12.19 심사중 --> 학문•과학•IT Google Gemini Tasks 우수 활용사례 공모전 0 주최 . #TeamGemini 대상 . 누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인 접수 11.25~12.02 심사 12.02~12.07 발표 12.09 심사중 --> 학문•과학•IT 아이디어•건축•창업 「2026 비 마이 에이전트(Be My Agent) 공모전」 0 주최 . 과학기술정보통신부, NIA(한국지능정보사회진흥원) 대상 . 해당자 ▶ 접수 11.27~12.11 심사 12.15~12.18 발표 12.21 D-7 마감임박 455 //--> --> 학문•과학•IT 제 6회 WONDERCHILD 창의발명대회 0 주최 . 매일경제 MBN 대상 . 유치원 , 초등학생 , 중학생 접수 11.16~01.14 심사 01.14~01.19 발표 02.25",
+   "eventDates": "심사 11.23~12.03 D-2 마감임박 20 //--> --> 음악•콩쿠르•댄스 [앵커사업단 충북생활연구소] 2026 원씬(One-Scene) 루키 페스티벌 0 주최 . 청주대학교 앵커사업단 대상 . 중학생 , 고등학생 , 대학생 접수 11.20~12.02 심사 11.23~12.19 발표 12.19 D-1 마감임박 8 //--> --> 학문•과학•IT Google Gemini Tasks 우수 활용사례 공모전 0 주최 . #TeamGemini 대상 . 누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인 접수 11.25~12.02 심사 12.02~12.07 발표 12.09 D-1 마감임박 32 //--> --> 학문•과학•IT 아이디어•건축•창업 「2026 비 마이 에이전트(Be My Agent) 공모전」 0 주최 . 과학기술정보통신부, NIA(한국지능정보사회진흥원) 대상 . 해당자 ▶ 접수 11.27~12.11 심사 12.15~12.18 발표 12.21",
    "eligibility": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
    "category": "other",
    "aiRelated": false,
    "confidence": "low",
    "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&str_no=202611230021",
-   "lastSeen": "2026-12-04",
+   "lastSeen": "2026-12-01",
    "status": "in_progress",
-   "lastEvent": "2026-12-21"
+   "lastEvent": "2026-12-21",
+   "dateNote": "확인 필요"
   },
   {
    "id": "d3f3cb3f1b",
@@ -21864,8 +21717,8 @@
     "콘테스트코리아": "2026-12-03"
    },
    "seenBySource": {
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-03",
+    "씽굿": "2026-12-01",
+    "링커리어": "2026-12-01",
     "콘테스트코리아": "2026-11-22"
    },
    "host": "(사)한국국악협회 김해시지부",
@@ -21877,10 +21730,11 @@
    "aiRelated": false,
    "confidence": "low",
    "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113106",
-   "lastSeen": "2026-12-04",
+   "lastSeen": "2026-12-01",
    "eventDates": "심사 12.06 발표 12.06",
    "status": "in_progress",
-   "lastEvent": "2026-12-06"
+   "lastEvent": "2026-12-06",
+   "dateNote": "확인 필요"
   },
   {
    "id": "6b33a6696a",
@@ -28735,7 +28589,7 @@
    },
    "seenBySource": {
     "위비티": "2026-11-30",
-    "콘테스트코리아": "2026-12-04"
+    "콘테스트코리아": "2026-12-01"
    },
    "host": "군산시",
    "applyEnd": "2026-11-30",
@@ -28743,12 +28597,13 @@
    "aiRelated": false,
    "confidence": "low",
    "url": "https://linkareer.com/activity/365520",
-   "lastSeen": "2026-12-04",
+   "lastSeen": "2026-12-01",
    "status": "ended",
    "lastEvent": "2026-12-03",
    "applyStart": "2026-11-09",
    "eventDates": "심사 12.01~12.02 발표 12.03",
-   "eligibility": "일반인 , 해당자 ▶"
+   "eligibility": "일반인 , 해당자 ▶",
+   "dateNote": "확인 필요"
   },
   {
    "id": "8fc1c36960",
@@ -30246,6 +30101,37 @@
    "dateNote": "확인 필요"
   },
   {
+   "id": "61200b1926",
+   "name": "제21회 속뜻사전 꽃잎달기 사진 콘테스트",
+   "firstSeen": "2026-10-18",
+   "sources": {
+    "씽굿": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112552",
+    "링커리어": "https://linkareer.com/activity/368121"
+   },
+   "endBySource": {
+    "씽굿": "2026-11-30",
+    "링커리어": "2026-12-31"
+   },
+   "seenBySource": {
+    "씽굿": "2026-12-01",
+    "링커리어": "2026-12-01"
+   },
+   "host": "(주)속뜻사전교육출판사",
+   "applyStart": "2026-11-26",
+   "applyEnd": "2026-11-30",
+   "prize": "기타",
+   "eligibility": "어린이, 초등학생, 중학생, 고등학생, 동 연령대 청소년, 대학생, 대학원생, 일반인, 제한 없음",
+   "category": "creative",
+   "aiRelated": false,
+   "confidence": "low",
+   "upcoming": true,
+   "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112552",
+   "lastSeen": "2026-12-01",
+   "status": "ended",
+   "lastEvent": null,
+   "dateNote": "확인 필요"
+  },
+  {
    "id": "f6a531a195",
    "name": "제2회 창비교육 동화 공모전 이야기친구상",
    "firstSeen": "2026-09-27",
@@ -30640,6 +30526,55 @@
    "dateNote": "확인 필요"
   },
   {
+   "id": "bee4b72a6b",
+   "name": "2027 부산일보 신춘문예",
+   "firstSeen": "2026-12-01",
+   "sources": {
+    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112068"
+   },
+   "endBySource": {
+    "위비티": "2026-12-02"
+   },
+   "seenBySource": {
+    "위비티": "2026-12-02"
+   },
+   "host": "부산일보",
+   "applyEnd": "2026-12-02",
+   "region": "부산",
+   "category": "other",
+   "aiRelated": false,
+   "confidence": "low",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112067",
+   "lastSeen": "2026-12-02",
+   "status": "ended",
+   "lastEvent": null,
+   "dateNote": "확인 필요"
+  },
+  {
+   "id": "86d9b3ad2d",
+   "name": "2027 영남일보 신춘문예 공모",
+   "firstSeen": "2026-12-01",
+   "sources": {
+    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112176"
+   },
+   "endBySource": {
+    "위비티": "2026-12-02"
+   },
+   "seenBySource": {
+    "위비티": "2026-12-02"
+   },
+   "host": "영남일보",
+   "applyEnd": "2026-12-02",
+   "category": "other",
+   "aiRelated": false,
+   "confidence": "low",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112052",
+   "lastSeen": "2026-12-02",
+   "status": "ended",
+   "lastEvent": null,
+   "dateNote": "확인 필요"
+  },
+  {
    "id": "390ec382a4",
    "name": "2027년 문화일보 신춘문예",
    "firstSeen": "2026-11-10",
@@ -30838,14 +30773,14 @@
    },
    "seenBySource": {
     "K-Startup": "2026-11-26",
-    "스타트업레시피": "2026-12-03"
+    "스타트업레시피": "2026-11-30"
    },
    "applyEnd": "2026-12-02",
    "category": "startup",
    "aiRelated": false,
    "confidence": "low",
    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179883",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-11-30",
    "status": "ended",
    "lastEvent": null,
    "dateNote": "확인 필요"
@@ -30863,14 +30798,14 @@
    },
    "seenBySource": {
     "K-Startup": "2026-11-26",
-    "스타트업레시피": "2026-12-04"
+    "스타트업레시피": "2026-12-01"
    },
    "applyEnd": "2026-12-02",
    "category": "other",
    "aiRelated": false,
    "confidence": "low",
    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179874",
-   "lastSeen": "2026-12-04",
+   "lastSeen": "2026-12-01",
    "status": "ended",
    "lastEvent": null,
    "dateNote": "확인 필요"
@@ -30886,7 +30821,7 @@
     "씽굿": "2026-12-02"
    },
    "seenBySource": {
-    "씽굿": "2026-12-03"
+    "씽굿": "2026-12-01"
    },
    "host": "한국물기술인증원",
    "applyStart": "2026-11-26",
@@ -30897,7 +30832,7 @@
    "aiRelated": false,
    "confidence": "low",
    "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113302",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-01",
    "status": "ended",
    "lastEvent": null,
    "dateNote": "확인 필요"
@@ -30915,7 +30850,7 @@
    },
    "seenBySource": {
     "K-Startup": "2026-11-26",
-    "스타트업레시피": "2026-12-04"
+    "스타트업레시피": "2026-12-01"
    },
    "applyEnd": "2026-12-02",
    "region": "서울",
@@ -30923,7 +30858,36 @@
    "aiRelated": false,
    "confidence": "low",
    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179886",
-   "lastSeen": "2026-12-04",
+   "lastSeen": "2026-12-01",
+   "status": "ended",
+   "lastEvent": null,
+   "dateNote": "확인 필요"
+  },
+  {
+   "id": "25ccdc2b65",
+   "name": "인천서해구시설관리공단 제19회 고객 공모전",
+   "firstSeen": "2026-11-17",
+   "sources": {
+    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112391",
+    "링커리어": "https://linkareer.com/activity/364804",
+    "요즘것들": "https://www.allforyoung.com/posts/90401"
+   },
+   "endBySource": {
+    "링커리어": "2026-12-02",
+    "요즘것들": "2026-12-02",
+    "위비티": "2026-11-30"
+   },
+   "seenBySource": {
+    "위비티": "2026-12-02"
+   },
+   "host": "인천서해구시설관리공단",
+   "applyEnd": "2026-12-02",
+   "region": "인천",
+   "category": "other",
+   "aiRelated": false,
+   "confidence": "low",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=111859",
+   "lastSeen": "2026-12-02",
    "status": "ended",
    "lastEvent": null,
    "dateNote": "확인 필요"
@@ -30939,7 +30903,7 @@
     "씽굿": "2026-12-02"
    },
    "seenBySource": {
-    "씽굿": "2026-12-03"
+    "씽굿": "2026-12-01"
    },
    "host": "인천광역시서해구시설관리공단",
    "applyStart": "2026-11-12",
@@ -30950,7 +30914,7 @@
    "aiRelated": false,
    "confidence": "low",
    "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113059",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-01",
    "status": "ended",
    "lastEvent": null,
    "dateNote": "확인 필요"
@@ -30971,7 +30935,7 @@
    },
    "seenBySource": {
     "위비티": "2026-12-02",
-    "씽굿": "2026-12-03",
+    "씽굿": "2026-11-10",
     "링커리어": "2026-11-10"
    },
    "host": "경상북도",
@@ -30981,12 +30945,36 @@
    "confidence": "low",
    "upcoming": true,
    "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112347",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-02",
    "status": "ended",
    "lastEvent": null,
    "applyStart": "2026-12-01",
    "prize": "300만원",
    "eligibility": "어린이, 초등학생, 중학생, 고등학생, 동 연령대 청소년, 대학생, 대학원생, 일반인, 제한 없음",
+   "dateNote": "확인 필요"
+  },
+  {
+   "id": "e3c668931a",
+   "name": "한국어촌어항공단 2026년 FiPA 3S 아이디어 공모전",
+   "firstSeen": "2026-11-20",
+   "sources": {
+    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112433"
+   },
+   "endBySource": {
+    "위비티": "2026-12-02"
+   },
+   "seenBySource": {
+    "위비티": "2026-12-01"
+   },
+   "host": "한국어촌어항공단",
+   "applyEnd": "2026-12-02",
+   "category": "idea",
+   "aiRelated": false,
+   "confidence": "low",
+   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112433",
+   "lastSeen": "2026-12-01",
+   "status": "ended",
+   "lastEvent": null,
    "dateNote": "확인 필요"
   },
   {
@@ -31005,8 +30993,8 @@
    },
    "seenBySource": {
     "이벤터스": "2026-11-24",
-    "씽굿": "2026-12-03",
-    "요즘것들": "2026-12-03"
+    "씽굿": "2026-12-01",
+    "요즘것들": "2026-12-01"
    },
    "host": "한국해양재단",
    "applyEnd": "2026-12-03",
@@ -31015,7 +31003,7 @@
    "aiRelated": false,
    "confidence": "low",
    "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113067",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-01",
    "status": "ended",
    "lastEvent": null,
    "applyStart": "2026-11-19",
@@ -31036,8 +31024,8 @@
     "요즘것들": "2026-12-03"
    },
    "seenBySource": {
-    "씽굿": "2026-12-03",
-    "요즘것들": "2026-12-03"
+    "씽굿": "2026-12-01",
+    "요즘것들": "2026-12-01"
    },
    "host": "한국어촌어항공단",
    "applyStart": "2026-11-18",
@@ -31048,7 +31036,7 @@
    "aiRelated": false,
    "confidence": "low",
    "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113124",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-01",
    "status": "ended",
    "lastEvent": null,
    "dateNote": "확인 필요"
@@ -31088,14 +31076,12 @@
     "링커리어": "https://linkareer.com/activity/364702"
    },
    "endBySource": {
-    "위비티": "2026-12-03",
+    "위비티": "2026-12-02",
     "씽굿": "2026-12-03",
     "링커리어": "2026-12-03"
    },
    "seenBySource": {
-    "위비티": "2026-12-03",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-03"
+    "위비티": "2026-12-02"
    },
    "host": "국제신문",
    "applyEnd": "2026-12-03",
@@ -31103,60 +31089,12 @@
    "aiRelated": false,
    "confidence": "low",
    "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112922",
-   "lastSeen": "2026-12-04",
+   "lastSeen": "2026-12-02",
    "status": "ended",
    "lastEvent": null,
    "applyStart": "2026-10-26",
    "eligibility": "어린이, 초등학생, 중학생, 고등학생, 동 연령대 청소년, 대학생, 대학원생, 일반인, 제한 없음",
-   "prize": "700만원"
-  },
-  {
-   "id": "bee4b72a6b",
-   "name": "2027 부산일보 신춘문예",
-   "firstSeen": "2026-12-01",
-   "sources": {
-    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112068"
-   },
-   "endBySource": {
-    "위비티": "2026-12-03"
-   },
-   "seenBySource": {
-    "위비티": "2026-12-03"
-   },
-   "host": "부산일보",
-   "applyEnd": "2026-12-03",
-   "region": "부산",
-   "category": "other",
-   "aiRelated": false,
-   "confidence": "low",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112068",
-   "lastSeen": "2026-12-03",
-   "status": "ended",
-   "lastEvent": null,
-   "dateNote": "확인 필요"
-  },
-  {
-   "id": "86d9b3ad2d",
-   "name": "2027 영남일보 신춘문예 공모",
-   "firstSeen": "2026-12-01",
-   "sources": {
-    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112176"
-   },
-   "endBySource": {
-    "위비티": "2026-12-03"
-   },
-   "seenBySource": {
-    "위비티": "2026-12-03"
-   },
-   "host": "영남일보",
-   "applyEnd": "2026-12-03",
-   "category": "other",
-   "aiRelated": false,
-   "confidence": "low",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112176",
-   "lastSeen": "2026-12-03",
-   "status": "ended",
-   "lastEvent": null,
+   "prize": "700만원",
    "dateNote": "확인 필요"
   },
   {
@@ -31170,7 +31108,7 @@
     "Dev-Event": "2026-12-03"
    },
    "seenBySource": {
-    "Dev-Event": "2026-12-03"
+    "Dev-Event": "2026-12-01"
    },
    "host": "해시키 체인(HashKey Chain) · Pentabase",
    "applyStart": "2026-11-20",
@@ -31179,7 +31117,7 @@
    "aiRelated": false,
    "confidence": "low",
    "url": "https://dorahacks.io/hackathon/hskchainseoul/detail",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-01",
    "status": "ended",
    "lastEvent": null,
    "dateNote": "확인 필요"
@@ -31220,7 +31158,7 @@
     "링커리어": "2026-12-03"
    },
    "seenBySource": {
-    "링커리어": "2026-12-03"
+    "링커리어": "2026-12-01"
    },
    "host": "픽앤런",
    "applyEnd": "2026-12-03",
@@ -31228,7 +31166,7 @@
    "aiRelated": false,
    "confidence": "low",
    "url": "https://linkareer.com/activity/361808",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-01",
    "status": "ended",
    "lastEvent": null,
    "dateNote": "확인 필요"
@@ -31244,7 +31182,7 @@
     "Dev-Event": "2026-12-03"
    },
    "seenBySource": {
-    "Dev-Event": "2026-12-03"
+    "Dev-Event": "2026-12-01"
    },
    "host": "BC카드",
    "applyStart": "2026-11-09",
@@ -31253,7 +31191,7 @@
    "aiRelated": false,
    "confidence": "low",
    "url": "https://edu.bccard.ai/contest",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-01",
    "status": "ended",
    "lastEvent": null,
    "dateNote": "확인 필요"
@@ -31271,43 +31209,14 @@
    },
    "seenBySource": {
     "K-Startup": "2026-12-01",
-    "스타트업레시피": "2026-12-03"
+    "스타트업레시피": "2026-12-01"
    },
    "applyEnd": "2026-12-03",
    "category": "other",
    "aiRelated": false,
    "confidence": "low",
    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179880",
-   "lastSeen": "2026-12-03",
-   "status": "ended",
-   "lastEvent": null,
-   "dateNote": "확인 필요"
-  },
-  {
-   "id": "25ccdc2b65",
-   "name": "인천서해구시설관리공단 제19회 고객 공모전",
-   "firstSeen": "2026-11-17",
-   "sources": {
-    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112391",
-    "링커리어": "https://linkareer.com/activity/364804",
-    "요즘것들": "https://www.allforyoung.com/posts/90401"
-   },
-   "endBySource": {
-    "링커리어": "2026-12-02",
-    "요즘것들": "2026-12-02",
-    "위비티": "2026-12-03"
-   },
-   "seenBySource": {
-    "위비티": "2026-12-03"
-   },
-   "host": "인천서해구시설관리공단",
-   "applyEnd": "2026-12-03",
-   "region": "인천",
-   "category": "other",
-   "aiRelated": false,
-   "confidence": "low",
-   "url": "https://linkareer.com/activity/364804",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-01",
    "status": "ended",
    "lastEvent": null,
    "dateNote": "확인 필요"
@@ -31323,7 +31232,7 @@
     "요즘것들": "2026-12-03"
    },
    "seenBySource": {
-    "요즘것들": "2026-12-03"
+    "요즘것들": "2026-12-01"
    },
    "host": "전북특별자치도",
    "applyEnd": "2026-12-03",
@@ -31332,7 +31241,7 @@
    "aiRelated": false,
    "confidence": "low",
    "url": "https://www.allforyoung.com/posts/90844",
-   "lastSeen": "2026-12-03",
+   "lastSeen": "2026-12-01",
    "status": "ended",
    "lastEvent": null,
    "dateNote": "확인 필요"
@@ -31349,17 +31258,14 @@
     "요즘것들": "https://www.allforyoung.com/posts/89796"
    },
    "endBySource": {
-    "위비티": "2026-12-03",
+    "위비티": "2026-12-02",
     "씽굿": "2026-12-03",
     "링커리어": "2026-12-03",
     "올콘": "2026-12-03",
     "요즘것들": "2026-12-03"
    },
    "seenBySource": {
-    "위비티": "2026-12-03",
-    "씽굿": "2026-12-04",
-    "링커리어": "2026-12-03",
-    "요즘것들": "2026-12-03"
+    "위비티": "2026-12-02"
    },
    "host": "도봉문화원",
    "applyEnd": "2026-12-03",
@@ -31367,35 +31273,12 @@
    "aiRelated": false,
    "confidence": "low",
    "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=112651",
-   "lastSeen": "2026-12-04",
+   "lastSeen": "2026-12-02",
    "status": "ended",
    "lastEvent": null,
    "applyStart": "2026-11-02",
    "prize": "100만원",
-   "eligibility": "어린이, 초등학생, 중학생, 고등학생, 동 연령대 청소년, 대학생, 대학원생, 일반인, 제한 없음"
-  },
-  {
-   "id": "e3c668931a",
-   "name": "한국어촌어항공단 2026년 FiPA 3S 아이디어 공모전",
-   "firstSeen": "2026-11-20",
-   "sources": {
-    "위비티": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112433"
-   },
-   "endBySource": {
-    "위비티": "2026-12-03"
-   },
-   "seenBySource": {
-    "위비티": "2026-12-03"
-   },
-   "host": "한국어촌어항공단",
-   "applyEnd": "2026-12-03",
-   "category": "idea",
-   "aiRelated": false,
-   "confidence": "low",
-   "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112433",
-   "lastSeen": "2026-12-03",
-   "status": "ended",
-   "lastEvent": null,
+   "eligibility": "어린이, 초등학생, 중학생, 고등학생, 동 연령대 청소년, 대학생, 대학원생, 일반인, 제한 없음",
    "dateNote": "확인 필요"
   }
  ]
