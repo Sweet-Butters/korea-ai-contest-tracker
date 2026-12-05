@@ -1,5 +1,5 @@
 {
- "runDate": "2026-12-05",
+ "runDate": "2026-12-06",
  "llm": true,
  "jev": true,
  "sources": {
@@ -39,9 +39,9 @@
    "skipped": null
   },
   "위비티": {
-   "fetched": 267,
-   "kept": 53,
-   "seconds": 25,
+   "fetched": 269,
+   "kept": 54,
+   "seconds": 26,
    "error": null,
    "skipped": null
   },
@@ -102,6 +102,6 @@
    "skipped": "NAVER_CLIENT_ID/NAVER_CLIENT_SECRET not set; skipped"
   }
  },
- "total": 493,
- "others": 991
+ "total": 468,
+ "others": 959
 }
