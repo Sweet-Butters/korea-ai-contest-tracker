@@ -4,64 +4,64 @@
  "jev": true,
  "sources": {
   "씽굿": {
-   "fetched": 209,
+   "fetched": 205,
    "kept": 45,
-   "seconds": 347,
+   "seconds": 328,
    "error": null,
    "skipped": null
   },
   "올콘": {
-   "fetched": 144,
-   "kept": 19,
+   "fetched": 160,
+   "kept": 20,
    "seconds": 12,
    "error": null,
    "skipped": null
   },
   "링커리어": {
-   "fetched": 320,
-   "kept": 72,
-   "seconds": 16,
+   "fetched": 331,
+   "kept": 73,
+   "seconds": 15,
    "error": null,
    "skipped": null
   },
   "요즘것들": {
    "fetched": 106,
-   "kept": 28,
+   "kept": 31,
    "seconds": 5,
    "error": null,
    "skipped": null
   },
   "콘테스트코리아": {
-   "fetched": 313,
-   "kept": 24,
-   "seconds": 196,
+   "fetched": 334,
+   "kept": 26,
+   "seconds": 205,
    "error": null,
    "skipped": null
   },
   "위비티": {
-   "fetched": 259,
-   "kept": 54,
-   "seconds": 22,
+   "fetched": 265,
+   "kept": 55,
+   "seconds": 48,
    "error": null,
    "skipped": null
   },
   "DACON": {
    "fetched": 0,
    "kept": 0,
-   "seconds": 1,
-   "error": null,
-   "skipped": null
-  },
-  "AIFactory": {
-   "fetched": 2,
-   "kept": 2,
    "seconds": 2,
    "error": null,
    "skipped": null
   },
+  "AIFactory": {
+   "fetched": 1,
+   "kept": 1,
+   "seconds": 3,
+   "error": null,
+   "skipped": null
+  },
   "이벤터스": {
-   "fetched": 212,
-   "kept": 28,
+   "fetched": 148,
+   "kept": 21,
    "seconds": 29,
    "error": null,
    "skipped": null
@@ -74,23 +74,23 @@
    "skipped": null
   },
   "K-Startup": {
-   "fetched": 25,
-   "kept": 16,
-   "seconds": 2,
+   "fetched": 24,
+   "kept": 13,
+   "seconds": 3,
    "error": null,
    "skipped": null
   },
   "스타트업레시피": {
-   "fetched": 46,
-   "kept": 35,
+   "fetched": 43,
+   "kept": 29,
    "seconds": 5,
    "error": null,
    "skipped": null
   },
   "기업마당": {
-   "fetched": 123,
-   "kept": 109,
-   "seconds": 17,
+   "fetched": 127,
+   "kept": 112,
+   "seconds": 10,
    "error": null,
    "skipped": null
   },
@@ -102,6 +102,6 @@
    "skipped": "NAVER_CLIENT_ID/NAVER_CLIENT_SECRET not set; skipped"
   }
  },
- "total": 416,
- "others": 810
+ "total": 438,
+ "others": 840
 }
