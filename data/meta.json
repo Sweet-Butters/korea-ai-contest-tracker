@@ -1,54 +1,54 @@
 {
- "runDate": "2026-12-08",
+ "runDate": "2026-12-09",
  "llm": true,
  "jev": true,
  "sources": {
   "씽굿": {
-   "fetched": 205,
-   "kept": 45,
-   "seconds": 328,
+   "fetched": 206,
+   "kept": 46,
+   "seconds": 299,
    "error": null,
    "skipped": null
   },
   "올콘": {
-   "fetched": 160,
+   "fetched": 166,
    "kept": 20,
    "seconds": 12,
    "error": null,
    "skipped": null
   },
   "링커리어": {
-   "fetched": 331,
-   "kept": 73,
-   "seconds": 15,
+   "fetched": 323,
+   "kept": 71,
+   "seconds": 14,
    "error": null,
    "skipped": null
   },
   "요즘것들": {
-   "fetched": 106,
-   "kept": 31,
+   "fetched": 109,
+   "kept": 32,
    "seconds": 5,
    "error": null,
    "skipped": null
   },
   "콘테스트코리아": {
-   "fetched": 334,
-   "kept": 26,
-   "seconds": 205,
+   "fetched": 337,
+   "kept": 27,
+   "seconds": 165,
    "error": null,
    "skipped": null
   },
   "위비티": {
-   "fetched": 265,
-   "kept": 55,
-   "seconds": 48,
+   "fetched": 268,
+   "kept": 57,
+   "seconds": 27,
    "error": null,
    "skipped": null
   },
   "DACON": {
    "fetched": 0,
    "kept": 0,
-   "seconds": 2,
+   "seconds": 1,
    "error": null,
    "skipped": null
   },
@@ -60,36 +60,36 @@
    "skipped": null
   },
   "이벤터스": {
-   "fetched": 148,
-   "kept": 21,
-   "seconds": 29,
+   "fetched": 97,
+   "kept": 15,
+   "seconds": 28,
    "error": null,
    "skipped": null
   },
   "Dev-Event": {
-   "fetched": 18,
+   "fetched": 19,
    "kept": 14,
    "seconds": 0,
    "error": null,
    "skipped": null
   },
   "K-Startup": {
-   "fetched": 24,
-   "kept": 13,
-   "seconds": 3,
+   "fetched": 25,
+   "kept": 15,
+   "seconds": 2,
    "error": null,
    "skipped": null
   },
   "스타트업레시피": {
-   "fetched": 43,
-   "kept": 29,
+   "fetched": 49,
+   "kept": 35,
    "seconds": 5,
    "error": null,
    "skipped": null
   },
   "기업마당": {
    "fetched": 127,
-   "kept": 112,
+   "kept": 113,
    "seconds": 10,
    "error": null,
    "skipped": null
@@ -102,6 +102,6 @@
    "skipped": "NAVER_CLIENT_ID/NAVER_CLIENT_SECRET not set; skipped"
   }
  },
- "total": 438,
- "others": 840
+ "total": 442,
+ "others": 831
 }
