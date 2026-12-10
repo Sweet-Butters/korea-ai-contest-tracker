@@ -1,47 +1,47 @@
 {
- "runDate": "2026-12-09",
+ "runDate": "2026-12-10",
  "llm": true,
  "jev": true,
  "sources": {
   "씽굿": {
-   "fetched": 206,
-   "kept": 46,
-   "seconds": 299,
+   "fetched": 205,
+   "kept": 47,
+   "seconds": 290,
    "error": null,
    "skipped": null
   },
   "올콘": {
-   "fetched": 166,
-   "kept": 20,
-   "seconds": 12,
+   "fetched": 185,
+   "kept": 25,
+   "seconds": 15,
    "error": null,
    "skipped": null
   },
   "링커리어": {
-   "fetched": 323,
-   "kept": 71,
+   "fetched": 341,
+   "kept": 74,
    "seconds": 14,
    "error": null,
    "skipped": null
   },
   "요즘것들": {
-   "fetched": 109,
-   "kept": 32,
+   "fetched": 115,
+   "kept": 35,
    "seconds": 5,
    "error": null,
    "skipped": null
   },
   "콘테스트코리아": {
-   "fetched": 337,
-   "kept": 27,
-   "seconds": 165,
+   "fetched": 349,
+   "kept": 29,
+   "seconds": 182,
    "error": null,
    "skipped": null
   },
   "위비티": {
-   "fetched": 268,
-   "kept": 57,
-   "seconds": 27,
+   "fetched": 272,
+   "kept": 58,
+   "seconds": 26,
    "error": null,
    "skipped": null
   },
@@ -55,42 +55,42 @@
   "AIFactory": {
    "fetched": 1,
    "kept": 1,
-   "seconds": 3,
+   "seconds": 2,
    "error": null,
    "skipped": null
   },
   "이벤터스": {
-   "fetched": 97,
-   "kept": 15,
+   "fetched": 114,
+   "kept": 18,
    "seconds": 28,
    "error": null,
    "skipped": null
   },
   "Dev-Event": {
-   "fetched": 19,
-   "kept": 14,
+   "fetched": 18,
+   "kept": 13,
    "seconds": 0,
    "error": null,
    "skipped": null
   },
   "K-Startup": {
    "fetched": 25,
-   "kept": 15,
+   "kept": 16,
    "seconds": 2,
    "error": null,
    "skipped": null
   },
   "스타트업레시피": {
-   "fetched": 49,
-   "kept": 35,
+   "fetched": 42,
+   "kept": 32,
    "seconds": 5,
    "error": null,
    "skipped": null
   },
   "기업마당": {
-   "fetched": 127,
-   "kept": 113,
-   "seconds": 10,
+   "fetched": 126,
+   "kept": 114,
+   "seconds": 9,
    "error": null,
    "skipped": null
   },
@@ -102,6 +102,6 @@
    "skipped": "NAVER_CLIENT_ID/NAVER_CLIENT_SECRET not set; skipped"
   }
  },
- "total": 442,
- "others": 831
+ "total": 446,
+ "others": 825
 }
