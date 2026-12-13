@@ -3,52 +3,52 @@
  "llm": true,
  "jev": true,
  "sources": {
-  "위비티": {
-   "fetched": 259,
-   "kept": 55,
-   "seconds": 128,
+  "씽굿": {
+   "fetched": 190,
+   "kept": 43,
+   "seconds": 360,
    "error": null,
    "skipped": null
   },
   "올콘": {
-   "fetched": 191,
-   "kept": 24,
-   "seconds": 23,
+   "fetched": 174,
+   "kept": 20,
+   "seconds": 15,
    "error": null,
    "skipped": null
   },
   "링커리어": {
-   "fetched": 329,
-   "kept": 69,
-   "seconds": 22,
+   "fetched": 324,
+   "kept": 65,
+   "seconds": 15,
    "error": null,
    "skipped": null
   },
   "요즘것들": {
-   "fetched": 105,
-   "kept": 31,
-   "seconds": 12,
+   "fetched": 102,
+   "kept": 29,
+   "seconds": 5,
    "error": null,
    "skipped": null
   },
   "콘테스트코리아": {
-   "fetched": 337,
-   "kept": 29,
-   "seconds": 190,
+   "fetched": 313,
+   "kept": 27,
+   "seconds": 215,
    "error": null,
    "skipped": null
   },
   "위비티": {
-   "fetched": 255,
-   "kept": 53,
-   "seconds": 129,
+   "fetched": 259,
+   "kept": 55,
+   "seconds": 44,
    "error": null,
    "skipped": null
   },
   "DACON": {
    "fetched": 0,
    "kept": 0,
-   "seconds": 11,
+   "seconds": 2,
    "error": null,
    "skipped": null
   },
@@ -60,15 +60,15 @@
    "skipped": null
   },
   "이벤터스": {
-   "fetched": 124,
-   "kept": 19,
-   "seconds": 35,
+   "fetched": 114,
+   "kept": 14,
+   "seconds": 29,
    "error": null,
    "skipped": null
   },
   "Dev-Event": {
-   "fetched": 13,
-   "kept": 10,
+   "fetched": 12,
+   "kept": 9,
    "seconds": 0,
    "error": null,
    "skipped": null
@@ -83,14 +83,14 @@
   "스타트업레시피": {
    "fetched": 47,
    "kept": 35,
-   "seconds": 13,
+   "seconds": 9,
    "error": null,
    "skipped": null
   },
   "기업마당": {
    "fetched": 116,
    "kept": 107,
-   "seconds": 25,
+   "seconds": 19,
    "error": null,
    "skipped": null
   },
@@ -102,6 +102,6 @@
    "skipped": "NAVER_CLIENT_ID/NAVER_CLIENT_SECRET not set; skipped"
   }
  },
- "total": 415,
- "others": 764
+ "total": 427,
+ "others": 789
 }
