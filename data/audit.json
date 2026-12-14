@@ -118,6 +118,36 @@
      "source_says": "2027-01-30"
     }
    ]
+  },
+  {
+   "date": "2026-12-14",
+   "sampled": 30,
+   "checked": 20,
+   "agree": 17,
+   "rate": 0.85,
+   "misses": [
+    {
+     "id": "c4f2ae25d8",
+     "name": "제1회 착한전국꽃배달 AI CM송 SNS 홍보 공모전",
+     "source": "위비티",
+     "shown": "2027-01-10",
+     "source_says": "2027-01-09"
+    },
+    {
+     "id": "9232748b22",
+     "name": "🎄 2026 AMT 크리스마스 AI 음악 챌린지 – 신나는 크리스마스",
+     "source": "씽굿",
+     "shown": "2026-12-31",
+     "source_says": "2026-12-20"
+    },
+    {
+     "id": "6be096edc9",
+     "name": "제1회 서울국제AI광고영상제 (SIADAFF)",
+     "source": "위비티",
+     "shown": "2027-01-07",
+     "source_says": "2027-01-06"
+    }
+   ]
   }
  ]
 }
