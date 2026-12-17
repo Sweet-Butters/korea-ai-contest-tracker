@@ -1,47 +1,47 @@
 {
- "runDate": "2026-12-16",
+ "runDate": "2026-12-17",
  "llm": true,
  "jev": true,
  "sources": {
   "씽굿": {
-   "fetched": 195,
-   "kept": 42,
-   "seconds": 205,
+   "fetched": 207,
+   "kept": 43,
+   "seconds": 212,
    "error": null,
    "skipped": null
   },
   "올콘": {
-   "fetched": 173,
-   "kept": 21,
-   "seconds": 13,
+   "fetched": 177,
+   "kept": 20,
+   "seconds": 24,
    "error": null,
    "skipped": null
   },
   "링커리어": {
-   "fetched": 313,
+   "fetched": 327,
    "kept": 62,
-   "seconds": 14,
+   "seconds": 28,
    "error": null,
    "skipped": null
   },
   "요즘것들": {
-   "fetched": 98,
-   "kept": 24,
-   "seconds": 4,
+   "fetched": 95,
+   "kept": 27,
+   "seconds": 14,
    "error": null,
    "skipped": null
   },
   "콘테스트코리아": {
-   "fetched": 328,
-   "kept": 32,
-   "seconds": 165,
+   "fetched": 349,
+   "kept": 31,
+   "seconds": 203,
    "error": null,
    "skipped": null
   },
   "위비티": {
-   "fetched": 234,
-   "kept": 47,
-   "seconds": 139,
+   "fetched": 242,
+   "kept": 49,
+   "seconds": 61,
    "error": null,
    "skipped": null
   },
@@ -55,42 +55,42 @@
   "AIFactory": {
    "fetched": 3,
    "kept": 3,
-   "seconds": 3,
+   "seconds": 13,
    "error": null,
    "skipped": null
   },
   "이벤터스": {
-   "fetched": 103,
-   "kept": 11,
-   "seconds": 28,
+   "fetched": 140,
+   "kept": 9,
+   "seconds": 38,
    "error": null,
    "skipped": null
   },
   "Dev-Event": {
-   "fetched": 10,
-   "kept": 7,
+   "fetched": 14,
+   "kept": 10,
    "seconds": 0,
    "error": null,
    "skipped": null
   },
   "K-Startup": {
    "fetched": 22,
-   "kept": 16,
-   "seconds": 4,
+   "kept": 17,
+   "seconds": 2,
    "error": null,
    "skipped": null
   },
   "스타트업레시피": {
-   "fetched": 47,
-   "kept": 35,
-   "seconds": 5,
+   "fetched": 44,
+   "kept": 33,
+   "seconds": 15,
    "error": null,
    "skipped": null
   },
   "기업마당": {
-   "fetched": 120,
-   "kept": 110,
-   "seconds": 17,
+   "fetched": 114,
+   "kept": 106,
+   "seconds": 27,
    "error": null,
    "skipped": null
   },
@@ -102,6 +102,6 @@
    "skipped": "NAVER_CLIENT_ID/NAVER_CLIENT_SECRET not set; skipped"
   }
  },
- "total": 391,
- "others": 716
+ "total": 404,
+ "others": 772
 }
