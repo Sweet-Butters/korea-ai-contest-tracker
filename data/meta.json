@@ -1,54 +1,54 @@
 {
- "runDate": "2026-12-19",
+ "runDate": "2026-12-20",
  "llm": true,
  "jev": true,
  "sources": {
   "씽굿": {
-   "fetched": 216,
+   "fetched": 209,
    "kept": 46,
-   "seconds": 281,
+   "seconds": 198,
    "error": null,
    "skipped": null
   },
   "올콘": {
-   "fetched": 204,
-   "kept": 23,
+   "fetched": 187,
+   "kept": 18,
    "seconds": 14,
    "error": null,
    "skipped": null
   },
   "링커리어": {
-   "fetched": 350,
+   "fetched": 348,
    "kept": 69,
-   "seconds": 19,
+   "seconds": 15,
    "error": null,
    "skipped": null
   },
   "요즘것들": {
    "fetched": 96,
-   "kept": 25,
+   "kept": 26,
    "seconds": 4,
    "error": null,
    "skipped": null
   },
   "콘테스트코리아": {
-   "fetched": 375,
-   "kept": 32,
-   "seconds": 347,
+   "fetched": 356,
+   "kept": 30,
+   "seconds": 164,
    "error": null,
    "skipped": null
   },
   "위비티": {
-   "fetched": 241,
-   "kept": 52,
-   "seconds": 61,
+   "fetched": 244,
+   "kept": 53,
+   "seconds": 17,
    "error": null,
    "skipped": null
   },
   "DACON": {
    "fetched": 15,
    "kept": 15,
-   "seconds": 1,
+   "seconds": 2,
    "error": null,
    "skipped": null
   },
@@ -60,16 +60,16 @@
    "skipped": null
   },
   "이벤터스": {
-   "fetched": 121,
-   "kept": 11,
+   "fetched": 128,
+   "kept": 8,
    "seconds": 28,
    "error": null,
    "skipped": null
   },
   "Dev-Event": {
-   "fetched": 20,
-   "kept": 13,
-   "seconds": 1,
+   "fetched": 18,
+   "kept": 12,
+   "seconds": 0,
    "error": null,
    "skipped": null
   },
@@ -83,15 +83,15 @@
   "스타트업레시피": {
    "fetched": 48,
    "kept": 31,
-   "seconds": 7,
+   "seconds": 5,
    "error": null,
    "skipped": null
   },
   "기업마당": {
-   "fetched": 0,
-   "kept": 0,
-   "seconds": 126,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1421000/bizinfo/pblancBsnsService?serviceKey=YagLqxPAQt1bmX0LuoOQfdaCaXrv%2BqfKwSkeh9fSdft1kJ5buYiJG6dd1gS70q4lEH6WAdzzJBwzQfSf6dPd%2Fg%3D%3D&numOfRows=100&pageNo=1&dataType=json (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f795c1e1610>, 'Connection to apis.data.go.kr timed out. (connect timeout=40)'))",
+   "fetched": 112,
+   "kept": 105,
+   "seconds": 17,
+   "error": null,
    "skipped": null
   },
   "네이버뉴스": {
@@ -102,6 +102,6 @@
    "skipped": "NAVER_CLIENT_ID/NAVER_CLIENT_SECRET not set; skipped"
   }
  },
- "total": 392,
- "others": 739
+ "total": 386,
+ "others": 718
 }
