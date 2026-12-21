@@ -1,47 +1,47 @@
 {
- "runDate": "2026-12-20",
+ "runDate": "2026-12-21",
  "llm": true,
  "jev": true,
  "sources": {
   "씽굿": {
-   "fetched": 209,
-   "kept": 46,
-   "seconds": 198,
+   "fetched": 197,
+   "kept": 40,
+   "seconds": 922,
    "error": null,
    "skipped": null
   },
   "올콘": {
-   "fetched": 187,
-   "kept": 18,
+   "fetched": 178,
+   "kept": 17,
    "seconds": 14,
    "error": null,
    "skipped": null
   },
   "링커리어": {
-   "fetched": 348,
-   "kept": 69,
+   "fetched": 325,
+   "kept": 59,
    "seconds": 15,
    "error": null,
    "skipped": null
   },
   "요즘것들": {
-   "fetched": 96,
-   "kept": 26,
+   "fetched": 90,
+   "kept": 22,
    "seconds": 4,
    "error": null,
    "skipped": null
   },
   "콘테스트코리아": {
-   "fetched": 356,
-   "kept": 30,
-   "seconds": 164,
+   "fetched": 342,
+   "kept": 29,
+   "seconds": 522,
    "error": null,
    "skipped": null
   },
   "위비티": {
-   "fetched": 244,
-   "kept": 53,
-   "seconds": 17,
+   "fetched": 231,
+   "kept": 45,
+   "seconds": 13,
    "error": null,
    "skipped": null
   },
@@ -55,20 +55,20 @@
   "AIFactory": {
    "fetched": 3,
    "kept": 3,
-   "seconds": 3,
+   "seconds": 2,
    "error": null,
    "skipped": null
   },
   "이벤터스": {
-   "fetched": 128,
-   "kept": 8,
+   "fetched": 78,
+   "kept": 9,
    "seconds": 28,
    "error": null,
    "skipped": null
   },
   "Dev-Event": {
-   "fetched": 18,
-   "kept": 12,
+   "fetched": 17,
+   "kept": 11,
    "seconds": 0,
    "error": null,
    "skipped": null
@@ -90,7 +90,7 @@
   "기업마당": {
    "fetched": 112,
    "kept": 105,
-   "seconds": 17,
+   "seconds": 23,
    "error": null,
    "skipped": null
   },
@@ -102,6 +102,6 @@
    "skipped": "NAVER_CLIENT_ID/NAVER_CLIENT_SECRET not set; skipped"
   }
  },
- "total": 386,
- "others": 718
+ "total": 372,
+ "others": 719
 }
