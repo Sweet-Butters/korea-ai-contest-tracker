@@ -62,27 +62,6 @@
   },
   "seen": "2026-10-31"
  },
- "ef3e2f8f9c0f75cd": {
-  "ai": 0.21,
-  "contest": 0.86,
-  "category": "idea",
-  "categoryConf": 1.0,
-  "categoryProbs": {
-   "startup": 0.0,
-   "idea": 1.0,
-   "dev": 0.0,
-   "funding": 0.0,
-   "other": 0.0,
-   "youth": 0.0,
-   "tourism": 0.0,
-   "data": 0.0,
-   "hackathon": 0.0,
-   "social": 0.0,
-   "academic": 0.0,
-   "creative": 0.0
-  },
-  "seen": "2026-10-22"
- },
  "ee15fe3f6a2ec627": {
   "ai": 0.97,
   "contest": 0.78,
@@ -249,28 +228,7 @@
    "academic": 0.0,
    "tourism": 0.0
   },
-  "seen": "2026-12-21"
- },
- "af9a14fe18af2b4a": {
-  "ai": 0.02,
-  "contest": 0.79,
-  "category": "creative",
-  "categoryConf": 0.66,
-  "categoryProbs": {
-   "hackathon": 0.0,
-   "idea": 0.0,
-   "data": 0.0,
-   "funding": 0.0,
-   "creative": 0.69,
-   "startup": 0.0,
-   "social": 0.01,
-   "dev": 0.0,
-   "youth": 0.3,
-   "other": 0.0,
-   "academic": 0.0,
-   "tourism": 0.0
-  },
-  "seen": "2026-10-22"
+  "seen": "2026-12-22"
  },
  "fd5393396ea2b01a": {
   "ai": 0.06,
@@ -776,27 +734,6 @@
   },
   "seen": "2026-10-26"
  },
- "85e205646d13e1d7": {
-  "ai": 0.05,
-  "contest": 0.85,
-  "category": "creative",
-  "categoryConf": 1.0,
-  "categoryProbs": {
-   "other": 0.0,
-   "idea": 0.0,
-   "hackathon": 0.0,
-   "funding": 0.0,
-   "youth": 0.0,
-   "tourism": 0.0,
-   "startup": 0.0,
-   "dev": 0.0,
-   "academic": 0.0,
-   "creative": 1.0,
-   "data": 0.0,
-   "social": 0.0
-  },
-  "seen": "2026-10-22"
- },
  "1a0b21f3cc53b7c5": {
   "ai": 0.03,
   "contest": 0.67,
@@ -1069,27 +1006,6 @@
    "startup": 0.0
   },
   "seen": "2026-10-31"
- },
- "70aba6d334e5bdea": {
-  "ai": 0.07,
-  "contest": 0.83,
-  "category": "creative",
-  "categoryConf": 1.0,
-  "categoryProbs": {
-   "startup": 0.0,
-   "hackathon": 0.0,
-   "academic": 0.0,
-   "creative": 1.0,
-   "funding": 0.0,
-   "idea": 0.0,
-   "social": 0.0,
-   "tourism": 0.0,
-   "youth": 0.0,
-   "data": 0.0,
-   "dev": 0.0,
-   "other": 0.0
-  },
-  "seen": "2026-10-22"
  },
  "b446c7c1bf7dfa76": {
   "ai": 0.57,
@@ -1614,7 +1530,7 @@
    "dev": 0.0,
    "idea": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "1c58d76c893d0a51": {
   "ai": 0.06,
@@ -1698,7 +1614,7 @@
    "academic": 0.0,
    "tourism": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "6fb1edb3b7de47cd": {
   "ai": 0.02,
@@ -1845,7 +1761,7 @@
    "data": 0.0,
    "academic": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "dc36308985f5fa4a": {
   "ai": 0.06,
@@ -2349,7 +2265,7 @@
    "dev": 0.0,
    "academic": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "76a28837e3fc902a": {
   "ai": 0.21,
@@ -3107,27 +3023,6 @@
   },
   "seen": "2026-12-07"
  },
- "4ac830a76eee4ed3": {
-  "ai": 0.11,
-  "contest": 0.84,
-  "category": "creative",
-  "categoryConf": 1.0,
-  "categoryProbs": {
-   "data": 0.0,
-   "idea": 0.0,
-   "startup": 0.0,
-   "creative": 1.0,
-   "social": 0.0,
-   "funding": 0.0,
-   "tourism": 0.0,
-   "other": 0.0,
-   "hackathon": 0.0,
-   "dev": 0.0,
-   "youth": 0.0,
-   "academic": 0.0
-  },
-  "seen": "2026-10-22"
- },
  "4fbc6f777783c83e": {
   "ai": 0.04,
   "contest": 0.49,
@@ -3231,7 +3126,7 @@
    "dev": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "d39af5d8806f5514": {
   "ai": 0.06,
@@ -3630,7 +3525,7 @@
    "academic": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "5b5dd78471467e7d": {
   "ai": 0.03,
@@ -3735,7 +3630,7 @@
    "youth": 0.0,
    "creative": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "3ea507d4777aa858": {
   "ai": 0.07,
@@ -4134,7 +4029,7 @@
    "youth": 0.82,
    "data": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "42dfa6912bb71667": {
   "ai": 0.08,
@@ -4239,7 +4134,7 @@
    "startup": 0.0,
    "dev": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "91b0310e30df9d36": {
   "ai": 0.24,
@@ -4281,7 +4176,7 @@
    "academic": 0.0,
    "social": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "f360dc04837fd5e0": {
   "ai": 0.01,
@@ -4344,7 +4239,7 @@
    "dev": 0.0,
    "academic": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "2161b2fe5b15f70d": {
   "ai": 0.16,
@@ -4491,7 +4386,7 @@
    "academic": 0.0,
    "youth": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "187c147d664bc9d2": {
   "ai": 0.05,
@@ -4785,7 +4680,7 @@
    "academic": 0.0,
    "social": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "08d561701c54e87a": {
   "ai": 0.06,
@@ -4911,7 +4806,7 @@
    "creative": 1.0,
    "data": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "d58245995133a874": {
   "ai": 0.07,
@@ -5058,7 +4953,7 @@
    "dev": 0.0,
    "academic": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "5f5098eef0331ccd": {
   "ai": 0.07,
@@ -5079,7 +4974,7 @@
    "dev": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "e88f9c4b04511517": {
   "ai": 0.95,
@@ -5143,27 +5038,6 @@
    "social": 0.0
   },
   "seen": "2026-10-24"
- },
- "00efdcf17f43448d": {
-  "ai": 0.03,
-  "contest": 0.82,
-  "category": "creative",
-  "categoryConf": 0.99,
-  "categoryProbs": {
-   "hackathon": 0.0,
-   "idea": 0.0,
-   "academic": 0.0,
-   "dev": 0.0,
-   "other": 0.0,
-   "tourism": 0.0,
-   "social": 0.0,
-   "startup": 0.0,
-   "youth": 0.01,
-   "funding": 0.0,
-   "creative": 0.99,
-   "data": 0.0
-  },
-  "seen": "2026-10-22"
  },
  "dd220575e1a6610b": {
   "ai": 0.93,
@@ -5352,7 +5226,7 @@
    "dev": 0.0,
    "social": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "6dcddf73fdd3894d": {
   "ai": 0.27,
@@ -5625,7 +5499,7 @@
    "youth": 0.01,
    "creative": 0.4
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "a1446e58833f1568": {
   "ai": 0.27,
@@ -5751,7 +5625,7 @@
    "dev": 0.39,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "9740a810dec79397": {
   "ai": 0.03,
@@ -5877,7 +5751,7 @@
    "creative": 1.0,
    "academic": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "6effa6bce7c297ac": {
   "ai": 0.03,
@@ -5940,7 +5814,7 @@
    "academic": 0.0,
    "idea": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "f485041f8677b9ec": {
   "ai": 0.5,
@@ -5982,7 +5856,7 @@
    "other": 0.01,
    "social": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "24d7afaf8648d2bd": {
   "ai": 0.65,
@@ -6003,7 +5877,7 @@
    "youth": 0.0,
    "creative": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "ed38dcc8121ea77a": {
   "ai": 0.04,
@@ -6150,7 +6024,7 @@
    "startup": 0.0,
    "academic": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "66730b49b723d3d2": {
   "ai": 0.04,
@@ -6172,27 +6046,6 @@
    "academic": 0.0
   },
   "seen": "2026-10-25"
- },
- "47532f4b105702cf": {
-  "ai": 0.96,
-  "contest": 0.81,
-  "category": "data",
-  "categoryConf": 1.0,
-  "categoryProbs": {
-   "idea": 0.0,
-   "youth": 0.0,
-   "social": 0.0,
-   "hackathon": 0.0,
-   "academic": 0.0,
-   "dev": 0.0,
-   "startup": 0.0,
-   "other": 0.0,
-   "creative": 0.0,
-   "funding": 0.0,
-   "data": 1.0,
-   "tourism": 0.0
-  },
-  "seen": "2026-10-22"
  },
  "da1e721f61c1f3c5": {
   "ai": 0.02,
@@ -6297,7 +6150,7 @@
    "data": 0.0,
    "academic": 0.09
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "30c033b318e243ac": {
   "ai": 0.02,
@@ -6487,27 +6340,6 @@
    "funding": 0.0
   },
   "seen": "2026-10-31"
- },
- "0d46370655d5cdea": {
-  "ai": 0.03,
-  "contest": 0.84,
-  "category": "creative",
-  "categoryConf": 0.95,
-  "categoryProbs": {
-   "creative": 0.97,
-   "funding": 0.0,
-   "idea": 0.0,
-   "dev": 0.0,
-   "other": 0.0,
-   "youth": 0.03,
-   "tourism": 0.0,
-   "data": 0.0,
-   "hackathon": 0.0,
-   "social": 0.0,
-   "startup": 0.0,
-   "academic": 0.0
-  },
-  "seen": "2026-10-22"
  },
  "addb79b99da746ca": {
   "ai": 0.05,
@@ -6803,48 +6635,6 @@
   },
   "seen": "2026-11-12"
  },
- "3c1a9e1f5ed4c7a2": {
-  "ai": 0.96,
-  "contest": 0.83,
-  "category": "data",
-  "categoryConf": 0.98,
-  "categoryProbs": {
-   "hackathon": 0.01,
-   "other": 0.0,
-   "creative": 0.0,
-   "startup": 0.0,
-   "idea": 0.0,
-   "data": 0.99,
-   "academic": 0.0,
-   "youth": 0.0,
-   "dev": 0.0,
-   "social": 0.0,
-   "funding": 0.0,
-   "tourism": 0.0
-  },
-  "seen": "2026-10-22"
- },
- "ab618148f90c6f7d": {
-  "ai": 0.97,
-  "contest": 0.91,
-  "category": "data",
-  "categoryConf": 0.99,
-  "categoryProbs": {
-   "idea": 0.0,
-   "creative": 0.0,
-   "startup": 0.0,
-   "data": 0.99,
-   "social": 0.0,
-   "hackathon": 0.01,
-   "tourism": 0.0,
-   "other": 0.0,
-   "funding": 0.0,
-   "dev": 0.0,
-   "youth": 0.0,
-   "academic": 0.0
-  },
-  "seen": "2026-10-22"
- },
  "1239806f8aca6246": {
   "ai": 0.05,
   "contest": 0.86,
@@ -6948,7 +6738,7 @@
    "other": 0.0,
    "startup": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "3a764c9fb5cb9936": {
   "ai": 0.17,
@@ -7074,7 +6864,7 @@
    "data": 0.0,
    "academic": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "1e1e96a7a1c3630a": {
   "ai": 0.28,
@@ -7306,27 +7096,6 @@
    "idea": 0.0
   },
   "seen": "2026-10-31"
- },
- "89b35dc8a0e3a5be": {
-  "ai": 0.94,
-  "contest": 0.91,
-  "category": "data",
-  "categoryConf": 0.98,
-  "categoryProbs": {
-   "academic": 0.0,
-   "idea": 0.0,
-   "startup": 0.0,
-   "dev": 0.0,
-   "hackathon": 0.01,
-   "social": 0.0,
-   "tourism": 0.0,
-   "funding": 0.0,
-   "other": 0.0,
-   "creative": 0.0,
-   "youth": 0.0,
-   "data": 0.99
-  },
-  "seen": "2026-10-22"
  },
  "d9d8bff23103bb46": {
   "ai": 0.03,
@@ -7935,7 +7704,7 @@
    "data": 0.0,
    "academic": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "e852549f3c8ec75f": {
   "ai": 0.07,
@@ -8019,7 +7788,7 @@
    "data": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "2e3ac0727cc58dfe": {
   "ai": 0.04,
@@ -8103,7 +7872,7 @@
    "youth": 0.0,
    "funding": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "a76b84d96acd3748": {
   "ai": 0.02,
@@ -8208,7 +7977,7 @@
    "academic": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "bd54fd50e324d405": {
   "ai": 0.03,
@@ -8397,7 +8166,7 @@
    "youth": 0.0,
    "creative": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "4f42569a3fc4ded6": {
   "ai": 0.04,
@@ -8649,7 +8418,7 @@
    "social": 0.0,
    "data": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "013d9777a2954d1c": {
   "ai": 0.07,
@@ -8733,7 +8502,7 @@
    "creative": 1.0,
    "hackathon": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "7251d111d2d3490f": {
   "ai": 0.03,
@@ -8838,7 +8607,7 @@
    "dev": 0.0,
    "academic": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "45ff5176a640e262": {
   "ai": 0.04,
@@ -8859,7 +8628,7 @@
    "hackathon": 0.0,
    "social": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "8213dde586e7a091": {
   "ai": 0.08,
@@ -9384,49 +9153,7 @@
    "dev": 0.0,
    "social": 0.0
   },
-  "seen": "2026-12-21"
- },
- "924d003534638aa7": {
-  "ai": 0.31,
-  "contest": 0.1,
-  "category": "data",
-  "categoryConf": 0.5,
-  "categoryProbs": {
-   "youth": 0.0,
-   "funding": 0.0,
-   "creative": 0.0,
-   "startup": 0.0,
-   "dev": 0.0,
-   "other": 0.43,
-   "data": 0.55,
-   "tourism": 0.01,
-   "idea": 0.0,
-   "academic": 0.01,
-   "hackathon": 0.0,
-   "social": 0.0
-  },
-  "seen": "2026-10-22"
- },
- "2865ae87811bf472": {
-  "ai": 0.96,
-  "contest": 0.88,
-  "category": "data",
-  "categoryConf": 1.0,
-  "categoryProbs": {
-   "other": 0.0,
-   "startup": 0.0,
-   "social": 0.0,
-   "dev": 0.0,
-   "creative": 0.0,
-   "data": 1.0,
-   "funding": 0.0,
-   "youth": 0.0,
-   "hackathon": 0.0,
-   "tourism": 0.0,
-   "academic": 0.0,
-   "idea": 0.0
-  },
-  "seen": "2026-10-22"
+  "seen": "2026-12-22"
  },
  "dc43bd6257996a49": {
   "ai": 0.05,
@@ -9490,27 +9217,6 @@
    "academic": 0.0
   },
   "seen": "2026-10-31"
- },
- "78de1c8a1c0da16b": {
-  "ai": 0.94,
-  "contest": 0.65,
-  "category": "data",
-  "categoryConf": 0.97,
-  "categoryProbs": {
-   "idea": 0.0,
-   "creative": 0.0,
-   "youth": 0.0,
-   "data": 0.98,
-   "funding": 0.0,
-   "dev": 0.0,
-   "academic": 0.0,
-   "other": 0.0,
-   "hackathon": 0.02,
-   "startup": 0.0,
-   "social": 0.0,
-   "tourism": 0.0
-  },
-  "seen": "2026-10-22"
  },
  "fb3e6ced017cb1a0": {
   "ai": 0.07,
@@ -9615,7 +9321,7 @@
    "dev": 0.0,
    "social": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "068a018d7f282a83": {
   "ai": 0.03,
@@ -9680,27 +9386,6 @@
   },
   "seen": "2026-10-31"
  },
- "115a7f9a6d37cea9": {
-  "ai": 0.94,
-  "contest": 0.49,
-  "category": "other",
-  "categoryConf": 0.41,
-  "categoryProbs": {
-   "idea": 0.22,
-   "startup": 0.0,
-   "youth": 0.08,
-   "dev": 0.0,
-   "data": 0.0,
-   "other": 0.47000000000000003,
-   "hackathon": 0.01,
-   "funding": 0.0,
-   "creative": 0.06,
-   "social": 0.0,
-   "academic": 0.16,
-   "tourism": 0.0
-  },
-  "seen": "2026-10-22"
- },
  "3f6abe1f132f7592": {
   "ai": 0.03,
   "contest": 0.86,
@@ -9720,7 +9405,7 @@
    "academic": 0.0,
    "youth": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "e0fffec390ec486a": {
   "ai": 0.04,
@@ -9741,7 +9426,7 @@
    "academic": 0.03,
    "social": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "28b64cb8108ce914": {
   "ai": 0.02,
@@ -9783,7 +9468,7 @@
    "youth": 0.45,
    "creative": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "12d9615ba8635797": {
   "ai": 0.87,
@@ -9825,7 +9510,7 @@
    "academic": 0.01,
    "social": 0.03
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "2653a0d95b805e58": {
   "ai": 0.02,
@@ -9930,7 +9615,7 @@
    "hackathon": 0.0,
    "funding": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "268f708d024300cd": {
   "ai": 0.03,
@@ -9951,7 +9636,7 @@
    "academic": 0.0,
    "social": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "eafa4037051fba0e": {
   "ai": 0.02,
@@ -10057,27 +9742,6 @@
    "hackathon": 0.0
   },
   "seen": "2026-11-07"
- },
- "f03c24189be0e5c4": {
-  "ai": 0.03,
-  "contest": 0.85,
-  "category": "tourism",
-  "categoryConf": 0.58,
-  "categoryProbs": {
-   "hackathon": 0.0,
-   "data": 0.0,
-   "social": 0.0,
-   "tourism": 0.61,
-   "other": 0.0,
-   "creative": 0.39,
-   "funding": 0.0,
-   "academic": 0.0,
-   "idea": 0.0,
-   "startup": 0.0,
-   "dev": 0.0,
-   "youth": 0.0
-  },
-  "seen": "2026-10-22"
  },
  "cc4219572b2548c4": {
   "ai": 0.95,
@@ -10205,27 +9869,6 @@
   },
   "seen": "2026-11-14"
  },
- "fcf365a18c9aedfb": {
-  "ai": 0.11,
-  "contest": 0.81,
-  "category": "social",
-  "categoryConf": 0.96,
-  "categoryProbs": {
-   "data": 0.0,
-   "youth": 0.0,
-   "startup": 0.01,
-   "funding": 0.0,
-   "creative": 0.01,
-   "tourism": 0.0,
-   "other": 0.0,
-   "social": 0.96,
-   "hackathon": 0.0,
-   "idea": 0.02,
-   "dev": 0.0,
-   "academic": 0.0
-  },
-  "seen": "2026-10-22"
- },
  "6c977232450d091f": {
   "ai": 0.04,
   "contest": 0.68,
@@ -10246,27 +9889,6 @@
    "other": 0.0
   },
   "seen": "2026-10-23"
- },
- "3abc749ce0402364": {
-  "ai": 0.06,
-  "contest": 0.4,
-  "category": "academic",
-  "categoryConf": 0.99,
-  "categoryProbs": {
-   "dev": 0.0,
-   "startup": 0.0,
-   "funding": 0.0,
-   "other": 0.0,
-   "academic": 1.0,
-   "youth": 0.0,
-   "creative": 0.0,
-   "idea": 0.0,
-   "tourism": 0.0,
-   "social": 0.0,
-   "hackathon": 0.0,
-   "data": 0.0
-  },
-  "seen": "2026-10-22"
  },
  "f09ce4c3716ef3e1": {
   "ai": 0.05,
@@ -10560,7 +10182,7 @@
    "academic": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "14c5bc3b510aaf48": {
   "ai": 0.04,
@@ -10623,7 +10245,7 @@
    "data": 0.0,
    "social": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "e69051f747a9f956": {
   "ai": 0.04,
@@ -10665,7 +10287,7 @@
    "data": 0.0,
    "other": 0.06
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "60fc23a520b4b4ae": {
   "ai": 0.32,
@@ -10686,28 +10308,7 @@
    "hackathon": 0.0,
    "funding": 0.0
   },
-  "seen": "2026-12-21"
- },
- "1f8ccb7114f30b5f": {
-  "ai": 0.09,
-  "contest": 0.78,
-  "category": "idea",
-  "categoryConf": 0.95,
-  "categoryProbs": {
-   "tourism": 0.0,
-   "other": 0.0,
-   "hackathon": 0.0,
-   "social": 0.0,
-   "funding": 0.0,
-   "creative": 0.0,
-   "idea": 0.96,
-   "data": 0.0,
-   "youth": 0.03,
-   "dev": 0.0,
-   "academic": 0.0,
-   "startup": 0.01
-  },
-  "seen": "2026-10-22"
+  "seen": "2026-12-22"
  },
  "d92e1ff78bab36a4": {
   "ai": 0.03,
@@ -10728,7 +10329,7 @@
    "academic": 0.0,
    "social": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "343c5248f9f45d45": {
   "ai": 0.03,
@@ -10791,7 +10392,7 @@
    "hackathon": 0.0,
    "youth": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "179c25d0b56eea0c": {
   "ai": 0.03,
@@ -10875,7 +10476,7 @@
    "hackathon": 0.0,
    "social": 0.04
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "c9de03789364084d": {
   "ai": 0.03,
@@ -10918,48 +10519,6 @@
    "startup": 0.0
   },
   "seen": "2026-10-29"
- },
- "9844467fe13ffb5b": {
-  "ai": 0.04,
-  "contest": 0.8,
-  "category": "creative",
-  "categoryConf": 1.0,
-  "categoryProbs": {
-   "academic": 0.0,
-   "other": 0.0,
-   "idea": 0.0,
-   "social": 0.0,
-   "funding": 0.0,
-   "creative": 1.0,
-   "youth": 0.0,
-   "data": 0.0,
-   "tourism": 0.0,
-   "dev": 0.0,
-   "hackathon": 0.0,
-   "startup": 0.0
-  },
-  "seen": "2026-10-22"
- },
- "dc50893414647bc3": {
-  "ai": 0.02,
-  "contest": 0.9,
-  "category": "creative",
-  "categoryConf": 1.0,
-  "categoryProbs": {
-   "idea": 0.0,
-   "youth": 0.0,
-   "other": 0.0,
-   "tourism": 0.0,
-   "social": 0.0,
-   "funding": 0.0,
-   "creative": 1.0,
-   "data": 0.0,
-   "startup": 0.0,
-   "dev": 0.0,
-   "academic": 0.0,
-   "hackathon": 0.0
-  },
-  "seen": "2026-10-22"
  },
  "0da13ab9f930eb0d": {
   "ai": 0.06,
@@ -11022,7 +10581,7 @@
    "tourism": 0.0,
    "youth": 0.13
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "b9b3fb7401320f2f": {
   "ai": 0.02,
@@ -11043,7 +10602,7 @@
    "startup": 0.0,
    "academic": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "ad77604af37ad42c": {
   "ai": 0.05,
@@ -11085,7 +10644,7 @@
    "hackathon": 0.0,
    "youth": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "0a4c4edf9b38b006": {
   "ai": 0.39,
@@ -11106,7 +10665,7 @@
    "academic": 0.0,
    "tourism": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "c2851a70b4d1bbc7": {
   "ai": 0.02,
@@ -11169,7 +10728,7 @@
    "hackathon": 0.0,
    "social": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "5ee583d63d9c21ca": {
   "ai": 0.02,
@@ -11253,7 +10812,7 @@
    "creative": 0.0,
    "funding": 0.15
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "573c7cf4db5dc979": {
   "ai": 0.08,
@@ -11297,27 +10856,6 @@
   },
   "seen": "2026-12-18"
  },
- "623e2cd7b82c49bd": {
-  "ai": 0.11,
-  "contest": 0.91,
-  "category": "funding",
-  "categoryConf": 0.76,
-  "categoryProbs": {
-   "academic": 0.0,
-   "hackathon": 0.0,
-   "idea": 0.0,
-   "other": 0.01,
-   "creative": 0.0,
-   "social": 0.0,
-   "funding": 0.79,
-   "youth": 0.17,
-   "tourism": 0.0,
-   "dev": 0.0,
-   "startup": 0.02,
-   "data": 0.0
-  },
-  "seen": "2026-10-22"
- },
  "c59dcd8d5a6f6af4": {
   "ai": 0.02,
   "contest": 0.1,
@@ -11358,7 +10896,7 @@
    "data": 0.0,
    "funding": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "e7632da70994904f": {
   "ai": 0.1,
@@ -11969,27 +11507,6 @@
   },
   "seen": "2026-10-30"
  },
- "00a2799a5bafe807": {
-  "ai": 0.27,
-  "contest": 0.82,
-  "category": "creative",
-  "categoryConf": 0.81,
-  "categoryProbs": {
-   "hackathon": 0.0,
-   "idea": 0.01,
-   "data": 0.12,
-   "creative": 0.84,
-   "funding": 0.0,
-   "startup": 0.0,
-   "youth": 0.0,
-   "social": 0.0,
-   "dev": 0.01,
-   "tourism": 0.02,
-   "academic": 0.0,
-   "other": 0.0
-  },
-  "seen": "2026-10-22"
- },
  "792384510a376fd9": {
   "ai": 0.05,
   "contest": 0.85,
@@ -12051,7 +11568,7 @@
    "data": 0.0,
    "academic": 1.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "acc4fe3a2f50e6b3": {
   "ai": 0.95,
@@ -12198,7 +11715,7 @@
    "creative": 1.0,
    "social": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "0cb9f6d69d955c1a": {
   "ai": 0.03,
@@ -12893,27 +12410,6 @@
   },
   "seen": "2026-10-25"
  },
- "2743133d494696ba": {
-  "ai": 0.14,
-  "contest": 0.79,
-  "category": "creative",
-  "categoryConf": 0.41,
-  "categoryProbs": {
-   "data": 0.0,
-   "youth": 0.12,
-   "startup": 0.0,
-   "funding": 0.0,
-   "creative": 0.47000000000000003,
-   "tourism": 0.0,
-   "other": 0.3,
-   "social": 0.01,
-   "hackathon": 0.0,
-   "idea": 0.1,
-   "dev": 0.0,
-   "academic": 0.0
-  },
-  "seen": "2026-10-22"
- },
  "f71cda8b94b135f9": {
   "ai": 0.11,
   "contest": 0.82,
@@ -12977,27 +12473,6 @@
   },
   "seen": "2026-10-30"
  },
- "341f2f7f5e39b4f2": {
-  "ai": 0.12,
-  "contest": 0.85,
-  "category": "creative",
-  "categoryConf": 0.99,
-  "categoryProbs": {
-   "youth": 0.0,
-   "data": 0.0,
-   "startup": 0.0,
-   "funding": 0.0,
-   "creative": 0.99,
-   "tourism": 0.0,
-   "hackathon": 0.0,
-   "social": 0.01,
-   "other": 0.0,
-   "idea": 0.0,
-   "dev": 0.0,
-   "academic": 0.0
-  },
-  "seen": "2026-10-22"
- },
  "5c3c17be6ceac195": {
   "ai": 0.1,
   "contest": 0.8,
@@ -13059,7 +12534,7 @@
    "tourism": 0.0,
    "hackathon": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "69334ffad9e1e363": {
   "ai": 0.08,
@@ -13102,27 +12577,6 @@
    "youth": 0.0
   },
   "seen": "2026-10-23"
- },
- "15ad0c98dc9c85c2": {
-  "ai": 0.04,
-  "contest": 0.66,
-  "category": "creative",
-  "categoryConf": 0.83,
-  "categoryProbs": {
-   "youth": 0.0,
-   "startup": 0.0,
-   "idea": 0.0,
-   "data": 0.0,
-   "dev": 0.0,
-   "other": 0.0,
-   "hackathon": 0.0,
-   "funding": 0.0,
-   "creative": 0.85,
-   "social": 0.0,
-   "academic": 0.15,
-   "tourism": 0.0
-  },
-  "seen": "2026-10-22"
  },
  "02c55028a8d23cbc": {
   "ai": 0.04,
@@ -13185,7 +12639,7 @@
    "data": 0.0,
    "academic": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "4a2c813544b01e90": {
   "ai": 0.07,
@@ -13290,7 +12744,7 @@
    "hackathon": 0.0,
    "social": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "d4e8e3066c638d1f": {
   "ai": 0.28,
@@ -13311,7 +12765,7 @@
    "data": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "daed3bbb57d44133": {
   "ai": 0.06,
@@ -13458,7 +12912,7 @@
    "hackathon": 0.0,
    "funding": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "c2335dab42998d86": {
   "ai": 0.02,
@@ -13479,7 +12933,7 @@
    "dev": 0.0,
    "other": 0.05
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "bb2ac914916511f7": {
   "ai": 0.02,
@@ -13500,7 +12954,7 @@
    "creative": 0.0,
    "funding": 0.04
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "2fd6cbbfd2b3db54": {
   "ai": 0.04,
@@ -13542,7 +12996,7 @@
    "academic": 0.0,
    "social": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "2fa76aa7e42e917b": {
   "ai": 0.95,
@@ -13584,7 +13038,7 @@
    "youth": 0.0,
    "data": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "6352f3aa17ea3155": {
   "ai": 0.05,
@@ -13605,7 +13059,7 @@
    "data": 0.0,
    "academic": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "0d3441864bc61fe1": {
   "ai": 0.07,
@@ -13689,7 +13143,7 @@
    "academic": 1.0,
    "social": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "e5140881b3555e21": {
   "ai": 0.03,
@@ -13794,7 +13248,7 @@
    "creative": 0.0,
    "data": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "e98c2ae03a75fea4": {
   "ai": 0.07,
@@ -13941,7 +13395,7 @@
    "creative": 1.0,
    "dev": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "b1b40ea093ff2c44": {
   "ai": 0.08,
@@ -13983,7 +13437,7 @@
    "data": 0.0,
    "social": 0.5700000000000001
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "ca3332f372ab0bf2": {
   "ai": 0.05,
@@ -14004,7 +13458,7 @@
    "startup": 0.0,
    "tourism": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "0c4986f93723af4d": {
   "ai": 0.02,
@@ -14067,7 +13521,7 @@
    "hackathon": 0.0,
    "funding": 0.38
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "e74a3a86547c750c": {
   "ai": 0.03,
@@ -14088,7 +13542,7 @@
    "dev": 0.0,
    "idea": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "5c6b9d3edb7f6227": {
   "ai": 0.02,
@@ -14172,7 +13626,7 @@
    "data": 0.0,
    "creative": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "283220f331d8726a": {
   "ai": 0.02,
@@ -14214,7 +13668,7 @@
    "dev": 0.0,
    "idea": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "d6c5719bb2b46851": {
   "ai": 0.04,
@@ -14235,7 +13689,7 @@
    "academic": 0.0,
    "youth": 0.86
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "9762f0a68b4c9366": {
   "ai": 0.98,
@@ -14256,7 +13710,7 @@
    "startup": 0.0,
    "idea": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "63c1acab4378c72c": {
   "ai": 0.98,
@@ -14277,7 +13731,7 @@
    "youth": 0.0,
    "startup": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "591f2992ca840953": {
   "ai": 0.97,
@@ -14298,7 +13752,7 @@
    "dev": 0.0,
    "youth": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "a1457d69a50dc76b": {
   "ai": 0.98,
@@ -14319,7 +13773,7 @@
    "dev": 0.0,
    "idea": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "c346ec1ad07dc905": {
   "ai": 0.96,
@@ -14340,7 +13794,7 @@
    "creative": 0.0,
    "data": 0.7
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "dfa2cad95af312fd": {
   "ai": 0.96,
@@ -14361,7 +13815,7 @@
    "academic": 0.0,
    "creative": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "65a57883b53e403f": {
   "ai": 0.98,
@@ -14382,7 +13836,7 @@
    "dev": 0.0,
    "hackathon": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "c440563e97bafba1": {
   "ai": 0.75,
@@ -14403,7 +13857,7 @@
    "academic": 0.0,
    "social": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "e2f4f74adcbfc413": {
   "ai": 0.98,
@@ -14424,7 +13878,7 @@
    "dev": 0.03,
    "social": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "672448c67bb92397": {
   "ai": 0.97,
@@ -14445,7 +13899,7 @@
    "academic": 0.0,
    "social": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "8dbf1d3d13215087": {
   "ai": 0.98,
@@ -14466,7 +13920,7 @@
    "dev": 0.0,
    "academic": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "4cf40bbce2351741": {
   "ai": 0.97,
@@ -14487,7 +13941,7 @@
    "youth": 0.0,
    "creative": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "65a66f11ba2cfdc5": {
   "ai": 0.97,
@@ -14508,7 +13962,7 @@
    "startup": 0.0,
    "data": 1.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "774c6ba1bb6c5b18": {
   "ai": 0.96,
@@ -14573,27 +14027,6 @@
   },
   "seen": "2026-11-19"
  },
- "1f60ea9428ed2892": {
-  "ai": 0.38,
-  "contest": 0.64,
-  "category": "data",
-  "categoryConf": 0.87,
-  "categoryProbs": {
-   "tourism": 0.0,
-   "dev": 0.04,
-   "startup": 0.0,
-   "creative": 0.0,
-   "other": 0.02,
-   "funding": 0.0,
-   "data": 0.88,
-   "youth": 0.0,
-   "idea": 0.03,
-   "academic": 0.0,
-   "hackathon": 0.02,
-   "social": 0.01
-  },
-  "seen": "2026-10-22"
- },
  "83fa0c3ab21633a1": {
   "ai": 0.34,
   "contest": 0.62,
@@ -14634,7 +14067,7 @@
    "hackathon": 0.03,
    "startup": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "d911eb321b8ef7df": {
   "ai": 0.21,
@@ -14804,48 +14237,6 @@
   },
   "seen": "2026-11-26"
  },
- "b2ec2cf6ec4e33d7": {
-  "ai": 0.98,
-  "contest": 0.67,
-  "category": "hackathon",
-  "categoryConf": 0.94,
-  "categoryProbs": {
-   "idea": 0.0,
-   "creative": 0.0,
-   "youth": 0.0,
-   "data": 0.05,
-   "funding": 0.0,
-   "dev": 0.0,
-   "hackathon": 0.95,
-   "social": 0.0,
-   "academic": 0.0,
-   "other": 0.0,
-   "startup": 0.0,
-   "tourism": 0.0
-  },
-  "seen": "2026-10-22"
- },
- "d244ad037d8685da": {
-  "ai": 0.96,
-  "contest": 0.72,
-  "category": "data",
-  "categoryConf": 0.99,
-  "categoryProbs": {
-   "tourism": 0.0,
-   "idea": 0.0,
-   "startup": 0.0,
-   "creative": 0.0,
-   "youth": 0.0,
-   "funding": 0.0,
-   "data": 0.99,
-   "other": 0.0,
-   "dev": 0.0,
-   "academic": 0.0,
-   "hackathon": 0.01,
-   "social": 0.0
-  },
-  "seen": "2026-10-22"
- },
  "cd6eae97fcad01a8": {
   "ai": 0.75,
   "contest": 0.58,
@@ -14928,7 +14319,7 @@
    "dev": 0.0,
    "youth": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "6fc09383f5de175b": {
   "ai": 0.14,
@@ -14949,7 +14340,7 @@
    "tourism": 0.0,
    "social": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "aefedbcaf4e36c9b": {
   "ai": 0.14,
@@ -14970,7 +14361,7 @@
    "academic": 0.0,
    "social": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "004bd85fc11dcfa3": {
   "ai": 0.05,
@@ -14991,7 +14382,7 @@
    "data": 0.0,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "a5d0977b3212888b": {
   "ai": 0.06,
@@ -15012,7 +14403,7 @@
    "idea": 0.0,
    "academic": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "e5c50d248d69cd3e": {
   "ai": 0.1,
@@ -16967,27 +16358,6 @@
   },
   "seen": "2026-10-25"
  },
- "f344a6e2c5524c24": {
-  "ai": 0.06,
-  "contest": 0.8,
-  "category": "creative",
-  "categoryConf": 1.0,
-  "categoryProbs": {
-   "social": 0.0,
-   "tourism": 0.0,
-   "data": 0.0,
-   "dev": 0.0,
-   "academic": 0.0,
-   "idea": 0.0,
-   "other": 0.0,
-   "creative": 1.0,
-   "hackathon": 0.0,
-   "funding": 0.0,
-   "youth": 0.0,
-   "startup": 0.0
-  },
-  "seen": "2026-10-22"
- },
  "6990b2660a83794c": {
   "ai": 0.03,
   "contest": 0.28,
@@ -17154,7 +16524,7 @@
    "creative": 0.0,
    "funding": 0.0
   },
-  "seen": "2026-12-19"
+  "seen": "2026-12-22"
  },
  "d426c699899efd6f": {
   "ai": 0.02,
@@ -17427,7 +16797,7 @@
    "creative": 1.0,
    "hackathon": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "b48872c075068a8f": {
   "ai": 0.15,
@@ -17826,7 +17196,7 @@
    "idea": 0.0,
    "creative": 1.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "854580638d59d4db": {
   "ai": 0.05,
@@ -18268,27 +17638,6 @@
    "hackathon": 0.0
   },
   "seen": "2026-11-01"
- },
- "d58013b3df6ce9d1": {
-  "ai": 0.11,
-  "contest": 0.89,
-  "category": "creative",
-  "categoryConf": 1.0,
-  "categoryProbs": {
-   "dev": 0.0,
-   "other": 0.0,
-   "youth": 0.0,
-   "tourism": 0.0,
-   "creative": 1.0,
-   "academic": 0.0,
-   "startup": 0.0,
-   "funding": 0.0,
-   "data": 0.0,
-   "hackathon": 0.0,
-   "idea": 0.0,
-   "social": 0.0
-  },
-  "seen": "2026-10-22"
  },
  "ea37321b4703ce67": {
   "ai": 0.09,
@@ -18962,27 +18311,6 @@
   },
   "seen": "2026-10-31"
  },
- "fea52328107ba305": {
-  "ai": 0.33,
-  "contest": 0.67,
-  "category": "hackathon",
-  "categoryConf": 1.0,
-  "categoryProbs": {
-   "social": 0.0,
-   "funding": 0.0,
-   "creative": 0.0,
-   "hackathon": 1.0,
-   "other": 0.0,
-   "dev": 0.0,
-   "data": 0.0,
-   "idea": 0.0,
-   "academic": 0.0,
-   "startup": 0.0,
-   "youth": 0.0,
-   "tourism": 0.0
-  },
-  "seen": "2026-10-22"
- },
  "dd30bb3bbbf47a72": {
   "ai": 0.05,
   "contest": 0.92,
@@ -19130,27 +18458,6 @@
   },
   "seen": "2026-11-06"
  },
- "38205dee91691269": {
-  "ai": 0.1,
-  "contest": 0.81,
-  "category": "idea",
-  "categoryConf": 0.62,
-  "categoryProbs": {
-   "data": 0.0,
-   "youth": 0.0,
-   "dev": 0.01,
-   "idea": 0.65,
-   "academic": 0.0,
-   "social": 0.05,
-   "hackathon": 0.01,
-   "other": 0.08,
-   "tourism": 0.0,
-   "funding": 0.0,
-   "creative": 0.19,
-   "startup": 0.01
-  },
-  "seen": "2026-10-22"
- },
  "afc062af99567b90": {
   "ai": 0.04,
   "contest": 0.84,
@@ -19191,7 +18498,7 @@
    "idea": 0.0,
    "funding": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "420b7bd43aec9b0b": {
   "ai": 0.1,
@@ -19401,7 +18708,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "c2850259b25bc894": {
   "ai": 0.11,
@@ -19613,27 +18920,6 @@
   },
   "seen": "2026-11-09"
  },
- "a40fb549e9d67621": {
-  "ai": 0.03,
-  "contest": 0.43,
-  "category": "creative",
-  "categoryConf": 0.89,
-  "categoryProbs": {
-   "hackathon": 0.0,
-   "funding": 0.05,
-   "social": 0.0,
-   "startup": 0.0,
-   "tourism": 0.0,
-   "academic": 0.0,
-   "data": 0.0,
-   "creative": 0.9,
-   "youth": 0.04,
-   "dev": 0.0,
-   "idea": 0.0,
-   "other": 0.01
-  },
-  "seen": "2026-10-22"
- },
  "2cb5925c2a38cf26": {
   "ai": 0.35,
   "contest": 0.44,
@@ -19653,7 +18939,7 @@
    "idea": 0.02,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "f2e7b82627535627": {
   "ai": 0.08,
@@ -19779,7 +19065,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "bd9e8df49ffc7631": {
   "ai": 0.97,
@@ -19968,49 +19254,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
- },
- "62b7c186331e0941": {
-  "ai": 0.93,
-  "contest": 0.7,
-  "category": "creative",
-  "categoryConf": 0.96,
-  "categoryProbs": {
-   "hackathon": 0.0,
-   "funding": 0.0,
-   "social": 0.0,
-   "startup": 0.0,
-   "tourism": 0.0,
-   "academic": 0.0,
-   "data": 0.0,
-   "creative": 0.96,
-   "youth": 0.04,
-   "dev": 0.0,
-   "idea": 0.0,
-   "other": 0.0
-  },
-  "seen": "2026-10-22"
- },
- "a67eb45b192ef706": {
-  "ai": 0.02,
-  "contest": 0.4,
-  "category": "other",
-  "categoryConf": 0.5,
-  "categoryProbs": {
-   "hackathon": 0.0,
-   "funding": 0.01,
-   "social": 0.24,
-   "startup": 0.0,
-   "tourism": 0.2,
-   "academic": 0.0,
-   "data": 0.0,
-   "creative": 0.01,
-   "youth": 0.0,
-   "dev": 0.0,
-   "idea": 0.0,
-   "other": 0.54
-  },
-  "seen": "2026-10-22"
+  "seen": "2026-12-22"
  },
  "33db23cc03270d6c": {
   "ai": 0.05,
@@ -20178,7 +19422,7 @@
    "idea": 0.0,
    "other": 0.56
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "184b9721ff4b79ca": {
   "ai": 0.97,
@@ -20327,27 +19571,6 @@
   },
   "seen": "2026-10-23"
  },
- "f7da155294a70d74": {
-  "ai": 0.03,
-  "contest": 0.81,
-  "category": "creative",
-  "categoryConf": 0.93,
-  "categoryProbs": {
-   "hackathon": 0.0,
-   "funding": 0.0,
-   "social": 0.05,
-   "startup": 0.0,
-   "tourism": 0.0,
-   "academic": 0.0,
-   "data": 0.0,
-   "creative": 0.94,
-   "youth": 0.0,
-   "dev": 0.0,
-   "idea": 0.01,
-   "other": 0.0
-  },
-  "seen": "2026-10-22"
- },
  "c786260fe887cc39": {
   "ai": 0.07,
   "contest": 0.85,
@@ -20410,48 +19633,6 @@
    "other": 0.0
   },
   "seen": "2026-11-07"
- },
- "62cd97875658e8ed": {
-  "ai": 0.03,
-  "contest": 0.84,
-  "category": "creative",
-  "categoryConf": 1.0,
-  "categoryProbs": {
-   "hackathon": 0.0,
-   "funding": 0.0,
-   "social": 0.0,
-   "startup": 0.0,
-   "tourism": 0.0,
-   "academic": 0.0,
-   "data": 0.0,
-   "creative": 1.0,
-   "youth": 0.0,
-   "dev": 0.0,
-   "idea": 0.0,
-   "other": 0.0
-  },
-  "seen": "2026-10-22"
- },
- "e2946e889f7a8738": {
-  "ai": 0.04,
-  "contest": 0.63,
-  "category": "creative",
-  "categoryConf": 0.99,
-  "categoryProbs": {
-   "hackathon": 0.0,
-   "funding": 0.0,
-   "social": 0.0,
-   "startup": 0.0,
-   "tourism": 0.0,
-   "academic": 0.0,
-   "data": 0.0,
-   "creative": 0.99,
-   "youth": 0.01,
-   "dev": 0.0,
-   "idea": 0.0,
-   "other": 0.0
-  },
-  "seen": "2026-10-22"
  },
  "992db1a4c0c94a6c": {
   "ai": 0.13,
@@ -20556,7 +19737,7 @@
    "idea": 0.03,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "9318e05f92b3ee49": {
   "ai": 0.12,
@@ -20598,7 +19779,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "9aabc7a907e19ee6": {
   "ai": 0.07,
@@ -21543,7 +20724,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "57d928609d7a73e0": {
   "ai": 0.04,
@@ -21711,7 +20892,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "449a3dafbb0ec638": {
   "ai": 0.04,
@@ -21922,27 +21103,6 @@
    "other": 0.0
   },
   "seen": "2026-10-23"
- },
- "6b25b77c20cedf33": {
-  "ai": 0.97,
-  "contest": 0.68,
-  "category": "hackathon",
-  "categoryConf": 1.0,
-  "categoryProbs": {
-   "hackathon": 1.0,
-   "funding": 0.0,
-   "social": 0.0,
-   "startup": 0.0,
-   "tourism": 0.0,
-   "academic": 0.0,
-   "data": 0.0,
-   "creative": 0.0,
-   "youth": 0.0,
-   "dev": 0.0,
-   "idea": 0.0,
-   "other": 0.0
-  },
-  "seen": "2026-10-22"
  },
  "69eddb38b8d37004": {
   "ai": 0.03,
@@ -22406,27 +21566,6 @@
   },
   "seen": "2026-10-23"
  },
- "88c64a8a66a7061e": {
-  "ai": 0.96,
-  "contest": 0.83,
-  "category": "creative",
-  "categoryConf": 1.0,
-  "categoryProbs": {
-   "hackathon": 0.0,
-   "funding": 0.0,
-   "social": 0.0,
-   "startup": 0.0,
-   "tourism": 0.0,
-   "academic": 0.0,
-   "data": 0.0,
-   "creative": 1.0,
-   "youth": 0.0,
-   "dev": 0.0,
-   "idea": 0.0,
-   "other": 0.0
-  },
-  "seen": "2026-10-22"
- },
  "ab59fc7784e0e6c1": {
   "ai": 0.09,
   "contest": 0.83,
@@ -22488,7 +21627,7 @@
    "idea": 0.0,
    "other": 0.74
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "a8fe841ceeda1e9f": {
   "ai": 0.06,
@@ -22551,7 +21690,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "6f127acc5ebeeb41": {
   "ai": 0.22,
@@ -22824,7 +21963,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "ae8f8315802c2fb7": {
   "ai": 0.02,
@@ -23769,7 +22908,7 @@
    "idea": 0.0,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "dc8ed5e08d2837d1": {
   "ai": 0.04,
@@ -24210,7 +23349,7 @@
    "idea": 0.36,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "ecb9cb567b6385c4": {
   "ai": 0.08,
@@ -25638,7 +24777,7 @@
    "idea": 0.0,
    "other": 0.03
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "b08e849e0d0bffef": {
   "ai": 0.07,
@@ -26604,7 +25743,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "019d1973c026fd07": {
   "ai": 0.04,
@@ -27003,7 +26142,7 @@
    "idea": 0.0,
    "other": 0.92
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "7e89e684efd452af": {
   "ai": 0.03,
@@ -27381,7 +26520,7 @@
    "idea": 0.0,
    "other": 0.15
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "85210ff452dba5cc": {
   "ai": 0.21,
@@ -27738,7 +26877,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "cac8c40213e54e0b": {
   "ai": 0.03,
@@ -27822,7 +26961,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "7d2fdfe755a15ad6": {
   "ai": 0.77,
@@ -27927,7 +27066,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "7c749ddd377da2a0": {
   "ai": 0.05,
@@ -28158,7 +27297,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "c22584ab44b6b01b": {
   "ai": 0.99,
@@ -28851,7 +27990,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "fd84550ca5eebd15": {
   "ai": 0.04,
@@ -28893,7 +28032,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "b0ea4a8ed38c1b1d": {
   "ai": 0.08,
@@ -29208,7 +28347,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "5f33e8460b48677c": {
   "ai": 0.03,
@@ -29460,7 +28599,7 @@
    "idea": 0.0,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "b0da1fbbff0fadbb": {
   "ai": 0.08,
@@ -29628,7 +28767,7 @@
    "idea": 0.9,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "d57f017e2ab89fa7": {
   "ai": 0.06,
@@ -30048,7 +29187,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "d8f530b05dd6de99": {
   "ai": 0.44,
@@ -30174,7 +29313,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "3844eefb3a83879c": {
   "ai": 0.98,
@@ -30384,7 +29523,7 @@
    "idea": 0.97,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "bbaf9b49061437df": {
   "ai": 0.07,
@@ -31056,7 +30195,7 @@
    "idea": 0.02,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "3241b0055d9297aa": {
   "ai": 0.07,
@@ -31161,7 +30300,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "bc15e60ae957537a": {
   "ai": 0.05,
@@ -31224,7 +30363,7 @@
    "idea": 0.02,
    "other": 0.04
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "df66c97c513c174b": {
   "ai": 0.24,
@@ -31308,7 +30447,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "89e2854710599389": {
   "ai": 0.04,
@@ -31434,7 +30573,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "7062fa2c68e25d06": {
   "ai": 0.1,
@@ -31455,7 +30594,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "56c7f3da84e7ae26": {
   "ai": 0.07,
@@ -31476,7 +30615,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "9369087e5c5dfcc7": {
   "ai": 0.03,
@@ -31497,7 +30636,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "9e44a50b93baa568": {
   "ai": 0.04,
@@ -31560,7 +30699,7 @@
    "idea": 0.01,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "c3eeddca8beaaa4d": {
   "ai": 0.13,
@@ -31749,7 +30888,7 @@
    "idea": 0.07,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "c52f496045383a3d": {
   "ai": 0.08,
@@ -31770,7 +30909,7 @@
    "idea": 1.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "0985ebec6f67e38b": {
   "ai": 0.93,
@@ -31812,7 +30951,7 @@
    "idea": 0.01,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "5873a91c32731d53": {
   "ai": 0.96,
@@ -31875,7 +31014,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "b60ee4b895a6ed7a": {
   "ai": 0.09,
@@ -31938,7 +31077,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "0f34f8b28417c73f": {
   "ai": 0.98,
@@ -32127,7 +31266,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "efe296821a41aaa9": {
   "ai": 0.12,
@@ -32169,7 +31308,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "91debdff9a8b05b9": {
   "ai": 0.06,
@@ -32190,7 +31329,7 @@
    "idea": 0.0,
    "other": 0.85
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "37721e782627da0f": {
   "ai": 0.93,
@@ -32232,7 +31371,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "074e2ed97ef8430e": {
   "ai": 0.08,
@@ -32274,7 +31413,7 @@
    "idea": 0.0,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "634343b62af19eb9": {
   "ai": 0.14,
@@ -32295,7 +31434,7 @@
    "idea": 0.03,
    "other": 0.04
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "014c19ccba55126c": {
   "ai": 0.05,
@@ -32400,7 +31539,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "2bb83a951c201b32": {
   "ai": 0.07,
@@ -32463,7 +31602,7 @@
    "idea": 0.02,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "5b05fe65f2a2ad97": {
   "ai": 0.09,
@@ -32589,7 +31728,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "0edae9358e2a7f71": {
   "ai": 0.33,
@@ -32610,7 +31749,7 @@
    "idea": 0.5,
    "other": 0.03
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "0994f62078d058b9": {
   "ai": 0.01,
@@ -32631,7 +31770,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "7c444f840c3c9bbc": {
   "ai": 0.13,
@@ -32778,7 +31917,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "9d4cf98fa43d29ba": {
   "ai": 0.07,
@@ -32820,7 +31959,7 @@
    "idea": 0.01,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "43f5715fe22ef5e7": {
   "ai": 0.17,
@@ -32862,7 +32001,7 @@
    "idea": 0.32,
    "other": 0.2
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "6e4eb43024064b8b": {
   "ai": 0.03,
@@ -32883,7 +32022,7 @@
    "idea": 0.01,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "6384eba465a0a1c3": {
   "ai": 0.98,
@@ -32988,7 +32127,7 @@
    "idea": 0.0,
    "other": 0.07
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "ca75e266e89435c7": {
   "ai": 0.97,
@@ -33030,7 +32169,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "3b958e1ba42474e1": {
   "ai": 0.06,
@@ -33051,7 +32190,7 @@
    "idea": 0.04,
    "other": 0.04
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "c018ecbbb0ddf6f7": {
   "ai": 0.04,
@@ -33093,7 +32232,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "8045c07e056be10e": {
   "ai": 0.06,
@@ -33114,7 +32253,7 @@
    "idea": 0.64,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "68f64bcfea3284c4": {
   "ai": 0.04,
@@ -33135,7 +32274,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "00a439016c2f7610": {
   "ai": 0.04,
@@ -33156,7 +32295,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "397bd1b79e6c127d": {
   "ai": 0.12,
@@ -33219,7 +32358,7 @@
    "idea": 0.02,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "7d582b4d42caa266": {
   "ai": 0.04,
@@ -33240,7 +32379,7 @@
    "idea": 0.0,
    "other": 0.13
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "72997bb6aa21fa7f": {
   "ai": 0.91,
@@ -33261,7 +32400,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "31b5f240c2de8bca": {
   "ai": 0.04,
@@ -33282,7 +32421,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "6cb3d47e26889cb8": {
   "ai": 0.03,
@@ -33303,7 +32442,7 @@
    "idea": 0.0,
    "other": 0.05
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "8bfdc34195a1e15c": {
   "ai": 0.05,
@@ -33324,7 +32463,7 @@
    "idea": 0.0,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "ee3b0a8ba5776b5a": {
   "ai": 0.06,
@@ -33345,7 +32484,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "5f5410b4f8208dd0": {
   "ai": 0.08,
@@ -33366,7 +32505,7 @@
    "idea": 0.37,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "e5ac024505ecf193": {
   "ai": 0.03,
@@ -33429,7 +32568,7 @@
    "idea": 0.01,
    "other": 0.37
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "401d50609d42030b": {
   "ai": 0.05,
@@ -33471,7 +32610,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "a8769359a0dc1cae": {
   "ai": 0.02,
@@ -33513,7 +32652,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "b739556c9e603634": {
   "ai": 0.74,
@@ -33555,7 +32694,7 @@
    "idea": 0.02,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "ba5ee5e876229473": {
   "ai": 0.03,
@@ -33618,7 +32757,7 @@
    "idea": 0.04,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "34946ec9adcdfc13": {
   "ai": 0.08,
@@ -33723,7 +32862,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "06b5b38e37bd5e23": {
   "ai": 0.04,
@@ -33828,7 +32967,7 @@
    "idea": 0.09,
    "other": 0.03
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "75323031dc3405ae": {
   "ai": 0.05,
@@ -33954,7 +33093,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "ba4d119a29ffa3ea": {
   "ai": 0.02,
@@ -33996,7 +33135,7 @@
    "idea": 0.02,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "bd0fc86704f1ba99": {
   "ai": 0.96,
@@ -34017,7 +33156,7 @@
    "idea": 0.06,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "69518037ca95a20b": {
   "ai": 0.72,
@@ -34059,7 +33198,7 @@
    "idea": 0.03,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "ebefe0ecc7e570a0": {
   "ai": 0.07,
@@ -34080,7 +33219,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "955ee36789af1945": {
   "ai": 0.14,
@@ -34122,7 +33261,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "4fd6157c92a52338": {
   "ai": 0.27,
@@ -34206,7 +33345,7 @@
    "idea": 0.0,
    "other": 0.04
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "14de39c83a2e9705": {
   "ai": 0.04,
@@ -34227,7 +33366,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "79a4ad13cfe4646b": {
   "ai": 0.17,
@@ -34248,7 +33387,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "d462ffba4caa5e68": {
   "ai": 0.41,
@@ -34269,7 +33408,7 @@
    "idea": 0.02,
    "other": 0.07
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "2825c4b786faff72": {
   "ai": 0.98,
@@ -34290,7 +33429,7 @@
    "idea": 0.22,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "d2eacb03ced48748": {
   "ai": 0.03,
@@ -34353,7 +33492,7 @@
    "idea": 0.0,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "0109e77a9cd07dec": {
   "ai": 0.83,
@@ -34374,7 +33513,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "7c2ea0ffe83028a8": {
   "ai": 0.03,
@@ -34416,7 +33555,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "cfb9ae92d7a971a8": {
   "ai": 0.95,
@@ -34437,7 +33576,7 @@
    "idea": 0.0,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "5bd372806aeb6baa": {
   "ai": 0.13,
@@ -34500,7 +33639,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "95102921f19f2bb2": {
   "ai": 0.06,
@@ -34521,7 +33660,7 @@
    "idea": 0.03,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "12ab5914c3249daa": {
   "ai": 0.05,
@@ -34542,7 +33681,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "f29405855eea9a34": {
   "ai": 0.08,
@@ -34563,7 +33702,7 @@
    "idea": 0.0,
    "other": 0.03
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "2c077700878b0d59": {
   "ai": 0.07,
@@ -34584,7 +33723,7 @@
    "idea": 0.02,
    "other": 0.29
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "a9741390ef33d760": {
   "ai": 0.05,
@@ -34605,7 +33744,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "f21e94d9c1baae95": {
   "ai": 0.04,
@@ -34626,7 +33765,7 @@
    "idea": 0.0,
    "other": 0.08
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "d43af90da9213ee8": {
   "ai": 0.05,
@@ -34647,7 +33786,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "2ef230d90dfd12a2": {
   "ai": 0.08,
@@ -34668,7 +33807,7 @@
    "idea": 0.01,
    "other": 0.47
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "e8bf3f12f25a4b8a": {
   "ai": 0.02,
@@ -34689,7 +33828,7 @@
    "idea": 0.0,
    "other": 0.06
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "8e4595bbc2b39545": {
   "ai": 0.77,
@@ -34710,7 +33849,7 @@
    "idea": 0.92,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "ce4ca2f450cc38ee": {
   "ai": 0.08,
@@ -34731,7 +33870,7 @@
    "idea": 0.01,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "e71d05dbff148221": {
   "ai": 0.08,
@@ -34752,7 +33891,7 @@
    "idea": 0.01,
    "other": 0.04
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "581606327a573478": {
   "ai": 0.9,
@@ -34794,7 +33933,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "7c3f27e175bdc2d8": {
   "ai": 0.03,
@@ -34815,7 +33954,7 @@
    "idea": 0.0,
    "other": 0.35
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "ba7cc29a2aca27d0": {
   "ai": 0.97,
@@ -34836,7 +33975,7 @@
    "idea": 0.93,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "0e5cebb097cf3b41": {
   "ai": 0.11,
@@ -34878,7 +34017,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "8c54379384f2f9cb": {
   "ai": 0.04,
@@ -34920,7 +34059,7 @@
    "idea": 0.0,
    "other": 0.51
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "f7b40e8003828243": {
   "ai": 0.06,
@@ -34983,7 +34122,7 @@
    "idea": 0.1,
    "other": 0.05
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "43a0637b1db15abc": {
   "ai": 0.03,
@@ -35046,7 +34185,7 @@
    "idea": 0.0,
    "other": 0.19
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "7408fbcb6df9ea93": {
   "ai": 0.05,
@@ -35067,7 +34206,7 @@
    "idea": 0.09,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "cc1ec8f3917fc8cf": {
   "ai": 0.05,
@@ -35088,7 +34227,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "19128c643079c069": {
   "ai": 0.07,
@@ -35109,7 +34248,7 @@
    "idea": 0.02,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "913826b932abb8f3": {
   "ai": 0.04,
@@ -35130,7 +34269,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "19cfaf9d4d61bd5d": {
   "ai": 0.03,
@@ -35151,7 +34290,7 @@
    "idea": 0.09,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "ba4601dd9cb12c04": {
   "ai": 0.03,
@@ -35172,7 +34311,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "2972db09209b7800": {
   "ai": 0.96,
@@ -35193,7 +34332,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "4c92a336049f5770": {
   "ai": 0.03,
@@ -35214,7 +34353,7 @@
    "idea": 0.01,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "55d0fdb07d29316d": {
   "ai": 0.26,
@@ -35235,7 +34374,7 @@
    "idea": 0.02,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "53cec55648aa4d90": {
   "ai": 0.03,
@@ -35256,7 +34395,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "503443b6c1abccff": {
   "ai": 0.09,
@@ -35277,7 +34416,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "3cab77e7571da0e8": {
   "ai": 0.03,
@@ -35298,7 +34437,7 @@
    "idea": 0.0,
    "other": 0.7
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "5a9f17287b9254c2": {
   "ai": 0.17,
@@ -35319,7 +34458,7 @@
    "idea": 0.99,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "6e38e7ff267cb110": {
   "ai": 0.96,
@@ -35340,7 +34479,7 @@
    "idea": 0.02,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "f3c2041a3f9d5e3b": {
   "ai": 0.98,
@@ -35361,7 +34500,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "0fd9022ca5786192": {
   "ai": 0.04,
@@ -35382,7 +34521,7 @@
    "idea": 0.02,
    "other": 0.6
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "6508e25bca8c84c9": {
   "ai": 0.11,
@@ -35403,7 +34542,7 @@
    "idea": 0.01,
    "other": 0.07
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "16d457b7e8d5c2e1": {
   "ai": 0.22,
@@ -35424,7 +34563,7 @@
    "idea": 0.0,
    "other": 0.41
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "6a1a351cfa8db6fb": {
   "ai": 0.14,
@@ -35445,7 +34584,7 @@
    "idea": 0.12,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "79bfa274430379d3": {
   "ai": 0.03,
@@ -35466,7 +34605,7 @@
    "idea": 0.01,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "a166cf8b455d24b2": {
   "ai": 0.04,
@@ -35487,7 +34626,7 @@
    "idea": 0.0,
    "other": 0.18
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "06f1286a51b3842f": {
   "ai": 0.06,
@@ -35508,7 +34647,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "331d572e0d650cb3": {
   "ai": 0.08,
@@ -35529,7 +34668,7 @@
    "idea": 0.01,
    "other": 0.08
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "819db1e6cb531d70": {
   "ai": 0.03,
@@ -35592,7 +34731,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "859b6c5d732b9ae7": {
   "ai": 0.04,
@@ -35655,7 +34794,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "b9b09e803cf4e750": {
   "ai": 0.04,
@@ -35676,7 +34815,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "d5877294167a1f69": {
   "ai": 0.03,
@@ -35697,7 +34836,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "1f0182e29b36e149": {
   "ai": 0.97,
@@ -35718,7 +34857,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "c2c278b3c9f1faef": {
   "ai": 0.13,
@@ -35760,7 +34899,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "6247e64a9cdd0fef": {
   "ai": 0.12,
@@ -35781,7 +34920,7 @@
    "idea": 0.14,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "b08e185045244d6f": {
   "ai": 0.07,
@@ -35802,7 +34941,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "d6c4440a2041b32c": {
   "ai": 0.87,
@@ -35823,7 +34962,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "656bf39528e231fb": {
   "ai": 0.02,
@@ -35844,7 +34983,7 @@
    "idea": 0.0,
    "other": 0.38
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "b38fffb0ac15b9e9": {
   "ai": 0.05,
@@ -35865,7 +35004,7 @@
    "idea": 0.0,
    "other": 0.64
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "4d663552e424fe92": {
   "ai": 0.03,
@@ -35886,7 +35025,7 @@
    "idea": 0.04,
    "other": 0.06
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "fb471d578eef172b": {
   "ai": 0.03,
@@ -35928,7 +35067,7 @@
    "idea": 0.55,
    "other": 0.03
   },
-  "seen": "2026-12-18"
+  "seen": "2026-12-22"
  },
  "9bf1c626ef3ba69c": {
   "ai": 0.05,
@@ -35949,7 +35088,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "3cdee984cab85e3a": {
   "ai": 0.25,
@@ -35970,7 +35109,7 @@
    "idea": 0.11,
    "other": 0.16
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "880d3bdecce68c85": {
   "ai": 0.08,
@@ -35991,7 +35130,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "89e39c282ded9e7f": {
   "ai": 0.13,
@@ -36012,7 +35151,7 @@
    "idea": 0.98,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "1bfcf2b23b42ec80": {
   "ai": 0.97,
@@ -36033,7 +35172,7 @@
    "idea": 0.04,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "85beabaec52cc5e8": {
   "ai": 0.11,
@@ -36054,7 +35193,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "ede52455d733825d": {
   "ai": 0.04,
@@ -36075,7 +35214,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "d20003107d0b15a6": {
   "ai": 0.97,
@@ -36096,7 +35235,7 @@
    "idea": 0.02,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "58ec1f2e4c4381a8": {
   "ai": 0.06,
@@ -36117,7 +35256,7 @@
    "idea": 0.0,
    "other": 0.03
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "208171592c1769f6": {
   "ai": 0.03,
@@ -36138,7 +35277,7 @@
    "idea": 0.06,
    "other": 0.03
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "22aa96b79e442ef0": {
   "ai": 0.06,
@@ -36159,7 +35298,7 @@
    "idea": 0.06,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "5f85e4f430b601f9": {
   "ai": 0.18,
@@ -36180,7 +35319,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "8a2f55d98beb4bca": {
   "ai": 0.04,
@@ -36222,7 +35361,7 @@
    "idea": 0.01,
    "other": 0.03
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "57d05f280ab6cbbf": {
   "ai": 0.96,
@@ -36243,7 +35382,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "5de10fe37e0a7923": {
   "ai": 0.03,
@@ -36264,7 +35403,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "16074826204ae391": {
   "ai": 0.03,
@@ -36285,7 +35424,7 @@
    "idea": 0.0,
    "other": 0.39
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "ad5259a79da84ed4": {
   "ai": 0.93,
@@ -36306,7 +35445,7 @@
    "idea": 0.01,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "ca0052cbc5c969b6": {
   "ai": 0.03,
@@ -36348,7 +35487,7 @@
    "idea": 0.41,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "bf220aa6223e5a2e": {
   "ai": 0.05,
@@ -36390,7 +35529,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "0d692000be01890f": {
   "ai": 0.04,
@@ -36411,7 +35550,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "8866501ee777c595": {
   "ai": 0.02,
@@ -36432,7 +35571,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "3275435186a065aa": {
   "ai": 0.6,
@@ -36453,7 +35592,7 @@
    "idea": 0.05,
    "other": 0.03
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "ec5672cdc9c5930b": {
   "ai": 0.03,
@@ -36474,7 +35613,7 @@
    "idea": 0.1,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "233de3cf5dc52a72": {
   "ai": 0.03,
@@ -36495,7 +35634,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "89b0a3bd6401957e": {
   "ai": 0.07,
@@ -36516,7 +35655,7 @@
    "idea": 0.01,
    "other": 0.21
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "3ccd45883abc6bc0": {
   "ai": 0.96,
@@ -36537,7 +35676,7 @@
    "idea": 0.0,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "806d407f675cf531": {
   "ai": 0.08,
@@ -36558,7 +35697,7 @@
    "idea": 0.0,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "ac5b787473fb847c": {
   "ai": 0.03,
@@ -36579,7 +35718,7 @@
    "idea": 0.0,
    "other": 0.05
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "17a34eb06da661ed": {
   "ai": 0.03,
@@ -36621,7 +35760,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "c9dcfb66f68d5fc2": {
   "ai": 0.02,
@@ -36663,7 +35802,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "2b993399cd392e44": {
   "ai": 0.14,
@@ -36684,7 +35823,7 @@
    "idea": 0.86,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "bd3e132cb1300817": {
   "ai": 0.11,
@@ -36705,7 +35844,7 @@
    "idea": 0.01,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "8c2c5bb4d5546c5a": {
   "ai": 0.05,
@@ -36726,7 +35865,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "feea325d2bf3fd84": {
   "ai": 0.06,
@@ -36747,7 +35886,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "8c665197695a6f95": {
   "ai": 0.09,
@@ -36789,7 +35928,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "a0f7ca25b62fd9b4": {
   "ai": 0.03,
@@ -36810,7 +35949,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "d9df9cc6a963698a": {
   "ai": 0.2,
@@ -36831,7 +35970,7 @@
    "idea": 0.01,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "1c0bf27a5bca2699": {
   "ai": 0.95,
@@ -36852,7 +35991,7 @@
    "idea": 0.1,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "5f285e06435c2c46": {
   "ai": 0.69,
@@ -36873,7 +36012,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "32be8bc7cd6b114e": {
   "ai": 0.03,
@@ -36894,7 +36033,7 @@
    "idea": 0.15,
    "other": 0.06
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "613aa89613feb48b": {
   "ai": 0.02,
@@ -36915,7 +36054,7 @@
    "idea": 0.0,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "fe4904cfb351bf82": {
   "ai": 0.05,
@@ -36936,7 +36075,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "c09c7c599c094980": {
   "ai": 0.08,
@@ -36957,7 +36096,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "3a3a29beb77bc0d1": {
   "ai": 0.25,
@@ -36978,7 +36117,7 @@
    "idea": 0.04,
    "other": 0.14
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "968107d09204db3c": {
   "ai": 0.97,
@@ -36999,7 +36138,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "286928f04d6af6c1": {
   "ai": 0.94,
@@ -37020,7 +36159,7 @@
    "idea": 0.07,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "84dd3a6b406ee1ab": {
   "ai": 0.13,
@@ -37041,7 +36180,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "20f8b0ab6364176f": {
   "ai": 0.05,
@@ -37062,7 +36201,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "43da62a84204e845": {
   "ai": 0.04,
@@ -37083,7 +36222,7 @@
    "idea": 0.0,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "d7fe9476828132f8": {
   "ai": 0.04,
@@ -37104,7 +36243,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "374109ff6b7a5b88": {
   "ai": 0.06,
@@ -37125,7 +36264,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "8fc9bd965655ebba": {
   "ai": 0.97,
@@ -37167,7 +36306,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "12a9b1eed6a2fdbc": {
   "ai": 0.04,
@@ -37188,7 +36327,7 @@
    "idea": 0.0,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "fa74ccbe77eda988": {
   "ai": 0.78,
@@ -37209,7 +36348,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "e2df98570d2128c9": {
   "ai": 0.91,
@@ -37230,7 +36369,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "9b5439e0f724bd5c": {
   "ai": 0.03,
@@ -37272,7 +36411,7 @@
    "idea": 0.0,
    "other": 0.91
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "099ed8e06b4ec10d": {
   "ai": 0.18,
@@ -37293,7 +36432,7 @@
    "idea": 0.01,
    "other": 0.6
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "15f78f15d38e6dec": {
   "ai": 0.08,
@@ -37314,7 +36453,7 @@
    "idea": 0.36,
    "other": 0.24
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "f96b11f583bac6ab": {
   "ai": 0.03,
@@ -37335,7 +36474,7 @@
    "idea": 0.01,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "8f00bfa3eeb65d94": {
   "ai": 0.96,
@@ -37356,7 +36495,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "15ef54eda53b0215": {
   "ai": 0.03,
@@ -37377,7 +36516,7 @@
    "idea": 0.03,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "981269792b7df280": {
   "ai": 0.05,
@@ -37398,7 +36537,7 @@
    "idea": 0.08,
    "other": 0.06
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "f979857a45481883": {
   "ai": 0.04,
@@ -37419,7 +36558,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "706a419b004b875e": {
   "ai": 0.33,
@@ -37440,7 +36579,7 @@
    "idea": 0.22,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "b327293577b28761": {
   "ai": 0.03,
@@ -37461,7 +36600,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "6a594278dec3c838": {
   "ai": 0.04,
@@ -37482,7 +36621,7 @@
    "idea": 0.01,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "726d6a4c53c2a9ee": {
   "ai": 0.04,
@@ -37503,7 +36642,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "56a37894c910d693": {
   "ai": 0.08,
@@ -37524,7 +36663,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "8995864eddad7546": {
   "ai": 0.02,
@@ -37566,7 +36705,7 @@
    "idea": 0.01,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "a1226c62c22ba101": {
   "ai": 0.08,
@@ -37587,7 +36726,7 @@
    "idea": 0.0,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "e2119830e546c2c8": {
   "ai": 0.98,
@@ -37608,7 +36747,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "6fca5720b4d2fba0": {
   "ai": 0.09,
@@ -37629,7 +36768,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "74a00aa8c94749dd": {
   "ai": 0.03,
@@ -37650,7 +36789,7 @@
    "idea": 0.09,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "919768c19f0b40ee": {
   "ai": 0.09,
@@ -37713,7 +36852,7 @@
    "idea": 0.0,
    "other": 0.03
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "89a71d682ccf3ebc": {
   "ai": 0.1,
@@ -37734,7 +36873,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "e0f0345aac052437": {
   "ai": 0.94,
@@ -37755,7 +36894,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "2fc8bcfe12fd4472": {
   "ai": 0.98,
@@ -37797,7 +36936,7 @@
    "idea": 0.01,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "3fe527715b873dd4": {
   "ai": 0.05,
@@ -37818,7 +36957,7 @@
    "idea": 0.01,
    "other": 0.07
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "0857ed5ea32477c0": {
   "ai": 0.03,
@@ -37860,7 +36999,7 @@
    "idea": 0.42,
    "other": 0.04
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "fdb6b831955320c4": {
   "ai": 0.97,
@@ -37902,7 +37041,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "2607cea020581306": {
   "ai": 0.05,
@@ -37923,7 +37062,7 @@
    "idea": 0.02,
    "other": 0.03
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "5732e9606787152f": {
   "ai": 0.33,
@@ -37965,7 +37104,7 @@
    "idea": 0.0,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "0700cb7c6d057509": {
   "ai": 0.09,
@@ -38007,7 +37146,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "f2797605e59f162c": {
   "ai": 0.07,
@@ -38028,7 +37167,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "d54d4ef06cb40779": {
   "ai": 0.06,
@@ -38049,7 +37188,7 @@
    "idea": 0.7,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "a9006598d8243e5c": {
   "ai": 0.07,
@@ -38070,7 +37209,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "5335680f4b01a313": {
   "ai": 0.08,
@@ -38091,7 +37230,7 @@
    "idea": 0.1,
    "other": 0.07
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "c5563ed2835aab22": {
   "ai": 0.92,
@@ -38112,7 +37251,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "d71a9faa8070cb57": {
   "ai": 0.94,
@@ -38196,7 +37335,7 @@
    "idea": 0.0,
    "other": 0.03
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "a66f4a21d7af8390": {
   "ai": 0.08,
@@ -38217,7 +37356,7 @@
    "idea": 0.02,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "5d5057fccf251016": {
   "ai": 0.02,
@@ -38259,7 +37398,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "b55986ab4356659a": {
   "ai": 0.05,
@@ -38280,7 +37419,7 @@
    "idea": 0.01,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "895a9c431f239068": {
   "ai": 0.06,
@@ -38301,7 +37440,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "5116c817e343698f": {
   "ai": 0.04,
@@ -38322,7 +37461,7 @@
    "idea": 0.0,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "2ccfb261abeaf77b": {
   "ai": 0.06,
@@ -38343,7 +37482,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "86a6fe4098b637cd": {
   "ai": 0.07,
@@ -38364,7 +37503,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "d074d02ec17c490a": {
   "ai": 0.09,
@@ -38385,7 +37524,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "1af71bd5a36b83c2": {
   "ai": 0.04,
@@ -38406,7 +37545,7 @@
    "idea": 0.92,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "e09c787ae8ad9f20": {
   "ai": 0.17,
@@ -38427,7 +37566,7 @@
    "idea": 0.2,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "0d9c140e0c84af78": {
   "ai": 0.04,
@@ -38511,7 +37650,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "64974882975d5e74": {
   "ai": 0.02,
@@ -38532,7 +37671,7 @@
    "idea": 0.0,
    "other": 0.21
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "014082738f5572be": {
   "ai": 0.08,
@@ -38553,7 +37692,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "268ba7b6db3f119d": {
   "ai": 0.03,
@@ -38574,7 +37713,7 @@
    "idea": 0.0,
    "other": 0.03
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "3f31d60a28cfb096": {
   "ai": 0.92,
@@ -38595,7 +37734,7 @@
    "idea": 0.15,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "058f46d758a9b271": {
   "ai": 0.06,
@@ -38616,7 +37755,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "cad88a80ee0300c1": {
   "ai": 0.97,
@@ -38658,7 +37797,7 @@
    "idea": 0.0,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "2969d87597b5acf0": {
   "ai": 0.32,
@@ -38679,7 +37818,7 @@
    "idea": 0.03,
    "other": 0.08
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "353da40686f8d6da": {
   "ai": 0.57,
@@ -38700,7 +37839,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "0baffd2faa9d63e2": {
   "ai": 0.06,
@@ -38721,7 +37860,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "af8341124bf22a8c": {
   "ai": 0.97,
@@ -38742,7 +37881,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "1a06206ed49cfbe0": {
   "ai": 0.05,
@@ -38763,7 +37902,7 @@
    "idea": 0.0,
    "other": 0.03
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "aba4bec3dc484813": {
   "ai": 0.78,
@@ -38784,7 +37923,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "4d05636b2d910a9c": {
   "ai": 0.04,
@@ -38805,7 +37944,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "c9da46319c3c5778": {
   "ai": 0.93,
@@ -38847,7 +37986,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "90d99a3f48c5ab45": {
   "ai": 0.96,
@@ -38889,7 +38028,7 @@
    "idea": 0.23,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "fa0d2e76aeb9fc84": {
   "ai": 0.04,
@@ -38952,7 +38091,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "02ffc88a6884c4f0": {
   "ai": 0.05,
@@ -38973,7 +38112,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "d7138bc154c0d26e": {
   "ai": 0.03,
@@ -38994,7 +38133,7 @@
    "idea": 0.01,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "ee9749955b498d5d": {
   "ai": 0.15,
@@ -39015,7 +38154,7 @@
    "idea": 0.01,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "94eee7f75bb0bda9": {
   "ai": 0.05,
@@ -39036,7 +38175,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "9598f243ab168a21": {
   "ai": 0.98,
@@ -39099,7 +38238,7 @@
    "idea": 0.0,
    "other": 0.03
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "4202128fd5277ee9": {
   "ai": 0.25,
@@ -39120,7 +38259,7 @@
    "idea": 0.22,
    "other": 0.04
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "64efcef4c42184bc": {
   "ai": 0.33,
@@ -39141,7 +38280,7 @@
    "idea": 0.04,
    "other": 0.04
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "62b44a62e5e86f3a": {
   "ai": 0.1,
@@ -39162,7 +38301,7 @@
    "idea": 0.0,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "31ba11def871d6d3": {
   "ai": 0.07,
@@ -39204,7 +38343,7 @@
    "idea": 0.01,
    "other": 0.48
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "a07034c4a232bbde": {
   "ai": 0.02,
@@ -39225,7 +38364,7 @@
    "idea": 0.0,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "a314afc6d89674b3": {
   "ai": 0.02,
@@ -39246,7 +38385,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "1653f31ab6f7a8be": {
   "ai": 0.15,
@@ -39267,7 +38406,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "86c3722956c14d5a": {
   "ai": 0.04,
@@ -39288,7 +38427,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "1aceed9a87f8a393": {
   "ai": 0.96,
@@ -39309,7 +38448,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "09fd794a39b4dbcf": {
   "ai": 0.04,
@@ -39330,7 +38469,7 @@
    "idea": 0.0,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "9ad318266065d307": {
   "ai": 0.07,
@@ -39351,7 +38490,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "12997dde3ab6960a": {
   "ai": 0.07,
@@ -39372,7 +38511,7 @@
    "idea": 0.56,
    "other": 0.03
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "9a4486e6209126b9": {
   "ai": 0.1,
@@ -39393,7 +38532,7 @@
    "idea": 0.02,
    "other": 0.17
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "9d471a876db566b5": {
   "ai": 0.07,
@@ -39414,7 +38553,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "9f636c92670039e8": {
   "ai": 0.05,
@@ -39435,7 +38574,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "79609d9946cfa660": {
   "ai": 0.06,
@@ -39456,7 +38595,7 @@
    "idea": 0.01,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "f828f8c4f46f5817": {
   "ai": 0.16,
@@ -39477,7 +38616,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "1d8f76c78417ceff": {
   "ai": 0.05,
@@ -39498,7 +38637,7 @@
    "idea": 0.01,
    "other": 0.04
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "34738251f6f3f029": {
   "ai": 0.04,
@@ -39519,7 +38658,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "2cf63260322d1817": {
   "ai": 0.09,
@@ -39540,7 +38679,7 @@
    "idea": 0.91,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "776160f87bac972c": {
   "ai": 0.41,
@@ -39561,7 +38700,7 @@
    "idea": 0.41,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "abdace273135ce90": {
   "ai": 0.98,
@@ -39582,7 +38721,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "fa1a558b36257367": {
   "ai": 0.23,
@@ -39603,7 +38742,7 @@
    "idea": 0.12,
    "other": 0.26
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "e6823ce48ea6207a": {
   "ai": 0.98,
@@ -39624,7 +38763,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "2b2463f8b521eedd": {
   "ai": 0.03,
@@ -39687,7 +38826,7 @@
    "idea": 0.0,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "f471748e0d962b0d": {
   "ai": 0.03,
@@ -39708,7 +38847,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "401cac9042206fe6": {
   "ai": 0.02,
@@ -39729,7 +38868,7 @@
    "idea": 0.0,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "6ec50dee1e966a03": {
   "ai": 0.03,
@@ -39750,7 +38889,7 @@
    "idea": 0.0,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "87b58327414d32b5": {
   "ai": 0.02,
@@ -39771,7 +38910,7 @@
    "idea": 0.0,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "f70f44dbfd4eb9bc": {
   "ai": 0.12,
@@ -39792,7 +38931,7 @@
    "idea": 0.0,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "efb7646085f5503f": {
   "ai": 0.96,
@@ -39813,7 +38952,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "c0cc20ad12850c4d": {
   "ai": 0.04,
@@ -39834,7 +38973,7 @@
    "idea": 0.0,
    "other": 0.38
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "4408cc4d999080b8": {
   "ai": 0.95,
@@ -39855,7 +38994,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "cdab7c377a78f435": {
   "ai": 0.02,
@@ -39876,7 +39015,7 @@
    "idea": 0.0,
    "other": 0.04
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "7ab5f97a4a6eaa23": {
   "ai": 0.12,
@@ -39897,7 +39036,7 @@
    "idea": 0.4,
    "other": 0.43
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "6284b4cc4abfa479": {
   "ai": 0.97,
@@ -39918,7 +39057,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "5fa92998be43ee0b": {
   "ai": 0.98,
@@ -39939,7 +39078,7 @@
    "idea": 0.05,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "3d68a8d0cdbca2fc": {
   "ai": 0.97,
@@ -39960,7 +39099,7 @@
    "idea": 0.01,
    "other": 0.03
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "230cf4106905d79e": {
   "ai": 0.33,
@@ -40002,7 +39141,7 @@
    "idea": 0.0,
    "other": 0.08
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "df2a9341a2d9aa1b": {
   "ai": 0.03,
@@ -40023,7 +39162,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "6bac5a805a58f92d": {
   "ai": 0.04,
@@ -40044,7 +39183,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "87e902b4a0df021b": {
   "ai": 0.07,
@@ -40065,7 +39204,7 @@
    "idea": 0.01,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "2feafe0953e8c35d": {
   "ai": 0.96,
@@ -40086,7 +39225,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "a07157eeff7e81c8": {
   "ai": 0.09,
@@ -40107,7 +39246,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "12c6c07c2fb2d44f": {
   "ai": 0.02,
@@ -40128,7 +39267,7 @@
    "idea": 0.0,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "5cd7713badeb8485": {
   "ai": 0.1,
@@ -40149,7 +39288,7 @@
    "idea": 0.0,
    "other": 0.09
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "252e3307e6836dd0": {
   "ai": 0.02,
@@ -40170,7 +39309,7 @@
    "idea": 0.0,
    "other": 0.1
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "c1eae9ec2b35c09d": {
   "ai": 0.04,
@@ -40191,7 +39330,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "1b0ae6e06595ef1a": {
   "ai": 0.99,
@@ -40212,7 +39351,7 @@
    "idea": 0.03,
    "other": 0.03
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "27691b086f787ebc": {
   "ai": 0.04,
@@ -40233,7 +39372,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "cad284704403ceda": {
   "ai": 0.05,
@@ -40254,7 +39393,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "1dcd423bc89f678d": {
   "ai": 0.04,
@@ -40275,7 +39414,7 @@
    "idea": 0.0,
    "other": 0.47
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "8818e4a57d678426": {
   "ai": 0.06,
@@ -40296,7 +39435,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "19aa77eb81d1e85b": {
   "ai": 0.15,
@@ -40338,7 +39477,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "6215255a7092a20f": {
   "ai": 0.1,
@@ -40359,7 +39498,7 @@
    "idea": 0.02,
    "other": 0.49
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "090cea95db912e73": {
   "ai": 0.1,
@@ -40401,7 +39540,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "00df8221965c5f2e": {
   "ai": 0.04,
@@ -40422,7 +39561,7 @@
    "idea": 0.0,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "0c6c978e5ce6983f": {
   "ai": 0.02,
@@ -40443,7 +39582,7 @@
    "idea": 0.0,
    "other": 0.9
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "f83e06ec779fcb59": {
   "ai": 0.07,
@@ -40464,7 +39603,7 @@
    "idea": 0.0,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "a90c60eb689a61a7": {
   "ai": 0.03,
@@ -40485,7 +39624,7 @@
    "idea": 0.0,
    "other": 0.38
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "8de03f526262bb1d": {
   "ai": 0.03,
@@ -40506,7 +39645,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "02cfcd5053531996": {
   "ai": 0.07,
@@ -40527,7 +39666,7 @@
    "idea": 0.0,
    "other": 0.06
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "68a419ec6b5e8744": {
   "ai": 0.08,
@@ -40569,7 +39708,7 @@
    "idea": 0.01,
    "other": 0.14
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "35587549b48afe8c": {
   "ai": 0.03,
@@ -40590,7 +39729,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "f1a3292342c7f2ae": {
   "ai": 0.02,
@@ -40611,7 +39750,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "b40fd1a505bfc576": {
   "ai": 0.03,
@@ -40632,7 +39771,7 @@
    "idea": 0.0,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "efd427491ebb8b16": {
   "ai": 0.05,
@@ -40653,7 +39792,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "426c534370e25681": {
   "ai": 0.06,
@@ -40674,7 +39813,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "7c1925eef3820c58": {
   "ai": 0.15,
@@ -40695,7 +39834,7 @@
    "idea": 0.01,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "bfa220cb6a44ae80": {
   "ai": 0.02,
@@ -40716,7 +39855,7 @@
    "idea": 0.0,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "018fc33eedfee79d": {
   "ai": 0.03,
@@ -40758,7 +39897,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "aa8f3ebb8577ee01": {
   "ai": 0.24,
@@ -40779,7 +39918,7 @@
    "idea": 0.03,
    "other": 0.17
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "c2c0565e9ad080e5": {
   "ai": 0.05,
@@ -40800,7 +39939,7 @@
    "idea": 0.0,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "20fb8beceb3fa7d2": {
   "ai": 0.11,
@@ -40821,7 +39960,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "f707ad7f01f80f54": {
   "ai": 0.05,
@@ -40842,7 +39981,7 @@
    "idea": 0.84,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "ee44e96a62d4f5c3": {
   "ai": 0.02,
@@ -40884,7 +40023,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "72b2df1899431ac0": {
   "ai": 0.05,
@@ -40905,7 +40044,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "af42993623d4f89e": {
   "ai": 0.08,
@@ -40926,7 +40065,7 @@
    "idea": 0.21,
    "other": 0.31
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "20e911e4022b98f7": {
   "ai": 0.04,
@@ -40947,7 +40086,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "ba98a15f1fde2936": {
   "ai": 0.04,
@@ -40968,7 +40107,7 @@
    "idea": 0.06,
    "other": 0.04
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "69d5cbb2ec98371a": {
   "ai": 0.05,
@@ -40989,7 +40128,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "a48c4de543cf0136": {
   "ai": 0.07,
@@ -41010,7 +40149,7 @@
    "idea": 0.0,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "9deea285aee4c3f2": {
   "ai": 0.41,
@@ -41031,7 +40170,7 @@
    "idea": 0.12,
    "other": 0.12
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "cd7713efe4c7d369": {
   "ai": 0.04,
@@ -41052,7 +40191,7 @@
    "idea": 0.01,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "aa6e4d2dfd2bcb1d": {
   "ai": 0.14,
@@ -41073,7 +40212,7 @@
    "idea": 0.01,
    "other": 0.03
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "58b66b9bafebf21c": {
   "ai": 0.15,
@@ -41094,7 +40233,7 @@
    "idea": 0.0,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "5200ba2753b1fd31": {
   "ai": 0.05,
@@ -41115,7 +40254,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "fe0fda77311e6f01": {
   "ai": 0.07,
@@ -41136,7 +40275,7 @@
    "idea": 0.0,
    "other": 0.06
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "bcdb87185ee9fd16": {
   "ai": 0.05,
@@ -41157,7 +40296,7 @@
    "idea": 0.0,
    "other": 0.1
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "211b4e925fa20930": {
   "ai": 0.03,
@@ -41178,7 +40317,7 @@
    "idea": 0.0,
    "other": 0.12
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "5fb4bdfbd7e65fd9": {
   "ai": 0.05,
@@ -41199,7 +40338,7 @@
    "idea": 0.0,
    "other": 0.16
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "b72cd86c91fbeeaf": {
   "ai": 0.13,
@@ -41220,7 +40359,7 @@
    "idea": 0.01,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "c03a45cb88970e3d": {
   "ai": 0.18,
@@ -41241,7 +40380,7 @@
    "idea": 0.42,
    "other": 0.06
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "8c3edfc33ac431cc": {
   "ai": 0.07,
@@ -41262,7 +40401,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "f8ed5a387e9e05cb": {
   "ai": 0.07,
@@ -41283,7 +40422,7 @@
    "idea": 0.0,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "bb67b897189efa76": {
   "ai": 0.04,
@@ -41304,7 +40443,7 @@
    "idea": 0.0,
    "other": 0.08
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "7cf2f6abde43bbad": {
   "ai": 0.06,
@@ -41325,7 +40464,7 @@
    "idea": 0.0,
    "other": 0.08
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "6cd88742a152a07e": {
   "ai": 0.05,
@@ -41346,7 +40485,7 @@
    "idea": 0.88,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "e6a764c28fe32f48": {
   "ai": 0.08,
@@ -41367,7 +40506,7 @@
    "idea": 0.98,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "0aa443a78857963a": {
   "ai": 0.05,
@@ -41388,7 +40527,7 @@
    "idea": 0.0,
    "other": 0.09
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "205fa57aa3fdfd0a": {
   "ai": 0.06,
@@ -41409,7 +40548,7 @@
    "idea": 0.0,
    "other": 0.1
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "85478d877f767a49": {
   "ai": 0.04,
@@ -41430,7 +40569,7 @@
    "idea": 0.0,
    "other": 0.06
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "3104882819cd7f78": {
   "ai": 0.06,
@@ -41451,7 +40590,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "08cfecf5ce697a75": {
   "ai": 0.98,
@@ -41472,7 +40611,7 @@
    "idea": 0.01,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "1f852b9d480d02bd": {
   "ai": 0.07,
@@ -41493,7 +40632,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "6b4e62a2419427f0": {
   "ai": 0.05,
@@ -41514,7 +40653,7 @@
    "idea": 0.01,
    "other": 0.14
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "eccf21066f5061f3": {
   "ai": 0.98,
@@ -41556,7 +40695,7 @@
    "idea": 0.0,
    "other": 0.61
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "eb3d30d00a3bcb19": {
   "ai": 0.12,
@@ -41577,7 +40716,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "03e0bccfd6e19010": {
   "ai": 0.03,
@@ -41598,7 +40737,7 @@
    "idea": 0.0,
    "other": 0.19
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "122f038a1aa1b674": {
   "ai": 0.09,
@@ -41619,7 +40758,7 @@
    "idea": 0.01,
    "other": 0.18
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "96e4d11204b7c080": {
   "ai": 0.08,
@@ -41640,7 +40779,7 @@
    "idea": 0.07,
    "other": 0.12
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "b64049b517028445": {
   "ai": 0.05,
@@ -41661,7 +40800,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "a8821202b5e1c478": {
   "ai": 0.85,
@@ -41682,7 +40821,7 @@
    "idea": 0.01,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "b0f1ebd16bc5c103": {
   "ai": 0.1,
@@ -41703,7 +40842,7 @@
    "idea": 0.0,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "e31c1203aa96d693": {
   "ai": 0.11,
@@ -41724,7 +40863,7 @@
    "idea": 1.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "c1f2456facd4167e": {
   "ai": 0.2,
@@ -41745,7 +40884,7 @@
    "idea": 0.63,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "aea0fa7e8b6a2506": {
   "ai": 0.02,
@@ -41766,7 +40905,7 @@
    "idea": 0.0,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "6acf5a1af2b4abbb": {
   "ai": 0.03,
@@ -41787,7 +40926,7 @@
    "idea": 0.0,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "7c0a4f43c84f5052": {
   "ai": 0.07,
@@ -41808,7 +40947,7 @@
    "idea": 0.68,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "69e7908259f4ad0f": {
   "ai": 0.07,
@@ -41829,7 +40968,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "1bfd094cb434c23d": {
   "ai": 0.02,
@@ -41850,7 +40989,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "ea415a7dcbc4c9d5": {
   "ai": 0.93,
@@ -41871,7 +41010,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "ebdfa99a618d1343": {
   "ai": 0.98,
@@ -41913,7 +41052,7 @@
    "idea": 0.0,
    "other": 0.04
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "612f33341f223ed0": {
   "ai": 0.04,
@@ -41934,7 +41073,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "dbe06f348a6afbc5": {
   "ai": 0.19,
@@ -41955,7 +41094,7 @@
    "idea": 0.02,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "cb79874754187d52": {
   "ai": 0.06,
@@ -41976,7 +41115,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "862872eee28ff6f6": {
   "ai": 0.83,
@@ -41997,7 +41136,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "5965b56d3cd6c003": {
   "ai": 0.07,
@@ -42018,7 +41157,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "85b42e445a64dbd3": {
   "ai": 0.05,
@@ -42039,7 +41178,7 @@
    "idea": 0.01,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "8deaf5ee07707e0f": {
   "ai": 0.03,
@@ -42060,7 +41199,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "941ef31491ceebe9": {
   "ai": 0.09,
@@ -42081,7 +41220,7 @@
    "idea": 0.02,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "90cfb3b5329ecea9": {
   "ai": 0.06,
@@ -42102,7 +41241,7 @@
    "idea": 0.0,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "d4db7beabbaa8733": {
   "ai": 0.06,
@@ -42123,7 +41262,7 @@
    "idea": 0.06,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "6703dcdb5c2a122b": {
   "ai": 0.82,
@@ -42165,7 +41304,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "c7251d371fbc4e2b": {
   "ai": 0.17,
@@ -42186,7 +41325,7 @@
    "idea": 0.43,
    "other": 0.05
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "47b0c09b71b28912": {
   "ai": 0.22,
@@ -42207,7 +41346,7 @@
    "idea": 0.0,
    "other": 0.03
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "d39b67b0540433c6": {
   "ai": 0.05,
@@ -42249,7 +41388,7 @@
    "idea": 0.01,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "214fc2ca933a287a": {
   "ai": 0.05,
@@ -42270,7 +41409,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "cd131df3db4d14cb": {
   "ai": 0.08,
@@ -42291,7 +41430,7 @@
    "idea": 0.01,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "2afbc6817ec8f8d6": {
   "ai": 0.11,
@@ -42312,7 +41451,7 @@
    "idea": 0.03,
    "other": 0.34
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "d6563ee3006849a8": {
   "ai": 0.06,
@@ -42333,7 +41472,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "ff53194420f94125": {
   "ai": 0.03,
@@ -42375,7 +41514,7 @@
    "idea": 0.0,
    "other": 0.13
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "c876fed24f02e2b2": {
   "ai": 0.98,
@@ -42417,7 +41556,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-20"
+  "seen": "2026-12-22"
  },
  "ece991f16cdc08a0": {
   "ai": 0.13,
@@ -42438,7 +41577,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "192c82fdbb3b36e2": {
   "ai": 0.11,
@@ -42459,7 +41598,7 @@
    "idea": 0.24,
    "other": 0.6
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "7beb3b40d76586a7": {
   "ai": 0.07,
@@ -42480,7 +41619,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "baacee860ff79910": {
   "ai": 0.05,
@@ -42522,7 +41661,7 @@
    "idea": 0.17,
    "other": 0.18
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "1e6d062e5c297f63": {
   "ai": 0.7,
@@ -42543,7 +41682,7 @@
    "idea": 0.83,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "3048fe06a265ee55": {
   "ai": 0.08,
@@ -42564,7 +41703,7 @@
    "idea": 0.77,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "3396ae8f5c671ad0": {
   "ai": 0.44,
@@ -42585,7 +41724,7 @@
    "idea": 0.01,
    "other": 0.14
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "d024329f5147b0a8": {
   "ai": 0.02,
@@ -42627,7 +41766,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "bf284d2fa87aae54": {
   "ai": 0.63,
@@ -42648,7 +41787,7 @@
    "idea": 0.01,
    "other": 0.71
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "b5c9cb18e921ed90": {
   "ai": 0.29,
@@ -42669,7 +41808,7 @@
    "idea": 0.03,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "e7f041913b0f94cf": {
   "ai": 0.97,
@@ -42711,7 +41850,7 @@
    "idea": 0.04,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "61622120df1b073f": {
   "ai": 0.02,
@@ -42753,7 +41892,7 @@
    "idea": 0.11,
    "other": 0.17
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "ee65df7b0f5df6f0": {
   "ai": 0.06,
@@ -42774,7 +41913,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "9850660ab1c9e03c": {
   "ai": 0.05,
@@ -42795,7 +41934,7 @@
    "idea": 0.68,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "d4ba15cefce35d01": {
   "ai": 0.03,
@@ -42816,7 +41955,7 @@
    "idea": 0.0,
    "other": 0.24
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "7af2023147380faa": {
   "ai": 0.13,
@@ -42837,7 +41976,7 @@
    "idea": 0.05,
    "other": 0.3
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "2b7dcc0770ddf94f": {
   "ai": 0.13,
@@ -42879,7 +42018,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "33ae69dc4847d890": {
   "ai": 0.06,
@@ -42900,7 +42039,7 @@
    "idea": 0.0,
    "other": 0.04
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "d72bd7aa3cdbc8f1": {
   "ai": 0.02,
@@ -42921,7 +42060,7 @@
    "idea": 0.0,
    "other": 0.07
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "e6e554757c9e7851": {
   "ai": 0.07,
@@ -42942,7 +42081,7 @@
    "idea": 0.0,
    "other": 0.84
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "7c4f6e90cbc6ec35": {
   "ai": 0.02,
@@ -42984,7 +42123,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "b71807730f298765": {
   "ai": 0.03,
@@ -43005,7 +42144,7 @@
    "idea": 0.0,
    "other": 0.1
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "9201c5ef176857d9": {
   "ai": 0.03,
@@ -43026,7 +42165,7 @@
    "idea": 0.02,
    "other": 0.24
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "f8e4e429bb3144af": {
   "ai": 0.07,
@@ -43047,7 +42186,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "00a25a1405b12850": {
   "ai": 0.09,
@@ -43068,7 +42207,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "c767f56fca898827": {
   "ai": 0.02,
@@ -43110,7 +42249,7 @@
    "idea": 0.0,
    "other": 0.11
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "1f13fc01978ccaa9": {
   "ai": 0.13,
@@ -43131,7 +42270,7 @@
    "idea": 0.0,
    "other": 0.16
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "59ae111a36bd33da": {
   "ai": 0.04,
@@ -43152,7 +42291,7 @@
    "idea": 0.0,
    "other": 0.08
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "070a5e64460640ad": {
   "ai": 0.04,
@@ -43173,7 +42312,7 @@
    "idea": 0.0,
    "other": 0.09
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "e0ad81c7f79dcfb6": {
   "ai": 0.08,
@@ -43194,7 +42333,7 @@
    "idea": 0.08,
    "other": 0.16
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "5b957e6b9215ca26": {
   "ai": 0.1,
@@ -43215,7 +42354,7 @@
    "idea": 0.0,
    "other": 0.21
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "d81b9f917480447c": {
   "ai": 0.14,
@@ -43236,7 +42375,7 @@
    "idea": 0.03,
    "other": 0.03
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "a6d68f6375e8acbc": {
   "ai": 0.07,
@@ -43299,7 +42438,7 @@
    "idea": 0.0,
    "other": 0.52
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "67fda590ea5946b9": {
   "ai": 0.04,
@@ -43320,7 +42459,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "43ec1a7f54f11956": {
   "ai": 0.03,
@@ -43341,7 +42480,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "5b5ca6cc98ace8ec": {
   "ai": 0.17,
@@ -43362,7 +42501,7 @@
    "idea": 0.06,
    "other": 0.17
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "9efc1c51b1a9b5af": {
   "ai": 0.05,
@@ -43404,7 +42543,7 @@
    "idea": 0.02,
    "other": 0.23
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "1e4558f1a5eb8d41": {
   "ai": 0.3,
@@ -43425,7 +42564,7 @@
    "idea": 0.05,
    "other": 0.3
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "8fa2fec6cc536371": {
   "ai": 0.09,
@@ -43509,7 +42648,7 @@
    "idea": 0.26,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "1be42871678efa82": {
   "ai": 0.04,
@@ -43593,7 +42732,7 @@
    "idea": 0.0,
    "other": 0.14
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "dfc39897322866d6": {
   "ai": 0.18,
@@ -43635,7 +42774,7 @@
    "idea": 0.0,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "6b7ea9707586280a": {
   "ai": 0.04,
@@ -43698,7 +42837,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "9e151170ee7be051": {
   "ai": 0.04,
@@ -43719,7 +42858,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "4d1c2cfbd3ef623c": {
   "ai": 0.06,
@@ -43761,7 +42900,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "a3e70760838edae3": {
   "ai": 0.11,
@@ -43803,7 +42942,7 @@
    "idea": 0.0,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "1254f9c26ec0c707": {
   "ai": 0.04,
@@ -43845,7 +42984,7 @@
    "idea": 0.02,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "dc16a047fe339028": {
   "ai": 0.06,
@@ -43866,7 +43005,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "ae64b59087cc0b92": {
   "ai": 0.12,
@@ -43908,7 +43047,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "b24d68ba746daf7f": {
   "ai": 0.05,
@@ -43929,7 +43068,7 @@
    "idea": 0.65,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "b09d7e69e2dcc652": {
   "ai": 0.04,
@@ -43950,7 +43089,7 @@
    "idea": 0.0,
    "other": 0.11
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "3179860f8d2e2c74": {
   "ai": 0.04,
@@ -43971,7 +43110,7 @@
    "idea": 0.0,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "6a9b59a2a0436bc3": {
   "ai": 0.12,
@@ -43992,7 +43131,7 @@
    "idea": 0.0,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "c22a1d4f9b555310": {
   "ai": 0.03,
@@ -44034,7 +43173,7 @@
    "idea": 0.0,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "89b75a0c5e9ca691": {
   "ai": 0.04,
@@ -44055,7 +43194,7 @@
    "idea": 0.0,
    "other": 0.06
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "6cbd2558b4394b14": {
   "ai": 0.04,
@@ -44076,7 +43215,7 @@
    "idea": 0.0,
    "other": 0.18
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "104b527f352a611a": {
   "ai": 0.07,
@@ -44097,7 +43236,7 @@
    "idea": 0.0,
    "other": 0.13
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "a90b9c7ccf9d2123": {
   "ai": 0.07,
@@ -44118,7 +43257,7 @@
    "idea": 0.0,
    "other": 0.21
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "263cb04ce920b98b": {
   "ai": 0.04,
@@ -44139,7 +43278,7 @@
    "idea": 0.0,
    "other": 0.06
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "6462189bf203af74": {
   "ai": 0.05,
@@ -44160,7 +43299,7 @@
    "idea": 0.0,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "3728cb682745404b": {
   "ai": 0.03,
@@ -44181,7 +43320,7 @@
    "idea": 0.0,
    "other": 0.11
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "e1e2398a2efbe9c3": {
   "ai": 0.08,
@@ -44202,7 +43341,7 @@
    "idea": 0.0,
    "other": 0.1
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "48bf8421058fdb36": {
   "ai": 0.04,
@@ -44223,7 +43362,7 @@
    "idea": 0.0,
    "other": 0.09
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "01f7161f8d664903": {
   "ai": 0.05,
@@ -44244,7 +43383,7 @@
    "idea": 0.0,
    "other": 0.17
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "f23c9934aaa2323a": {
   "ai": 0.05,
@@ -44265,7 +43404,7 @@
    "idea": 0.0,
    "other": 0.03
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "504a06c167323245": {
   "ai": 0.05,
@@ -44286,7 +43425,7 @@
    "idea": 0.0,
    "other": 0.04
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "68a650026cb8510a": {
   "ai": 0.02,
@@ -44307,7 +43446,7 @@
    "idea": 0.0,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "82b0c207789a00a3": {
   "ai": 0.14,
@@ -44349,7 +43488,7 @@
    "idea": 0.02,
    "other": 0.56
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "f02afd3714128f1c": {
   "ai": 0.03,
@@ -44391,7 +43530,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "a5e9fd957cc5e173": {
   "ai": 0.03,
@@ -44412,7 +43551,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "bbb1ffbed9df0e88": {
   "ai": 0.93,
@@ -44433,7 +43572,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "5e1dfe64784ed565": {
   "ai": 0.07,
@@ -44454,7 +43593,7 @@
    "idea": 0.02,
    "other": 0.34
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "8fc298f9f05a642f": {
   "ai": 0.05,
@@ -44475,7 +43614,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "eafe5058dd337c65": {
   "ai": 0.1,
@@ -44496,7 +43635,7 @@
    "idea": 0.01,
    "other": 0.09
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "18b8ff2e71cb54e0": {
   "ai": 0.04,
@@ -44517,7 +43656,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "9d969303220ac3c7": {
   "ai": 0.95,
@@ -44538,7 +43677,7 @@
    "idea": 0.03,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "2607da9c46946046": {
   "ai": 0.02,
@@ -44559,7 +43698,7 @@
    "idea": 0.0,
    "other": 0.04
   },
-  "seen": "2026-12-19"
+  "seen": "2026-12-22"
  },
  "aaa5839ea0794783": {
   "ai": 0.11,
@@ -44601,7 +43740,7 @@
    "idea": 0.0,
    "other": 0.68
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "d9e5710e1aa8ae2e": {
   "ai": 0.18,
@@ -44622,7 +43761,7 @@
    "idea": 0.01,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "cacb0c6372a0deea": {
   "ai": 0.07,
@@ -44643,7 +43782,7 @@
    "idea": 0.19,
    "other": 0.17
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "786c52f851349f29": {
   "ai": 0.94,
@@ -44664,7 +43803,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "27557320ad1aac33": {
   "ai": 0.06,
@@ -44685,7 +43824,7 @@
    "idea": 0.07,
    "other": 0.03
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "476bb898a3faf08a": {
   "ai": 0.07,
@@ -44706,7 +43845,7 @@
    "idea": 0.97,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "54b00e419e03ded1": {
   "ai": 0.05,
@@ -44727,7 +43866,7 @@
    "idea": 0.02,
    "other": 0.09
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "fdc4d87d30bd2e97": {
   "ai": 0.1,
@@ -44748,7 +43887,7 @@
    "idea": 0.01,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "cc35870adf9cdbc6": {
   "ai": 0.98,
@@ -44769,7 +43908,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "a69333e2026417ee": {
   "ai": 0.99,
@@ -44790,7 +43929,7 @@
    "idea": 0.02,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "d3d0a2508c281da9": {
   "ai": 0.99,
@@ -44811,7 +43950,7 @@
    "idea": 0.02,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "7a81cf5282f857cc": {
   "ai": 0.98,
@@ -44832,7 +43971,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "5f4c9c211197097e": {
   "ai": 0.98,
@@ -44895,7 +44034,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "bfc9529fd1e2cc07": {
   "ai": 0.13,
@@ -44937,7 +44076,7 @@
    "idea": 0.02,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "2f80396f3d8f5bad": {
   "ai": 0.05,
@@ -44958,7 +44097,7 @@
    "idea": 0.0,
    "other": 0.68
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "d799d8324c506d2b": {
   "ai": 0.06,
@@ -44979,7 +44118,7 @@
    "idea": 0.0,
    "other": 0.77
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "66161905327abf8f": {
   "ai": 0.07,
@@ -45000,7 +44139,7 @@
    "idea": 0.0,
    "other": 0.13
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "69babdc763f8e70a": {
   "ai": 0.18,
@@ -45021,7 +44160,7 @@
    "idea": 0.03,
    "other": 0.09
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "59e7262faf41c5c3": {
   "ai": 0.21,
@@ -45042,7 +44181,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "1ea3be0cf1e21d18": {
   "ai": 0.05,
@@ -45084,7 +44223,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "af1a618895ea56b5": {
   "ai": 0.22,
@@ -45189,7 +44328,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "1cd092a175441e8e": {
   "ai": 0.97,
@@ -45210,7 +44349,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "d851191907b7af8b": {
   "ai": 0.98,
@@ -45231,7 +44370,7 @@
    "idea": 0.01,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "4fe5d1b5cb229a2d": {
   "ai": 0.98,
@@ -45252,7 +44391,7 @@
    "idea": 0.01,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "994c3c7a5a9635bb": {
   "ai": 0.99,
@@ -45273,7 +44412,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "25198f9d85843295": {
   "ai": 0.06,
@@ -45294,7 +44433,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "e0c463f2b8ec523e": {
   "ai": 0.22,
@@ -45315,7 +44454,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "54099463b1a5e453": {
   "ai": 0.12,
@@ -45336,7 +44475,7 @@
    "idea": 0.0,
    "other": 0.07
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "59d704fda86e807c": {
   "ai": 0.2,
@@ -45357,7 +44496,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "a6d093038eb1a311": {
   "ai": 0.09,
@@ -45378,7 +44517,7 @@
    "idea": 0.0,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "35851194bac4fc32": {
   "ai": 0.15,
@@ -45399,7 +44538,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "7c5287e9d55566dd": {
   "ai": 0.05,
@@ -45420,7 +44559,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "a9121d10c8aa0833": {
   "ai": 0.07,
@@ -45441,7 +44580,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "deaf38a225572180": {
   "ai": 0.06,
@@ -45462,7 +44601,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "e8cbded57fe19b12": {
   "ai": 0.05,
@@ -45483,7 +44622,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "d551def8ee38305a": {
   "ai": 0.08,
@@ -45504,7 +44643,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "793a383ec4d3efe4": {
   "ai": 0.12,
@@ -45525,7 +44664,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "ecb8efb499b4d33a": {
   "ai": 0.06,
@@ -45546,7 +44685,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "9b5d15882e0e4c88": {
   "ai": 0.81,
@@ -45567,7 +44706,7 @@
    "idea": 0.0,
    "other": 0.05
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "180f7742ef85cb8b": {
   "ai": 0.05,
@@ -45588,7 +44727,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "4a94b394baad6f2b": {
   "ai": 0.11,
@@ -45609,7 +44748,7 @@
    "idea": 0.0,
    "other": 0.31
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "f25b32d6570460ca": {
   "ai": 0.14,
@@ -45630,7 +44769,7 @@
    "idea": 0.0,
    "other": 0.04
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "5b975cd5da5050dc": {
   "ai": 0.06,
@@ -45651,7 +44790,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "7769c8d37067a2b1": {
   "ai": 0.08,
@@ -45672,7 +44811,7 @@
    "idea": 0.0,
    "other": 0.09
   },
-  "seen": "2026-12-17"
+  "seen": "2026-12-22"
  },
  "ca75f36fc66ba6d0": {
   "ai": 0.94,
@@ -45714,7 +44853,7 @@
    "idea": 0.0,
    "other": 0.1
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "65bceb1ff0755d63": {
   "ai": 0.03,
@@ -45735,7 +44874,7 @@
    "idea": 0.0,
    "other": 0.36
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "6d319a91755f2afa": {
   "ai": 0.46,
@@ -45756,7 +44895,7 @@
    "idea": 0.0,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "1d0e48370011000a": {
   "ai": 0.04,
@@ -45777,7 +44916,7 @@
    "idea": 0.0,
    "other": 0.18
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "4843bdd8cd813aa0": {
   "ai": 0.04,
@@ -45798,7 +44937,7 @@
    "idea": 0.0,
    "other": 0.03
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "651e2c9575fe230c": {
   "ai": 0.1,
@@ -45819,7 +44958,7 @@
    "idea": 0.01,
    "other": 0.04
   },
-  "seen": "2026-12-17"
+  "seen": "2026-12-22"
  },
  "714a645cb6a73be0": {
   "ai": 0.22,
@@ -45840,7 +44979,7 @@
    "idea": 0.0,
    "other": 0.2
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "81d2f686ab953b88": {
   "ai": 0.04,
@@ -45861,7 +45000,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "efeb5746ad172004": {
   "ai": 0.15,
@@ -45882,7 +45021,7 @@
    "idea": 0.0,
    "other": 0.03
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "6d0f4423c59a1d26": {
   "ai": 0.05,
@@ -45903,7 +45042,7 @@
    "idea": 0.0,
    "other": 0.18
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "3d603f3cc0fc2e56": {
   "ai": 0.05,
@@ -47394,7 +46533,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "1a029b1025fef7ec": {
   "ai": 0.03,
@@ -47415,7 +46554,7 @@
    "idea": 0.01,
    "other": 0.06
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "46731c6447f07d1e": {
   "ai": 0.13,
@@ -47436,7 +46575,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "bdc02c6c5d13c510": {
   "ai": 0.06,
@@ -47457,7 +46596,7 @@
    "idea": 0.0,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "6906ccfc4f41fd7b": {
   "ai": 0.05,
@@ -47478,7 +46617,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "0421aa0e5db132ba": {
   "ai": 0.06,
@@ -47499,7 +46638,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "5879b542c2c401d4": {
   "ai": 0.96,
@@ -47520,7 +46659,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "fc56a01dc6223841": {
   "ai": 0.04,
@@ -47667,7 +46806,7 @@
    "idea": 0.04,
    "other": 0.13
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "5d46b56551af98fb": {
   "ai": 0.92,
@@ -47688,7 +46827,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "8860b0ff9baf0222": {
   "ai": 0.09,
@@ -47709,7 +46848,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-18"
+  "seen": "2026-12-22"
  },
  "b30e9cbb2ed40c7d": {
   "ai": 0.03,
@@ -47730,7 +46869,7 @@
    "idea": 0.02,
    "other": 0.08
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "c64f7d54a301e274": {
   "ai": 0.05,
@@ -47751,7 +46890,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "a4ba9f9b744837f1": {
   "ai": 0.06,
@@ -47772,7 +46911,7 @@
    "idea": 0.0,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "3c15c931340fb4ab": {
   "ai": 0.12,
@@ -47793,7 +46932,7 @@
    "idea": 0.04,
    "other": 0.14
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "fb66be8a6dbc5717": {
   "ai": 0.27,
@@ -47814,7 +46953,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "8b68e77702d57409": {
   "ai": 0.03,
@@ -47835,7 +46974,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "b2628f6ce788747b": {
   "ai": 0.09,
@@ -47856,7 +46995,7 @@
    "idea": 0.01,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "25ef2b4ad507ece3": {
   "ai": 0.04,
@@ -47877,7 +47016,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "2110f131b0ad939c": {
   "ai": 0.47,
@@ -47898,7 +47037,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "08190c301322366c": {
   "ai": 0.32,
@@ -47919,7 +47058,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "4cedee87210aaac6": {
   "ai": 0.05,
@@ -47940,7 +47079,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "e7a88ba27669a49f": {
   "ai": 0.07,
@@ -47961,7 +47100,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "3088d8c7852cc4ce": {
   "ai": 0.06,
@@ -47982,7 +47121,7 @@
    "idea": 0.01,
    "other": 0.62
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "b26c560efed38016": {
   "ai": 0.02,
@@ -48024,7 +47163,7 @@
    "idea": 0.01,
    "other": 0.18
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "30b2527389e8a276": {
   "ai": 0.03,
@@ -48045,7 +47184,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "324ecf04daa0ea23": {
   "ai": 0.15,
@@ -48066,7 +47205,7 @@
    "idea": 0.0,
    "other": 0.17
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "4c29615977110c1b": {
   "ai": 0.89,
@@ -48087,7 +47226,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "49deda17a49625aa": {
   "ai": 0.94,
@@ -48108,7 +47247,7 @@
    "idea": 0.01,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "65f5ce1a785b6f08": {
   "ai": 0.07,
@@ -48129,7 +47268,7 @@
    "idea": 0.01,
    "other": 0.09
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "8111beefc87ba7ff": {
   "ai": 0.97,
@@ -48150,7 +47289,7 @@
    "idea": 0.01,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "d7485aaa3e42358e": {
   "ai": 0.15,
@@ -48192,7 +47331,7 @@
    "idea": 0.07,
    "other": 0.09
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "0395f7b37f5ab0b2": {
   "ai": 0.02,
@@ -48234,7 +47373,7 @@
    "idea": 0.0,
    "other": 0.13
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "6938e86737da4a33": {
   "ai": 0.18,
@@ -48255,7 +47394,7 @@
    "idea": 0.02,
    "other": 0.33
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "af1f6047aa487270": {
   "ai": 0.11,
@@ -48276,7 +47415,7 @@
    "idea": 0.0,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "576f533d868344c3": {
   "ai": 0.03,
@@ -48297,7 +47436,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "edba4303137669a2": {
   "ai": 0.04,
@@ -48318,7 +47457,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "ac7b25462294111e": {
   "ai": 0.07,
@@ -48339,7 +47478,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "1d51b26555747ef1": {
   "ai": 0.04,
@@ -48360,7 +47499,7 @@
    "idea": 0.0,
    "other": 0.14
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "cea196ababf2cd9c": {
   "ai": 0.18,
@@ -48549,7 +47688,7 @@
    "idea": 0.05,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "ccdb1c1140624759": {
   "ai": 0.18,
@@ -48570,7 +47709,7 @@
    "idea": 0.01,
    "other": 0.1
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "abfb1fc7364a5202": {
   "ai": 0.13,
@@ -48591,7 +47730,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "483b3cc2e29247e5": {
   "ai": 0.95,
@@ -48612,7 +47751,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "631b46bff1c1367b": {
   "ai": 0.95,
@@ -48633,7 +47772,7 @@
    "idea": 0.01,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "b5da1af928706568": {
   "ai": 0.04,
@@ -48738,7 +47877,7 @@
    "idea": 0.11,
    "other": 0.22
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "935243dfa07b203c": {
   "ai": 0.09,
@@ -48759,7 +47898,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "a0033bbf9be18641": {
   "ai": 0.98,
@@ -48801,7 +47940,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "dd8d59e0c8cddd69": {
   "ai": 0.07,
@@ -48822,7 +47961,7 @@
    "idea": 0.96,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "53819ca25cfc4839": {
   "ai": 0.97,
@@ -48843,7 +47982,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "2e381d8e658f65a3": {
   "ai": 0.03,
@@ -48864,7 +48003,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "0f52d5087c28ebf0": {
   "ai": 0.03,
@@ -48885,7 +48024,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "ece30afad7ef3902": {
   "ai": 0.04,
@@ -48906,7 +48045,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "01438794f596e936": {
   "ai": 0.03,
@@ -48948,7 +48087,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "33478962f530c700": {
   "ai": 0.97,
@@ -48969,7 +48108,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "33f266f06a379eda": {
   "ai": 0.03,
@@ -48990,7 +48129,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "9493d16e533df2bd": {
   "ai": 0.95,
@@ -49011,7 +48150,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "515056b930e10b9b": {
   "ai": 0.03,
@@ -49032,7 +48171,7 @@
    "idea": 0.0,
    "other": 0.85
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "52b6a675e228e261": {
   "ai": 0.03,
@@ -49053,7 +48192,7 @@
    "idea": 0.0,
    "other": 0.92
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "01de4a4b3eb161f9": {
   "ai": 0.02,
@@ -49074,7 +48213,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "b03a2ad57e10abda": {
   "ai": 0.04,
@@ -49095,7 +48234,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "4cf0a60426a1c501": {
   "ai": 0.92,
@@ -49116,7 +48255,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "92ef823c161d8343": {
   "ai": 0.05,
@@ -49137,7 +48276,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "bbcb257fd84f5aa1": {
   "ai": 0.04,
@@ -49158,7 +48297,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "157eab5752a41d32": {
   "ai": 0.15,
@@ -49179,7 +48318,7 @@
    "idea": 0.02,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "455f2e57969f5d99": {
   "ai": 0.97,
@@ -49200,7 +48339,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "6ab1269d131c40e7": {
   "ai": 0.19,
@@ -49221,7 +48360,7 @@
    "idea": 0.09,
    "other": 0.06
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "1b82db46a59d6d01": {
   "ai": 0.09,
@@ -49242,7 +48381,7 @@
    "idea": 0.06,
    "other": 0.3
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "7291995ea003784a": {
   "ai": 0.13,
@@ -49263,7 +48402,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "5303a3327d967fd6": {
   "ai": 0.96,
@@ -49305,7 +48444,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "227b2ded9c176bea": {
   "ai": 0.97,
@@ -49326,7 +48465,7 @@
    "idea": 0.91,
    "other": 0.0
   },
-  "seen": "2026-12-19"
+  "seen": "2026-12-22"
  },
  "97da6e2b254b9642": {
   "ai": 0.07,
@@ -49347,7 +48486,7 @@
    "idea": 0.01,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "4d75f3c9feeba229": {
   "ai": 0.02,
@@ -49368,7 +48507,7 @@
    "idea": 0.0,
    "other": 0.88
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "8a3bd2bfa4054815": {
   "ai": 0.08,
@@ -49389,7 +48528,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "b72f95d8fa7713b9": {
   "ai": 0.1,
@@ -49431,7 +48570,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "e4b051925e2fa7c2": {
   "ai": 0.22,
@@ -49452,7 +48591,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "35caf3b34de46fd4": {
   "ai": 0.98,
@@ -49473,7 +48612,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "2fe5c5572ea3fac3": {
   "ai": 0.19,
@@ -49515,7 +48654,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "a870ab5a7f3eca79": {
   "ai": 0.04,
@@ -49536,7 +48675,7 @@
    "idea": 0.0,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "81c56f783c7ae4ce": {
   "ai": 0.11,
@@ -49557,7 +48696,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "e5c08ea1be0d553d": {
   "ai": 0.07,
@@ -49578,7 +48717,7 @@
    "idea": 0.0,
    "other": 0.2
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "19250bdf3c2e626d": {
   "ai": 0.07,
@@ -49599,7 +48738,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "0aeeb6bba463f7de": {
   "ai": 0.12,
@@ -49620,7 +48759,7 @@
    "idea": 0.0,
    "other": 0.09
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "a5e04ba093de32cf": {
   "ai": 0.13,
@@ -49641,7 +48780,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "54309c5e3f2763cc": {
   "ai": 0.04,
@@ -49662,7 +48801,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "7d5208ae05b892e9": {
   "ai": 0.86,
@@ -49683,7 +48822,7 @@
    "idea": 0.01,
    "other": 0.13
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "891dd6e27f89f3dc": {
   "ai": 0.98,
@@ -49704,7 +48843,7 @@
    "idea": 0.03,
    "other": 0.02
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "1db174aaf68160a7": {
   "ai": 0.08,
@@ -49725,7 +48864,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "6b22fec82b4e3ba4": {
   "ai": 0.04,
@@ -49746,7 +48885,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "0e14aa1fed26466f": {
   "ai": 0.03,
@@ -49767,7 +48906,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "1186e85658ae4983": {
   "ai": 0.04,
@@ -49788,7 +48927,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "774782e45a269a4f": {
   "ai": 0.95,
@@ -49830,7 +48969,7 @@
    "idea": 0.0,
    "other": 0.2
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "bde16e07158ca450": {
   "ai": 0.02,
@@ -49851,7 +48990,7 @@
    "idea": 0.0,
    "other": 0.92
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "23be3c2295e3554a": {
   "ai": 0.8,
@@ -49872,7 +49011,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "00e1e2686e4757d6": {
   "ai": 0.02,
@@ -49893,7 +49032,7 @@
    "idea": 0.0,
    "other": 0.07
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "e6e1203933fd651f": {
   "ai": 0.02,
@@ -49914,7 +49053,7 @@
    "idea": 0.0,
    "other": 0.9
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "1048766e5333ef91": {
   "ai": 0.09,
@@ -49935,7 +49074,7 @@
    "idea": 0.0,
    "other": 0.0
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "08b31ec417f1ba8f": {
   "ai": 0.04,
@@ -49956,7 +49095,7 @@
    "idea": 0.0,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
  },
  "61514689593cec92": {
   "ai": 0.07,
@@ -49977,6 +49116,804 @@
    "idea": 0.0,
    "other": 0.01
   },
-  "seen": "2026-12-21"
+  "seen": "2026-12-22"
+ },
+ "af453cf889e9932a": {
+  "ai": 0.05,
+  "contest": 0.76,
+  "category": "social",
+  "categoryConf": 0.63,
+  "categoryProbs": {
+   "hackathon": 0.01,
+   "funding": 0.0,
+   "social": 0.66,
+   "startup": 0.0,
+   "tourism": 0.0,
+   "academic": 0.0,
+   "data": 0.0,
+   "creative": 0.05,
+   "youth": 0.0,
+   "dev": 0.0,
+   "idea": 0.28,
+   "other": 0.0
+  },
+  "seen": "2026-12-22"
+ },
+ "80b98154c5803de1": {
+  "ai": 0.02,
+  "contest": 0.46,
+  "category": "creative",
+  "categoryConf": 0.44,
+  "categoryProbs": {
+   "hackathon": 0.0,
+   "funding": 0.0,
+   "social": 0.0,
+   "startup": 0.0,
+   "tourism": 0.27,
+   "academic": 0.0,
+   "data": 0.0,
+   "creative": 0.49,
+   "youth": 0.0,
+   "dev": 0.0,
+   "idea": 0.0,
+   "other": 0.24
+  },
+  "seen": "2026-12-22"
+ },
+ "22bac4b534472b15": {
+  "ai": 0.07,
+  "contest": 0.82,
+  "category": "idea",
+  "categoryConf": 0.91,
+  "categoryProbs": {
+   "hackathon": 0.0,
+   "funding": 0.0,
+   "social": 0.0,
+   "startup": 0.0,
+   "tourism": 0.05,
+   "academic": 0.0,
+   "data": 0.0,
+   "creative": 0.03,
+   "youth": 0.0,
+   "dev": 0.0,
+   "idea": 0.92,
+   "other": 0.0
+  },
+  "seen": "2026-12-22"
+ },
+ "10341f3dce70387a": {
+  "ai": 0.03,
+  "contest": 0.85,
+  "category": "creative",
+  "categoryConf": 0.98,
+  "categoryProbs": {
+   "hackathon": 0.0,
+   "funding": 0.0,
+   "social": 0.0,
+   "startup": 0.0,
+   "tourism": 0.02,
+   "academic": 0.0,
+   "data": 0.0,
+   "creative": 0.98,
+   "youth": 0.0,
+   "dev": 0.0,
+   "idea": 0.0,
+   "other": 0.0
+  },
+  "seen": "2026-12-22"
+ },
+ "dd61ac18e05843f8": {
+  "ai": 0.02,
+  "contest": 0.81,
+  "category": "youth",
+  "categoryConf": 0.72,
+  "categoryProbs": {
+   "hackathon": 0.0,
+   "funding": 0.0,
+   "social": 0.0,
+   "startup": 0.0,
+   "tourism": 0.01,
+   "academic": 0.0,
+   "data": 0.0,
+   "creative": 0.25,
+   "youth": 0.74,
+   "dev": 0.0,
+   "idea": 0.0,
+   "other": 0.0
+  },
+  "seen": "2026-12-22"
+ },
+ "3fd2d1491f9d2c72": {
+  "ai": 0.06,
+  "contest": 0.75,
+  "category": "social",
+  "categoryConf": 0.5,
+  "categoryProbs": {
+   "hackathon": 0.02,
+   "funding": 0.03,
+   "social": 0.54,
+   "startup": 0.0,
+   "tourism": 0.0,
+   "academic": 0.0,
+   "data": 0.0,
+   "creative": 0.0,
+   "youth": 0.0,
+   "dev": 0.0,
+   "idea": 0.4,
+   "other": 0.01
+  },
+  "seen": "2026-12-22"
+ },
+ "430c3ddbcbaeb1c9": {
+  "ai": 0.95,
+  "contest": 0.8,
+  "category": "creative",
+  "categoryConf": 0.97,
+  "categoryProbs": {
+   "hackathon": 0.0,
+   "funding": 0.0,
+   "social": 0.0,
+   "startup": 0.0,
+   "tourism": 0.03,
+   "academic": 0.0,
+   "data": 0.0,
+   "creative": 0.97,
+   "youth": 0.0,
+   "dev": 0.0,
+   "idea": 0.0,
+   "other": 0.0
+  },
+  "seen": "2026-12-22"
+ },
+ "99511894714b613e": {
+  "ai": 0.22,
+  "contest": 0.28,
+  "category": "dev",
+  "categoryConf": 0.28,
+  "categoryProbs": {
+   "hackathon": 0.21,
+   "funding": 0.01,
+   "social": 0.08,
+   "startup": 0.06,
+   "tourism": 0.02,
+   "academic": 0.01,
+   "data": 0.03,
+   "creative": 0.04,
+   "youth": 0.01,
+   "dev": 0.34,
+   "idea": 0.02,
+   "other": 0.17
+  },
+  "seen": "2026-12-22"
+ },
+ "2eb8ea1dacda947f": {
+  "ai": 0.03,
+  "contest": 0.82,
+  "category": "creative",
+  "categoryConf": 0.81,
+  "categoryProbs": {
+   "hackathon": 0.0,
+   "funding": 0.0,
+   "social": 0.01,
+   "startup": 0.0,
+   "tourism": 0.0,
+   "academic": 0.0,
+   "data": 0.0,
+   "creative": 0.83,
+   "youth": 0.0,
+   "dev": 0.0,
+   "idea": 0.11,
+   "other": 0.05
+  },
+  "seen": "2026-12-22"
+ },
+ "8ff1acbce59bde78": {
+  "ai": 0.13,
+  "contest": 0.87,
+  "category": "youth",
+  "categoryConf": 0.72,
+  "categoryProbs": {
+   "hackathon": 0.0,
+   "funding": 0.0,
+   "social": 0.0,
+   "startup": 0.0,
+   "tourism": 0.0,
+   "academic": 0.03,
+   "data": 0.0,
+   "creative": 0.14,
+   "youth": 0.74,
+   "dev": 0.03,
+   "idea": 0.05,
+   "other": 0.01
+  },
+  "seen": "2026-12-22"
+ },
+ "890bdc30e3d8dcb5": {
+  "ai": 0.96,
+  "contest": 0.73,
+  "category": "creative",
+  "categoryConf": 1.0,
+  "categoryProbs": {
+   "hackathon": 0.0,
+   "funding": 0.0,
+   "social": 0.0,
+   "startup": 0.0,
+   "tourism": 0.0,
+   "academic": 0.0,
+   "data": 0.0,
+   "creative": 1.0,
+   "youth": 0.0,
+   "dev": 0.0,
+   "idea": 0.0,
+   "other": 0.0
+  },
+  "seen": "2026-12-22"
+ },
+ "9ab0ac6a66e9c213": {
+  "ai": 0.05,
+  "contest": 0.85,
+  "category": "creative",
+  "categoryConf": 1.0,
+  "categoryProbs": {
+   "hackathon": 0.0,
+   "funding": 0.0,
+   "social": 0.0,
+   "startup": 0.0,
+   "tourism": 0.0,
+   "academic": 0.0,
+   "data": 0.0,
+   "creative": 1.0,
+   "youth": 0.0,
+   "dev": 0.0,
+   "idea": 0.0,
+   "other": 0.0
+  },
+  "seen": "2026-12-22"
+ },
+ "bb0fcfb29e9fb591": {
+  "ai": 0.97,
+  "contest": 0.85,
+  "category": "creative",
+  "categoryConf": 1.0,
+  "categoryProbs": {
+   "hackathon": 0.0,
+   "funding": 0.0,
+   "social": 0.0,
+   "startup": 0.0,
+   "tourism": 0.0,
+   "academic": 0.0,
+   "data": 0.0,
+   "creative": 1.0,
+   "youth": 0.0,
+   "dev": 0.0,
+   "idea": 0.0,
+   "other": 0.0
+  },
+  "seen": "2026-12-22"
+ },
+ "91f956778b753251": {
+  "ai": 0.14,
+  "contest": 0.41,
+  "category": "other",
+  "categoryConf": 0.26,
+  "categoryProbs": {
+   "hackathon": 0.04,
+   "funding": 0.19,
+   "social": 0.02,
+   "startup": 0.11,
+   "tourism": 0.0,
+   "academic": 0.01,
+   "data": 0.01,
+   "creative": 0.0,
+   "youth": 0.2,
+   "dev": 0.02,
+   "idea": 0.08,
+   "other": 0.32
+  },
+  "seen": "2026-12-22"
+ },
+ "f48dc9d21d43b14c": {
+  "ai": 0.12,
+  "contest": 0.67,
+  "category": "dev",
+  "categoryConf": 0.92,
+  "categoryProbs": {
+   "hackathon": 0.05,
+   "funding": 0.0,
+   "social": 0.0,
+   "startup": 0.0,
+   "tourism": 0.0,
+   "academic": 0.0,
+   "data": 0.0,
+   "creative": 0.02,
+   "youth": 0.0,
+   "dev": 0.93,
+   "idea": 0.0,
+   "other": 0.0
+  },
+  "seen": "2026-12-22"
+ },
+ "73626a6ca2999ea9": {
+  "ai": 0.11,
+  "contest": 0.3,
+  "category": "dev",
+  "categoryConf": 0.25,
+  "categoryProbs": {
+   "hackathon": 0.05,
+   "funding": 0.1,
+   "social": 0.01,
+   "startup": 0.16,
+   "tourism": 0.0,
+   "academic": 0.01,
+   "data": 0.01,
+   "creative": 0.11,
+   "youth": 0.01,
+   "dev": 0.31,
+   "idea": 0.01,
+   "other": 0.22
+  },
+  "seen": "2026-12-22"
+ },
+ "dd7b97d92e47f911": {
+  "ai": 0.03,
+  "contest": 0.21,
+  "category": "idea",
+  "categoryConf": 0.24,
+  "categoryProbs": {
+   "hackathon": 0.01,
+   "funding": 0.27,
+   "social": 0.11,
+   "startup": 0.0,
+   "tourism": 0.03,
+   "academic": 0.0,
+   "data": 0.01,
+   "creative": 0.05,
+   "youth": 0.06,
+   "dev": 0.0,
+   "idea": 0.3,
+   "other": 0.16
+  },
+  "seen": "2026-12-22"
+ },
+ "f0ef6715a645a45e": {
+  "ai": 0.1,
+  "contest": 0.07,
+  "category": "other",
+  "categoryConf": 0.73,
+  "categoryProbs": {
+   "hackathon": 0.02,
+   "funding": 0.02,
+   "social": 0.03,
+   "startup": 0.07,
+   "tourism": 0.0,
+   "academic": 0.0,
+   "data": 0.01,
+   "creative": 0.01,
+   "youth": 0.04,
+   "dev": 0.04,
+   "idea": 0.01,
+   "other": 0.75
+  },
+  "seen": "2026-12-22"
+ },
+ "48fce64b02de030f": {
+  "ai": 0.05,
+  "contest": 0.34,
+  "category": "other",
+  "categoryConf": 0.69,
+  "categoryProbs": {
+   "hackathon": 0.0,
+   "funding": 0.0,
+   "social": 0.07,
+   "startup": 0.0,
+   "tourism": 0.0,
+   "academic": 0.1,
+   "data": 0.0,
+   "creative": 0.04,
+   "youth": 0.03,
+   "dev": 0.0,
+   "idea": 0.04,
+   "other": 0.72
+  },
+  "seen": "2026-12-22"
+ },
+ "f6ff88a74f206adf": {
+  "ai": 0.02,
+  "contest": 0.18,
+  "category": "other",
+  "categoryConf": 0.47,
+  "categoryProbs": {
+   "hackathon": 0.0,
+   "funding": 0.0,
+   "social": 0.0,
+   "startup": 0.0,
+   "tourism": 0.0,
+   "academic": 0.0,
+   "data": 0.0,
+   "creative": 0.49,
+   "youth": 0.0,
+   "dev": 0.0,
+   "idea": 0.0,
+   "other": 0.51
+  },
+  "seen": "2026-12-22"
+ },
+ "48a6186a6937f2a0": {
+  "ai": 0.02,
+  "contest": 0.49,
+  "category": "creative",
+  "categoryConf": 0.97,
+  "categoryProbs": {
+   "hackathon": 0.0,
+   "funding": 0.0,
+   "social": 0.0,
+   "startup": 0.0,
+   "tourism": 0.0,
+   "academic": 0.0,
+   "data": 0.0,
+   "creative": 0.97,
+   "youth": 0.0,
+   "dev": 0.0,
+   "idea": 0.0,
+   "other": 0.03
+  },
+  "seen": "2026-12-22"
+ },
+ "0a04b170b15ebd16": {
+  "ai": 0.04,
+  "contest": 0.19,
+  "category": "creative",
+  "categoryConf": 0.74,
+  "categoryProbs": {
+   "hackathon": 0.0,
+   "funding": 0.0,
+   "social": 0.0,
+   "startup": 0.0,
+   "tourism": 0.0,
+   "academic": 0.0,
+   "data": 0.0,
+   "creative": 0.76,
+   "youth": 0.0,
+   "dev": 0.0,
+   "idea": 0.0,
+   "other": 0.24
+  },
+  "seen": "2026-12-22"
+ },
+ "7c46b90ac87a6e9b": {
+  "ai": 0.08,
+  "contest": 0.24,
+  "category": "creative",
+  "categoryConf": 0.92,
+  "categoryProbs": {
+   "hackathon": 0.04,
+   "funding": 0.0,
+   "social": 0.0,
+   "startup": 0.01,
+   "tourism": 0.0,
+   "academic": 0.0,
+   "data": 0.0,
+   "creative": 0.93,
+   "youth": 0.0,
+   "dev": 0.0,
+   "idea": 0.01,
+   "other": 0.01
+  },
+  "seen": "2026-12-22"
+ },
+ "1d14076bfdfbdb3a": {
+  "ai": 0.08,
+  "contest": 0.44,
+  "category": "youth",
+  "categoryConf": 0.72,
+  "categoryProbs": {
+   "hackathon": 0.0,
+   "funding": 0.2,
+   "social": 0.01,
+   "startup": 0.0,
+   "tourism": 0.0,
+   "academic": 0.0,
+   "data": 0.0,
+   "creative": 0.0,
+   "youth": 0.74,
+   "dev": 0.0,
+   "idea": 0.02,
+   "other": 0.03
+  },
+  "seen": "2026-12-22"
+ },
+ "45ca160e33c00735": {
+  "ai": 0.02,
+  "contest": 0.15,
+  "category": "creative",
+  "categoryConf": 0.62,
+  "categoryProbs": {
+   "hackathon": 0.0,
+   "funding": 0.01,
+   "social": 0.01,
+   "startup": 0.0,
+   "tourism": 0.0,
+   "academic": 0.0,
+   "data": 0.0,
+   "creative": 0.65,
+   "youth": 0.0,
+   "dev": 0.0,
+   "idea": 0.0,
+   "other": 0.33
+  },
+  "seen": "2026-12-22"
+ },
+ "5c5f543e668348be": {
+  "ai": 0.04,
+  "contest": 0.22,
+  "category": "other",
+  "categoryConf": 0.43,
+  "categoryProbs": {
+   "hackathon": 0.0,
+   "funding": 0.16,
+   "social": 0.0,
+   "startup": 0.02,
+   "tourism": 0.0,
+   "academic": 0.01,
+   "data": 0.0,
+   "creative": 0.01,
+   "youth": 0.32,
+   "dev": 0.0,
+   "idea": 0.0,
+   "other": 0.48
+  },
+  "seen": "2026-12-22"
+ },
+ "403bfee4cbbe23db": {
+  "ai": 0.13,
+  "contest": 0.78,
+  "category": "creative",
+  "categoryConf": 0.37,
+  "categoryProbs": {
+   "hackathon": 0.01,
+   "funding": 0.0,
+   "social": 0.0,
+   "startup": 0.0,
+   "tourism": 0.0,
+   "academic": 0.13,
+   "data": 0.0,
+   "creative": 0.42,
+   "youth": 0.38,
+   "dev": 0.02,
+   "idea": 0.02,
+   "other": 0.02
+  },
+  "seen": "2026-12-22"
+ },
+ "7ca0b50e472938d3": {
+  "ai": 0.03,
+  "contest": 0.82,
+  "category": "creative",
+  "categoryConf": 0.77,
+  "categoryProbs": {
+   "hackathon": 0.0,
+   "funding": 0.0,
+   "social": 0.01,
+   "startup": 0.0,
+   "tourism": 0.0,
+   "academic": 0.0,
+   "data": 0.0,
+   "creative": 0.79,
+   "youth": 0.0,
+   "dev": 0.0,
+   "idea": 0.16,
+   "other": 0.04
+  },
+  "seen": "2026-12-22"
+ },
+ "80e9e1b3d6f68054": {
+  "ai": 0.07,
+  "contest": 0.73,
+  "category": "idea",
+  "categoryConf": 0.88,
+  "categoryProbs": {
+   "hackathon": 0.0,
+   "funding": 0.0,
+   "social": 0.11,
+   "startup": 0.0,
+   "tourism": 0.0,
+   "academic": 0.0,
+   "data": 0.0,
+   "creative": 0.0,
+   "youth": 0.0,
+   "dev": 0.0,
+   "idea": 0.89,
+   "other": 0.0
+  },
+  "seen": "2026-12-22"
+ },
+ "2ccb65419b4190aa": {
+  "ai": 0.04,
+  "contest": 0.77,
+  "category": "creative",
+  "categoryConf": 0.98,
+  "categoryProbs": {
+   "hackathon": 0.0,
+   "funding": 0.0,
+   "social": 0.0,
+   "startup": 0.0,
+   "tourism": 0.0,
+   "academic": 0.0,
+   "data": 0.0,
+   "creative": 0.98,
+   "youth": 0.02,
+   "dev": 0.0,
+   "idea": 0.0,
+   "other": 0.0
+  },
+  "seen": "2026-12-22"
+ },
+ "e610f7ca01b63da7": {
+  "ai": 0.04,
+  "contest": 0.78,
+  "category": "creative",
+  "categoryConf": 1.0,
+  "categoryProbs": {
+   "hackathon": 0.0,
+   "funding": 0.0,
+   "social": 0.0,
+   "startup": 0.0,
+   "tourism": 0.0,
+   "academic": 0.0,
+   "data": 0.0,
+   "creative": 1.0,
+   "youth": 0.0,
+   "dev": 0.0,
+   "idea": 0.0,
+   "other": 0.0
+  },
+  "seen": "2026-12-22"
+ },
+ "a39953ef58188b65": {
+  "ai": 0.04,
+  "contest": 0.32,
+  "category": "other",
+  "categoryConf": 0.39,
+  "categoryProbs": {
+   "hackathon": 0.0,
+   "funding": 0.09,
+   "social": 0.0,
+   "startup": 0.0,
+   "tourism": 0.0,
+   "academic": 0.29,
+   "data": 0.0,
+   "creative": 0.01,
+   "youth": 0.17,
+   "dev": 0.0,
+   "idea": 0.0,
+   "other": 0.44
+  },
+  "seen": "2026-12-22"
+ },
+ "d1c341d821fc1ca6": {
+  "ai": 0.02,
+  "contest": 0.31,
+  "category": "other",
+  "categoryConf": 0.91,
+  "categoryProbs": {
+   "hackathon": 0.0,
+   "funding": 0.01,
+   "social": 0.01,
+   "startup": 0.05,
+   "tourism": 0.0,
+   "academic": 0.01,
+   "data": 0.0,
+   "creative": 0.0,
+   "youth": 0.0,
+   "dev": 0.0,
+   "idea": 0.0,
+   "other": 0.92
+  },
+  "seen": "2026-12-22"
+ },
+ "f42ab2266b982bb1": {
+  "ai": 0.03,
+  "contest": 0.28,
+  "category": "other",
+  "categoryConf": 0.68,
+  "categoryProbs": {
+   "hackathon": 0.0,
+   "funding": 0.0,
+   "social": 0.0,
+   "startup": 0.11,
+   "tourism": 0.0,
+   "academic": 0.04,
+   "data": 0.11,
+   "creative": 0.01,
+   "youth": 0.0,
+   "dev": 0.0,
+   "idea": 0.02,
+   "other": 0.71
+  },
+  "seen": "2026-12-22"
+ },
+ "88bca7a039412c65": {
+  "ai": 0.15,
+  "contest": 0.48,
+  "category": "startup",
+  "categoryConf": 0.9,
+  "categoryProbs": {
+   "hackathon": 0.07,
+   "funding": 0.0,
+   "social": 0.0,
+   "startup": 0.91,
+   "tourism": 0.0,
+   "academic": 0.0,
+   "data": 0.0,
+   "creative": 0.0,
+   "youth": 0.0,
+   "dev": 0.01,
+   "idea": 0.01,
+   "other": 0.0
+  },
+  "seen": "2026-12-22"
+ },
+ "22e8c237f1665135": {
+  "ai": 0.07,
+  "contest": 0.77,
+  "category": "funding",
+  "categoryConf": 0.84,
+  "categoryProbs": {
+   "hackathon": 0.0,
+   "funding": 0.85,
+   "social": 0.0,
+   "startup": 0.12,
+   "tourism": 0.0,
+   "academic": 0.0,
+   "data": 0.0,
+   "creative": 0.0,
+   "youth": 0.0,
+   "dev": 0.0,
+   "idea": 0.0,
+   "other": 0.03
+  },
+  "seen": "2026-12-22"
+ },
+ "73f92ff1914d5d13": {
+  "ai": 0.06,
+  "contest": 0.87,
+  "category": "funding",
+  "categoryConf": 0.93,
+  "categoryProbs": {
+   "hackathon": 0.0,
+   "funding": 0.94,
+   "social": 0.0,
+   "startup": 0.05,
+   "tourism": 0.0,
+   "academic": 0.0,
+   "data": 0.0,
+   "creative": 0.0,
+   "youth": 0.0,
+   "dev": 0.0,
+   "idea": 0.0,
+   "other": 0.01
+  },
+  "seen": "2026-12-22"
+ },
+ "989c882f4c840f1c": {
+  "ai": 0.07,
+  "contest": 0.97,
+  "category": "funding",
+  "categoryConf": 0.92,
+  "categoryProbs": {
+   "hackathon": 0.0,
+   "funding": 0.93,
+   "social": 0.0,
+   "startup": 0.07,
+   "tourism": 0.0,
+   "academic": 0.0,
+   "data": 0.0,
+   "creative": 0.0,
+   "youth": 0.0,
+   "dev": 0.0,
+   "idea": 0.0,
+   "other": 0.0
+  },
+  "seen": "2026-12-22"
  }
 }

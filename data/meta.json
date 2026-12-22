@@ -1,46 +1,46 @@
 {
- "runDate": "2026-12-21",
+ "runDate": "2026-12-22",
  "llm": true,
  "jev": true,
  "sources": {
   "씽굿": {
-   "fetched": 197,
-   "kept": 40,
-   "seconds": 922,
+   "fetched": 202,
+   "kept": 39,
+   "seconds": 225,
    "error": null,
    "skipped": null
   },
   "올콘": {
-   "fetched": 178,
+   "fetched": 176,
    "kept": 17,
-   "seconds": 14,
+   "seconds": 10,
    "error": null,
    "skipped": null
   },
   "링커리어": {
-   "fetched": 325,
+   "fetched": 337,
    "kept": 59,
-   "seconds": 15,
+   "seconds": 13,
    "error": null,
    "skipped": null
   },
   "요즘것들": {
-   "fetched": 90,
-   "kept": 22,
+   "fetched": 88,
+   "kept": 19,
    "seconds": 4,
    "error": null,
    "skipped": null
   },
   "콘테스트코리아": {
-   "fetched": 342,
+   "fetched": 360,
    "kept": 29,
-   "seconds": 522,
+   "seconds": 191,
    "error": null,
    "skipped": null
   },
   "위비티": {
-   "fetched": 231,
-   "kept": 45,
+   "fetched": 239,
+   "kept": 47,
    "seconds": 13,
    "error": null,
    "skipped": null
@@ -48,7 +48,7 @@
   "DACON": {
    "fetched": 15,
    "kept": 15,
-   "seconds": 2,
+   "seconds": 3,
    "error": null,
    "skipped": null
   },
@@ -60,38 +60,38 @@
    "skipped": null
   },
   "이벤터스": {
-   "fetched": 78,
-   "kept": 9,
+   "fetched": 131,
+   "kept": 11,
    "seconds": 28,
    "error": null,
    "skipped": null
   },
   "Dev-Event": {
-   "fetched": 17,
-   "kept": 11,
+   "fetched": 14,
+   "kept": 9,
    "seconds": 0,
    "error": null,
    "skipped": null
   },
   "K-Startup": {
-   "fetched": 24,
-   "kept": 17,
+   "fetched": 25,
+   "kept": 18,
    "seconds": 2,
    "error": null,
    "skipped": null
   },
   "스타트업레시피": {
-   "fetched": 48,
-   "kept": 31,
-   "seconds": 5,
+   "fetched": 46,
+   "kept": 32,
+   "seconds": 4,
    "error": null,
    "skipped": null
   },
   "기업마당": {
-   "fetched": 112,
-   "kept": 105,
-   "seconds": 23,
-   "error": null,
+   "fetched": 0,
+   "kept": 0,
+   "seconds": 126,
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1421000/bizinfo/pblancBsnsService?serviceKey=YagLqxPAQt1bmX0LuoOQfdaCaXrv%2BqfKwSkeh9fSdft1kJ5buYiJG6dd1gS70q4lEH6WAdzzJBwzQfSf6dPd%2Fg%3D%3D&numOfRows=100&pageNo=1&dataType=json (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f9b71a219a0>, 'Connection to apis.data.go.kr timed out. (connect timeout=40)'))",
    "skipped": null
   },
   "네이버뉴스": {
@@ -102,6 +102,6 @@
    "skipped": "NAVER_CLIENT_ID/NAVER_CLIENT_SECRET not set; skipped"
   }
  },
- "total": 372,
- "others": 719
+ "total": 364,
+ "others": 723
 }
