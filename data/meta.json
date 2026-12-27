@@ -1,54 +1,54 @@
 {
- "runDate": "2026-12-26",
+ "runDate": "2026-12-27",
  "llm": true,
  "jev": true,
  "sources": {
   "씽굿": {
-   "fetched": 199,
+   "fetched": 197,
    "kept": 33,
-   "seconds": 185,
+   "seconds": 174,
    "error": null,
    "skipped": null
   },
   "올콘": {
-   "fetched": 218,
-   "kept": 20,
-   "seconds": 22,
+   "fetched": 201,
+   "kept": 18,
+   "seconds": 23,
    "error": null,
    "skipped": null
   },
   "링커리어": {
-   "fetched": 355,
+   "fetched": 353,
    "kept": 58,
-   "seconds": 24,
+   "seconds": 25,
    "error": null,
    "skipped": null
   },
   "요즘것들": {
-   "fetched": 83,
-   "kept": 22,
+   "fetched": 82,
+   "kept": 24,
    "seconds": 4,
    "error": null,
    "skipped": null
   },
   "콘테스트코리아": {
-   "fetched": 252,
+   "fetched": 241,
    "kept": 21,
-   "seconds": 193,
+   "seconds": 255,
    "error": null,
    "skipped": null
   },
   "위비티": {
    "fetched": 276,
    "kept": 50,
-   "seconds": 23,
+   "seconds": 42,
    "error": null,
    "skipped": null
   },
   "DACON": {
    "fetched": 15,
    "kept": 15,
-   "seconds": 3,
+   "seconds": 2,
    "error": null,
    "skipped": null
   },
@@ -60,9 +60,9 @@
    "skipped": null
   },
   "이벤터스": {
-   "fetched": 166,
-   "kept": 11,
-   "seconds": 36,
+   "fetched": 191,
+   "kept": 12,
+   "seconds": 37,
    "error": null,
    "skipped": null
   },
@@ -88,9 +88,9 @@
    "skipped": null
   },
   "기업마당": {
-   "fetched": 102,
-   "kept": 96,
-   "seconds": 27,
+   "fetched": 101,
+   "kept": 95,
+   "seconds": 26,
    "error": null,
    "skipped": null
   },
@@ -102,6 +102,6 @@
    "skipped": "NAVER_CLIENT_ID/NAVER_CLIENT_SECRET not set; skipped"
   }
  },
- "total": 359,
- "others": 724
+ "total": 358,
+ "others": 713
 }
