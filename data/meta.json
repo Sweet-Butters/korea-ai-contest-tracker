@@ -1,47 +1,47 @@
 {
- "runDate": "2026-12-31",
+ "runDate": "2027-01-01",
  "llm": true,
  "jev": true,
  "sources": {
   "씽굿": {
-   "fetched": 222,
-   "kept": 40,
-   "seconds": 260,
+   "fetched": 203,
+   "kept": 37,
+   "seconds": 171,
    "error": null,
    "skipped": null
   },
   "올콘": {
-   "fetched": 176,
+   "fetched": 183,
    "kept": 14,
-   "seconds": 111,
+   "seconds": 12,
    "error": null,
    "skipped": null
   },
   "링커리어": {
-   "fetched": 372,
-   "kept": 61,
-   "seconds": 111,
+   "fetched": 297,
+   "kept": 52,
+   "seconds": 14,
    "error": null,
    "skipped": null
   },
   "요즘것들": {
-   "fetched": 81,
-   "kept": 23,
-   "seconds": 100,
+   "fetched": 63,
+   "kept": 16,
+   "seconds": 3,
    "error": null,
    "skipped": null
   },
   "콘테스트코리아": {
-   "fetched": 282,
+   "fetched": 278,
    "kept": 27,
-   "seconds": 306,
+   "seconds": 183,
    "error": null,
    "skipped": null
   },
   "위비티": {
-   "fetched": 311,
-   "kept": 51,
-   "seconds": 112,
+   "fetched": 250,
+   "kept": 38,
+   "seconds": 13,
    "error": null,
    "skipped": null
   },
@@ -60,37 +60,37 @@
    "skipped": null
   },
   "이벤터스": {
-   "fetched": 196,
-   "kept": 9,
-   "seconds": 124,
+   "fetched": 176,
+   "kept": 11,
+   "seconds": 29,
    "error": null,
    "skipped": null
   },
   "Dev-Event": {
-   "fetched": 24,
+   "fetched": 23,
    "kept": 14,
    "seconds": 0,
    "error": null,
    "skipped": null
   },
   "K-Startup": {
-   "fetched": 19,
-   "kept": 13,
-   "seconds": 2,
+   "fetched": 0,
+   "kept": 0,
+   "seconds": 3,
    "error": null,
    "skipped": null
   },
   "스타트업레시피": {
    "fetched": 46,
    "kept": 34,
-   "seconds": 101,
+   "seconds": 5,
    "error": null,
    "skipped": null
   },
   "기업마당": {
-   "fetched": 115,
-   "kept": 110,
-   "seconds": 111,
+   "fetched": 107,
+   "kept": 102,
+   "seconds": 16,
    "error": null,
    "skipped": null
   },
@@ -102,6 +102,6 @@
    "skipped": "NAVER_CLIENT_ID/NAVER_CLIENT_SECRET not set; skipped"
   }
  },
- "total": 349,
- "others": 711
+ "total": 341,
+ "others": 718
 }
